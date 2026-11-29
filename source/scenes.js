@@ -505,14 +505,15 @@ let curLine=-1;
 function capTop(n){ return {choice:1500,end:1660,message:1440,phone:1440,cat:1640,stairs:1560}[n]||1430; }
 function renderCaption(T){
   let idx=-1;
-  for(let i=0;i<TL.lines.length;i++){ const l=TL.lines[i]; const end=l.e+Math.min(l.gap,0.55)*0.85; if(T>=l.s-0.1 && T<=end){ idx=i; } }
+  for(let i=0;i<TL.lines.length;i++){ const l=TL.lines[i]; const end=l.e+Math.min(l.gap,0.55)*0.85; const sc0=sceneOf(l.scene); const first=linesOf(l.scene)[0]===l; const cs=first?Math.max(l.s-0.1, sc0.s+SC[l.scene].fade*0.85):l.s-0.1; if(T>=cs && T<=end){ idx=i; } }
   const cap=$('cap'), line=$('capline'), tag=$('tag');
   if(idx!==curLine){ curLine=idx; line.innerHTML=''; if(idx>=0){ const l=TL.lines[idx];
       l.words.forEach((w,j)=>{ const s=document.createElement('span'); s.className='w'; s.textContent=w.w; line.appendChild(s); if(j<l.words.length-1) line.appendChild(document.createTextNode(' ')); });
       tag.className='tag '+(l.who==='narr'?'':l.who); tag.textContent=l.who==='landlady'?'مهین خانم':(l.who==='you'?'تو':''); } }
   if(idx<0){ cap.style.opacity=0; return; }
   const l=TL.lines[idx]; cap.style.top=capTop(l.scene)+'px';
-  const end=l.e+Math.min(l.gap,0.55)*0.85; const ap=seg(T,l.s-0.1,l.s+0.05), dp=1-seg(T,end-0.12,end);
+  const end=l.e+Math.min(l.gap,0.55)*0.85; const sc0=sceneOf(l.scene); const first=linesOf(l.scene)[0]===l;
+  const cs=first?Math.max(l.s-0.1, sc0.s+SC[l.scene].fade*0.85):l.s-0.1; const ap=seg(T,cs,cs+0.15), dp=1-seg(T,end-0.12,end);
   cap.style.opacity=ap*dp; cap.style.transform=`translateY(${(1-eo(ap))*14}px)`;
   tag.style.opacity=l.who==='narr'?0:1;
   const spans=line.querySelectorAll('.w');
