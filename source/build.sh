@@ -2,6 +2,7 @@
 # Rebuild the video: timeline -> audio mix -> frames -> mp4
 set -euo pipefail
 cd "$(dirname "$0")"
+python3 el_build.py   # split ElevenLabs takes into lines (vo_el/)
 python3 timeline.py
 python3 mix.py
 python3 make_srt.py

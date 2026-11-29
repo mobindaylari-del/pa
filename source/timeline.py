@@ -2,7 +2,7 @@ import json,sys
 sc=json.load(open(sys.argv[1] if len(sys.argv)>1 else "script_timed.json"))
 KEY=["دو","میلیون","زیرزمین","هیچ‌وقت","غیرممکن","سیصد","سه","دو","دقیقه.","دقیقه‌ی","بامداد.","فلز","لرزید.","الف،","ب.","فردا","هشتِ","زیرزمین","بخواب،","مادر."]
 t=0.55
-lead={"cat":1.1,"stairs":0.6,"message":0.9,"choice":0.9}
+lead={"cat":1.0,"stairs":0.5,"message":0.8,"choice":0.8}
 scenes=[]; lines=[]
 pre={"phone":0.15,"building":0.05,"choice":0.1,"end":0.2,"clock":0.15,"stairs":0.0}
 for s in sc:
@@ -14,8 +14,9 @@ for s in sc:
     for l in s["lines"]:
         words=[{"w":w,"s":round(t+a,3),"e":round(t+b,3),"k":(w in KEY)} for w,a,b in l["words"]]
         lines.append({"scene":name,"who":l.get("who","narr"),"text":l["text"],"s":round(t,3),"e":round(t+l["dur"],3),"gap":l["gap"],"file":l["file"],"words":words})
-        g=l["gap"]
-        if name=="stairs" and "فلز" in l["text"]: g=1.35
+        g=l["gap"] if name=="end" else max(0.22,l["gap"]*0.62)
+        if name=="landlady": g=max(g,0.42)
+        if name=="stairs" and "فلز" in l["text"]: g=1.3
         lines[-1]["gap"]=g
         t+=l["dur"]+g
     scenes.append({"name":name,"s":round(max(0,st),3)})

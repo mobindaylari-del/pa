@@ -47,6 +47,8 @@ for l in TL["lines"]:
     x, sr = sf.read(l["file"], dtype='float32')
     x = librosa.resample(x, orig_sr=sr, target_sr=SR)
     x = fade(x, 0.005, 0.03)
+    v = x[np.abs(x) > 0.02*np.abs(x).max()]
+    x = x * (0.12 / (np.sqrt((v**2).mean()) + 1e-9))   # per-line loudness match
     add(vo, x, l["s"])
 # voice chain: HPF, gentle low-mid warmth, presence, compression, short room
 vo = hp(vo, 70)
@@ -72,7 +74,7 @@ act = np.zeros(N)
 for l in TL["lines"]:
     act[T(l["s"]-0.08):T(l["e"]+0.12)] = 1.0
 k = int(0.12*SR); act = np.convolve(act, np.ones(k)/k, mode='same')
-duck = 1.0 - 0.55*act
+duck = 1.0 - 0.62*act
 
 # ------------------------------------------------ MUSIC
 mus = np.zeros(N)
@@ -212,7 +214,7 @@ add(sfx, impact(0.40, 45), 0.02)
 for i, l in enumerate(hookL):
     add(sfx, whoosh(0.35, 800, 5000, 0.10), l["s"]-0.22)
     add(sfx, thump(70, 0.4), l["s"]-0.06, 0.35)
-add(sfx, impact(0.45, 50), hookL[4]["s"]-0.30)
+add(sfx, impact(0.30, 50), hookL[4]["s"]-0.45)
 # phone
 ph = S["phone"]; add(sfx, whoosh(0.7, 200, 3000, 0.25), ph["s"]-0.35)
 for k in range(7): add(sfx, click(0.12, 2500), ph["s"]+0.6+k*0.45)
@@ -251,7 +253,7 @@ night = lp(rng.standard_normal(int((S["choice"]["s"]-ck["s"])*SR)), 250)
 add(sfx, fade(night, 1, 0.5), ck["s"], 0.04)
 # knocks
 for kt in C["knocks"]:
-    add(sfx, clang(0.9, 170+rng.uniform(-15, 15)), kt)
+    add(sfx, clang(0.55 if abs(kt-(S["stairs"]["s"]+0.12))<0.01 else 0.9, 170+rng.uniform(-15, 15)), kt)
 add(sfx, hiss(1.1, 0.10), S["cat"]["s"]+0.25)
 add(sfx, whoosh(0.5, 200, 2000, 0.15), S["stairs"]["s"]-0.25)
 # vibration + ding
@@ -259,7 +261,7 @@ for a, b2 in C["vib"]:
     add(sfx, buzz(b2-a, 0.10), a)
 add(sfx, ding(0.22), L["message"][0]["s"]-0.45)
 # flash impact
-add(sfx, impact(1.0, 42), S["choice"]["s"]-0.04)
+add(sfx, impact(0.8, 42), S["choice"]["s"]-0.04)
 # choice: doors whoosh
 add(sfx, whoosh(0.6, 300, 4000, 0.18), S["choice"]["s"]+0.2)
 add(sfx, whoosh(0.6, 300, 4000, 0.18), S["choice"]["s"]+0.3)
@@ -268,9 +270,9 @@ add(sfx, whoosh(0.9, 200, 3000, 0.2), S["end"]["s"]-0.3)
 add(sfx, click(0.5, 2000), C["tap"]); add(sfx, ding(0.12), C["tap"]+0.05)
 
 sf.write("vo_only.wav",vo.astype(np.float32),SR)
-sf.write("bg_only.wav",(mus*0.55*duck+sfx*0.9*(1-0.45*act)).astype(np.float32),SR)
+sf.write("bg_only.wav",(mus*0.55*duck+sfx*0.9*(1-0.6*act)).astype(np.float32),SR)
 # ------------------------------------------------ MIX
-mix = vo*1.0 + mus*0.55*duck + sfx*0.9*(1-0.45*act)
+mix = vo*1.0 + mus*0.55*duck + sfx*0.9*(1-0.6*act)
 mix = hp(mix, 30)
 # soft limiter
 peak = np.abs(mix).max(); mix = mix/peak*0.98
