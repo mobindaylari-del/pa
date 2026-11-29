@@ -1,0 +1,56 @@
+import json, numpy as np, soundfile as sf, librosa, re, sys
+EL="../el3/"
+UNITS=[("vote",[("vote",0)]),("whose",[("vote",1)]),
+       ("husband",[("sole",0),("husband",0),("husband",1)]),
+       ("fresh",[("trust",0)]),
+       ("warn",[("warn",i) for i in range(4)]),
+       ("nowhere",[("lockdoor",0),("lockdoor",1)]),
+       ("night",[("night",0),("night",1),("vent",0),("vent",1),("vent",2)]),
+       ("pasha",[("vent",3)]),
+       ("bleach",[("bleach",0),("bleach",1)]),
+       ("behrouz",[("knock",0),("peephole",0),("peephole",1),("bag",0),("bag",1),("ask",0)]),
+       ("choice",[("choice",0),("choice",1),("choice",2),("end",0)])]
+EXTRA={("choice",3):"../build/vo_el/25.wav",("choice",4):"../build/vo_el/26.wav"}
+PICK=json.load(open("pick.json"))   # unit -> take suffix (a/b)
+SR=44100
+sc=json.load(open("script.json")); S={s["scene"]:s for s in sc}
+def wlen(w): return len(re.sub(r"[‌ً-ٟ.،:؟!…|]","",w))+2.0
+def words_for(x,text):
+    v=librosa.effects.split(x,top_db=32,frame_length=512,hop_length=128)
+    spans=[(p/SR,q/SR) for p,q in v]; tot=sum(q-p for p,q in spans)
+    def mp(t):
+        for p,q in spans:
+            if t<=q-p: return p+t
+            t-=q-p
+        return spans[-1][1]
+    ws=text.split(); W=sum(wlen(w) for w in ws); c=0; out=[]
+    for w in ws:
+        s0=tot*c/W; c+=wlen(w); e0=tot*c/W
+        out.append([w,round(mp(s0)+0.005,3),round(mp(e0-0.005),3)])
+    return out
+def setline(scene,li,x):
+    l=S[scene]["lines"][li]; text=l["d"]
+    l.update(audio=x,text=text,words=words_for(x,text))
+for unit,lines in UNITS:
+    f=EL+unit+"_"+PICK.get(unit,"a")+".wav"
+    y,_=librosa.load(f,sr=SR)
+    iv=librosa.effects.split(y,top_db=38,frame_length=1024,hop_length=256)
+    gaps=[(iv[i][1],iv[i+1][0]) for i in range(len(iv)-1) if (iv[i+1][0]-iv[i][1])/SR>0.15]
+    n=len(lines); bounds=sorted(sorted(gaps,key=lambda g:-(g[1]-g[0]))[:n-1])
+    segs=[]; st=iv[0][0]
+    for g in bounds: segs.append((st,g[0])); st=g[1]
+    segs.append((st,iv[-1][1]))
+    print(f.split('/')[-1],[(round(a/SR,2),round(b/SR,2)) for a,b in segs])
+    for (scene,li),(a,b) in zip(lines,segs):
+        a=max(0,a-int(0.03*SR)); b=min(len(y),b+int(0.06*SR)); x=y[a:b].copy()
+        x[:int(0.01*SR)]*=np.linspace(0,1,int(0.01*SR)); x[-int(0.03*SR):]*=np.linspace(1,0,int(0.03*SR))
+        setline(scene,li,x)
+for (scene,li),f in EXTRA.items():
+    x,_=librosa.load(f,sr=SR); setline(scene,li,x)
+k=0
+for s in sc:
+    for l in s["lines"]:
+        x=l.pop("audio"); f=f"vo_el/{k:02d}.wav"; sf.write(f,x,SR); k+=1
+        l.update(file=f,dur=round(len(x)/SR,3))
+json.dump(sc,open("script_timed.json","w"),ensure_ascii=False,indent=1)
+print("lines",k)
