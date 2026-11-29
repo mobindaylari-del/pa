@@ -750,7 +750,7 @@ function noticeBoard(x,y,s=1){
     <div style="position:absolute;top:${6*s}px;left:0;right:0;text-align:center;font-family:Vz;font-weight:900;font-size:${20*s}px;color:#3a2410">تابلوی اعلانات</div>
     <div style="position:absolute;top:${40*s}px;right:${14*s}px;width:${90*s}px;height:${80*s}px;background:#fff;transform:rotate(3deg);font-family:Vz;font-size:${11*s}px;font-weight:700;color:#333;padding:${6*s}px;line-height:1.5">شارژ ساختمان<br>آذر ماه<br>—————</div>
     <div style="position:absolute;top:${48*s}px;left:${14*s}px;width:${100*s}px;height:${70*s}px;background:#f3ecd7;transform:rotate(-4deg);font-family:Vz;font-size:${11*s}px;font-weight:700;color:#333;padding:${6*s}px;line-height:1.5">قطعی آب<br>پنج‌شنبه</div>
-    ${adPanel(`left:${14*s}px;right:${14*s}px;top:${140*s}px;height:${160*s}px;transform:rotate(-1.5deg)`,0.62*s)}
+    <div style="position:absolute;left:${18*s}px;right:${18*s}px;top:${142*s}px;height:${150*s}px;background:#fff;transform:rotate(-1.5deg);font-family:Vz;font-weight:800;font-size:${15*s}px;color:#333;padding:${10*s}px;line-height:1.7;text-align:center">جلسه‌ی ساکنین<br>جمعه، ساعت ۶ عصر<br><span style="font-weight:500;font-size:${12*s}px">لابی ساختمان — مدیریت</span></div>
     <div style="position:absolute;top:${132*s}px;left:${50*s}%;width:${14*s}px;height:${14*s}px;border-radius:50%;background:#d23b3b"></div></div>`;
 }
 function man(id){ // Behrouz — mid 40s, navy suit
@@ -853,7 +853,7 @@ function stairsLight(p,prints=false){
 }
 function stickerAd(x,y,rot,s){ return `<div style="position:absolute;left:${x}px;top:${y}px;transform:rotate(${rot}deg) skewY(${rot>0?-14:14}deg);transform-origin:center">${adPanel(`position:relative;width:${230*s}px;height:${150*s}px`,0.62*s,'sticker')}</div>`; }
 SC.trust={fade:0.25,build(){
-  return stairsLight('t3')+stickerAd(770,600,6,1.25)+`<svg class="bg" viewBox="0 0 1080 1920" style="position:absolute;inset:0"><g transform="translate(540,2330) scale(1.3)">${hero('t3h')}</g></svg>
+  return stairsLight('t3')+`<svg class="bg" viewBox="0 0 1080 1920" style="position:absolute;inset:0"><g transform="translate(540,2330) scale(1.3)">${hero('t3h')}</g></svg>
    <div id="t3-card" class="card" style="left:70px;right:70px;top:230px;height:190px;background:rgba(14,18,28,.9);border:2px solid rgba(255,80,80,.35);padding:22px 40px">
     <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:32px;font-weight:900;color:#fff">اعتمادِ مهین خانم</span><span id="t3-n" style="font-family:Lz;font-size:84px;color:#ff5a5a">▼ ٪۶۲</span></div>
     <div style="height:16px;border-radius:9px;overflow:hidden;background:#2a303c;margin-top:10px"><div id="t3-b" style="height:100%;width:62%;background:linear-gradient(90deg,#ff5a5a,#f5a524)"></div></div></div>`;
@@ -910,7 +910,6 @@ SC.night={fade:0.4,build(){
   </svg>
   <div id="n3-bb" style="position:absolute;left:614px;top:452px;width:432px;height:306px;box-shadow:0 0 60px rgba(255,210,120,.35)">${adPanel('inset:0',1.35)}</div>
   <div style="position:absolute;left:612px;top:420px;width:436px;height:16px;display:flex;justify-content:space-around">${'<div style="width:40px;height:16px;background:#ddd;border-radius:4px;box-shadow:0 10px 30px 10px rgba(255,240,200,.35)"></div>'.repeat(4)}</div>
-  <div style="position:absolute;left:30px;top:1240px;width:210px;height:290px;background:#2a2a2a;border-radius:8px;padding:10px">${adPanel('position:relative;width:100%;height:100%',0.7)}</div>
   <div class="abs" id="n3-time" style="top:250px;left:0;right:0;text-align:center"><span class="badge">همون شب</span></div>`;
  },
  update(T,sc,el){
@@ -955,7 +954,7 @@ SC.vent={fade:0.3,build(){
 
 // ---- 9. bleach (morning stairs + sticker ad)
 SC.bleach={fade:0.4,build(){
-  return stairsLight('b3')+stickerAd(770,600,6,1.25)+`<svg class="bg" viewBox="0 0 1080 1920" style="position:absolute;inset:0">
+  return stairsLight('b3')+`<svg class="bg" viewBox="0 0 1080 1920" style="position:absolute;inset:0">
    ${Array.from({length:18},(_,i)=>`<ellipse cx="${300+hash(i)*480}" cy="${1100+hash(i+7)*760}" rx="${30+hash(i+3)*60}" ry="${6+hash(i+5)*8}" fill="#fff" opacity="${.15+hash(i+9)*.25}"/>`).join('')}
    <g transform="translate(860,1780)"><rect x="-40" y="-150" width="80" height="150" rx="16" fill="#f4f4f4"/><rect x="-18" y="-178" width="36" height="32" rx="6" fill="#2b6cc4"/><rect x="-30" y="-110" width="60" height="50" rx="6" fill="#2b6cc4" opacity=".85"/></g></svg>
    <div class="abs" id="b3-time" style="top:250px;left:0;right:0;text-align:center"><span class="badge">صبح · ساعت ۷:۱۵</span></div>`;
@@ -1001,7 +1000,7 @@ SC.bag={fade:0.25,build(){
 
 // ---- 13. ask (Behrouz on the stairs) + building report
 SC.ask={fade:0.3,build(){
-  return stairsLight('ak')+stickerAd(770,600,6,1.25)+`<svg class="bg" viewBox="0 0 1080 1920" style="position:absolute;inset:0"><g transform="translate(540,2360) scale(1.45)">${man('bz2')}</g></svg>
+  return stairsLight('ak')+`<svg class="bg" viewBox="0 0 1080 1920" style="position:absolute;inset:0"><g transform="translate(540,2360) scale(1.45)">${man('bz2')}</g></svg>
   <div id="ak-doc" style="position:absolute;left:110px;top:620px;width:860px;height:600px;transform:rotate(-8deg);opacity:0">
     <div style="position:absolute;inset:0;background:#c9a46a;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6)"></div>
     <div style="position:absolute;left:60px;right:60px;top:60px;bottom:120px;background:#f6f1e4;padding:34px 40px;font-family:Vz;color:#222">
