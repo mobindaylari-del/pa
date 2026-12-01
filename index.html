@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مبین استودیو</title>
+<meta name="description" content="مبین استودیو — خانه‌ی کانال‌های «ذره‌بین» و «کدوم». برای تبلیغات و همکاری با ما در تماس باشید.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0b10;
+    --surface: #14141c;
+    --surface-2: #1c1c27;
+    --border: #2a2a38;
+    --text: #f2f2f7;
+    --muted: #a0a0b4;
+    --accent: #ff4d6d;
+    --accent-2: #7c5cff;
+    --zarrebin: #2ec4b6;
+    --kodoom: #ffb703;
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    overflow-x: hidden;
+  }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+
+  /* nav */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(11, 11, 16, .8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-weight: 900; font-size: 1.25rem; display: flex; align-items: center; gap: 10px; }
+  .logo-mark {
+    width: 34px; height: 34px; border-radius: 10px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    display: grid; place-items: center; font-size: 1rem;
+  }
+  .nav-links { display: flex; gap: 24px; font-size: .95rem; color: var(--muted); }
+  .nav-links a:hover { color: var(--text); }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 26px; border-radius: 999px; font-weight: 700;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #fff; transition: transform .2s, box-shadow .2s;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px -10px var(--accent); }
+  .btn.ghost { background: transparent; border: 1px solid var(--border); }
+  .btn.small { padding: 8px 18px; font-size: .9rem; }
+
+  /* hero */
+  .hero { position: relative; padding: 110px 0 90px; text-align: center; }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background:
+      radial-gradient(600px 300px at 70% 20%, rgba(124, 92, 255, .25), transparent 70%),
+      radial-gradient(500px 300px at 25% 60%, rgba(255, 77, 109, .18), transparent 70%);
+  }
+  .badge {
+    display: inline-block; padding: 6px 16px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface);
+    color: var(--muted); font-size: .85rem; margin-bottom: 24px;
+  }
+  .hero h1 { font-size: clamp(2.4rem, 7vw, 4.4rem); font-weight: 900; line-height: 1.3; }
+  .hero h1 span {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero p { color: var(--muted); max-width: 620px; margin: 20px auto 36px; font-size: 1.1rem; }
+  .hero .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+  section { padding: 80px 0; }
+  .section-title { text-align: center; margin-bottom: 48px; }
+  .section-title h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 900; }
+  .section-title p { color: var(--muted); margin-top: 8px; }
+
+  /* channels */
+  .channels { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+  .channel {
+    --c: var(--accent);
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 32px; position: relative; overflow: hidden;
+    transition: transform .25s, border-color .25s;
+  }
+  .channel:hover { transform: translateY(-4px); border-color: var(--c); }
+  .channel::after {
+    content: ""; position: absolute; width: 220px; height: 220px; border-radius: 50%;
+    background: var(--c); opacity: .12; filter: blur(50px); top: -60px; left: -60px;
+  }
+  .channel.zarrebin { --c: var(--zarrebin); }
+  .channel.kodoom { --c: var(--kodoom); }
+  .channel-icon {
+    width: 64px; height: 64px; border-radius: 16px; display: grid; place-items: center;
+    font-size: 2rem; background: color-mix(in srgb, var(--c) 18%, transparent);
+    border: 1px solid color-mix(in srgb, var(--c) 40%, transparent); margin-bottom: 20px;
+  }
+  .channel h3 { font-size: 1.6rem; font-weight: 900; }
+  .channel .tag { color: var(--c); font-weight: 700; font-size: .9rem; }
+  .channel p { color: var(--muted); margin: 12px 0 24px; }
+  .stats { display: flex; gap: 12px; margin-bottom: 24px; }
+  .stat {
+    flex: 1; background: var(--surface-2); border-radius: 12px; padding: 12px; text-align: center;
+  }
+  .stat b { display: block; font-size: 1.25rem; font-weight: 900; }
+  .stat small { color: var(--muted); font-size: .8rem; }
+  .links { display: flex; gap: 8px; flex-wrap: wrap; position: relative; z-index: 1; }
+  .links a {
+    padding: 8px 16px; border-radius: 999px; font-size: .9rem; font-weight: 500;
+    background: var(--surface-2); border: 1px solid var(--border);
+  }
+  .links a:hover { border-color: var(--c); color: var(--c); }
+
+  /* why */
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+  .feature {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 26px;
+  }
+  .feature .ic { font-size: 1.8rem; margin-bottom: 10px; }
+  .feature h4 { font-size: 1.1rem; margin-bottom: 6px; }
+  .feature p { color: var(--muted); font-size: .95rem; }
+
+  /* packages */
+  .packages { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; align-items: stretch; }
+  .pkg {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 32px; display: flex; flex-direction: column;
+  }
+  .pkg.featured {
+    border-color: var(--accent);
+    background: linear-gradient(180deg, rgba(255, 77, 109, .08), var(--surface) 60%);
+    position: relative;
+  }
+  .pkg.featured .ribbon {
+    position: absolute; top: -13px; right: 24px; background: var(--accent);
+    padding: 2px 14px; border-radius: 999px; font-size: .8rem; font-weight: 700;
+  }
+  .pkg h4 { font-size: 1.3rem; font-weight: 900; }
+  .pkg .desc { color: var(--muted); font-size: .9rem; margin-bottom: 20px; }
+  .pkg ul { list-style: none; margin-bottom: 28px; flex: 1; }
+  .pkg li { padding: 6px 0; color: var(--muted); }
+  .pkg li::before { content: "✓"; color: var(--accent); font-weight: 900; margin-left: 10px; }
+  .pkg .btn { justify-content: center; }
+
+  /* contact */
+  .contact {
+    background: linear-gradient(135deg, rgba(255, 77, 109, .15), rgba(124, 92, 255, .15));
+    border: 1px solid var(--border); border-radius: 28px; padding: 56px 32px; text-align: center;
+  }
+  .contact h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 900; }
+  .contact p { color: var(--muted); margin: 10px auto 32px; max-width: 520px; }
+  .contact-ways { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+  footer { border-top: 1px solid var(--border); padding: 28px 0; color: var(--muted); font-size: .9rem; text-align: center; }
+
+  @media (max-width: 640px) {
+    .nav-links { display: none; }
+    .hero { padding: 70px 0 60px; }
+    section { padding: 56px 0; }
+    .channel, .pkg { padding: 24px; }
+    .contact { padding: 40px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo"><span class="logo-mark">🎬</span>مبین استودیو</a>
+    <div class="nav-links">
+      <a href="#channels">کانال‌ها</a>
+      <a href="#why">چرا ما</a>
+      <a href="#packages">تعرفه تبلیغات</a>
+      <a href="#contact">تماس</a>
+    </div>
+    <a href="#contact" class="btn small">سفارش تبلیغ</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">✨ تولید محتوای ویدیویی با هوش مصنوعی</span>
+    <h1>به <span>مبین استودیو</span><br>خوش اومدی</h1>
+    <p>خونه‌ی دو کانال «ذره‌بین» و «کدوم». ما ویدیوهای کوتاه، جذاب و پربازدید می‌سازیم — و برند شما می‌تونه بخشی از این داستان باشه.</p>
+    <div class="actions">
+      <a href="#contact" class="btn">همکاری و تبلیغات</a>
+      <a href="#channels" class="btn ghost">دیدن کانال‌ها</a>
+    </div>
+  </div>
+</header>
+
+<section id="channels">
+  <div class="wrap">
+    <div class="section-title">
+      <h2>کانال‌های ما</h2>
+      <p>دو کانال، دو حال‌وهوای متفاوت، یک کیفیت</p>
+    </div>
+    <div class="channels">
+      <article class="channel zarrebin">
+        <div class="channel-icon">🔍</div>
+        <span class="tag">کانال اول</span>
+        <h3>ذره‌بین</h3>
+        <p>زوم روی جزئیاتی که کمتر کسی می‌بینه؛ دانستنی‌ها، حقایق جالب و نگاه دقیق به دنیای اطراف.</p>
+        <div class="stats">
+          <div class="stat"><b data-stat="zarrebin-followers">—</b><small>دنبال‌کننده</small></div>
+          <div class="stat"><b data-stat="zarrebin-views">—</b><small>بازدید ماهانه</small></div>
+        </div>
+        <div class="links" data-links="zarrebin"></div>
+      </article>
+
+      <article class="channel kodoom">
+        <div class="channel-icon">🤔</div>
+        <span class="tag">کانال دوم</span>
+        <h3>کدوم</h3>
+        <p>مقایسه‌ها و انتخاب‌های چالشی؛ «کدوم بهتره؟»، «کدوم رو انتخاب می‌کنی؟» — محتوایی که مخاطب رو درگیر می‌کنه.</p>
+        <div class="stats">
+          <div class="stat"><b data-stat="kodoom-followers">—</b><small>دنبال‌کننده</small></div>
+          <div class="stat"><b data-stat="kodoom-views">—</b><small>بازدید ماهانه</small></div>
+        </div>
+        <div class="links" data-links="kodoom"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="section-title">
+      <h2>چرا با ما تبلیغ کنید؟</h2>
+      <p>تبلیغ شما وسط محتوایی که مخاطب واقعاً دوستش داره</p>
+    </div>
+    <div class="features">
+      <div class="feature"><div class="ic">🎯</div><h4>مخاطب درگیر</h4><p>ویدیوهای ما برای تعامل ساخته می‌شن؛ کامنت، اشتراک‌گذاری و ذخیره.</p></div>
+      <div class="feature"><div class="ic">⚡</div><h4>تولید سریع</h4><p>با ابزارهای هوش مصنوعی، تبلیغ اختصاصی شما در کوتاه‌ترین زمان آماده می‌شه.</p></div>
+      <div class="feature"><div class="ic">🎨</div><h4>تبلیغ طبیعی</h4><p>برند شما در قالب خود محتوا معرفی می‌شه، نه یک آگهی خشک و جدا.</p></div>
+      <div class="feature"><div class="ic">📊</div><h4>گزارش شفاف</h4><p>بعد از انتشار، آمار بازدید و تعامل تبلیغ براتون ارسال می‌شه.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="packages">
+  <div class="wrap">
+    <div class="section-title">
+      <h2>پکیج‌های تبلیغاتی</h2>
+      <p>برای استعلام قیمت دقیق پیام بدید</p>
+    </div>
+    <div class="packages">
+      <div class="pkg">
+        <h4>معرفی کوتاه</h4>
+        <p class="desc">مناسب شروع همکاری</p>
+        <ul>
+          <li>معرفی برند در یک ویدیو</li>
+          <li>لینک در کپشن</li>
+          <li>انتشار در یکی از کانال‌ها</li>
+        </ul>
+        <a href="#contact" class="btn ghost">استعلام قیمت</a>
+      </div>
+      <div class="pkg featured">
+        <span class="ribbon">محبوب‌ترین</span>
+        <h4>ویدیوی اختصاصی</h4>
+        <p class="desc">یک ویدیو کامل درباره‌ی برند شما</p>
+        <ul>
+          <li>ساخت ویدیوی اختصاصی</li>
+          <li>انتشار در هر دو کانال</li>
+          <li>لینک و منشن در کپشن</li>
+          <li>گزارش آمار بعد از انتشار</li>
+        </ul>
+        <a href="#contact" class="btn">استعلام قیمت</a>
+      </div>
+      <div class="pkg">
+        <h4>همکاری بلندمدت</h4>
+        <p class="desc">اسپانسر ماهانه</p>
+        <ul>
+          <li>چند ویدیو در ماه</li>
+          <li>حضور برند در هر دو کانال</li>
+          <li>تخفیف ویژه‌ی قرارداد</li>
+          <li>گزارش ماهانه</li>
+        </ul>
+        <a href="#contact" class="btn ghost">استعلام قیمت</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>بیاید با هم کار کنیم 🤝</h2>
+      <p>برای سفارش تبلیغ، اسپانسری یا هر نوع همکاری، از یکی از راه‌های زیر پیام بدید.</p>
+      <div class="contact-ways" data-links="contact"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© <span id="year"></span> مبین استودیو — همه‌ی حقوق محفوظ است.</div>
+</footer>
+
+<script>
+  /* ============================================================
+     تنظیمات سایت — فقط این بخش رو ویرایش کن
+     لینک‌ها و آمار رو اینجا عوض کن. اگه لینکی رو خالی ("") بذاری، نمایش داده نمی‌شه.
+     ============================================================ */
+  const CONFIG = {
+    zarrebin: {
+      followers: "",          // مثلاً "۱۲ هزار"
+      views: "",              // مثلاً "۵۰۰ هزار"
+      links: {
+        "یوتیوب":   "https://youtube.com/@zarrebin",
+        "اینستاگرام": "https://instagram.com/zarrebin",
+        "تلگرام":    "https://t.me/zarrebin",
+      },
+    },
+    kodoom: {
+      followers: "",
+      views: "",
+      links: {
+        "یوتیوب":   "https://youtube.com/@kodoom",
+        "اینستاگرام": "https://instagram.com/kodoom",
+        "تلگرام":    "https://t.me/kodoom",
+      },
+    },
+    contact: {
+      "💬 تلگرام":   "https://t.me/mobinstudio",
+      "📷 اینستاگرام": "https://instagram.com/mobinstudio",
+      "✉️ ایمیل":    "mailto:ads@example.com",
+    },
+  };
+
+  function renderLinks(el, links, asButtons) {
+    Object.entries(links).forEach(([label, url]) => {
+      if (!url) return;
+      const a = document.createElement("a");
+      a.href = url;
+      a.textContent = label;
+      if (!url.startsWith("mailto:")) { a.target = "_blank"; a.rel = "noopener"; }
+      if (asButtons) a.className = "btn";
+      el.appendChild(a);
+    });
+  }
+
+  ["zarrebin", "kodoom"].forEach((key) => {
+    const ch = CONFIG[key];
+    renderLinks(document.querySelector(`[data-links="${key}"]`), ch.links);
+    if (ch.followers) document.querySelector(`[data-stat="${key}-followers"]`).textContent = ch.followers;
+    if (ch.views) document.querySelector(`[data-stat="${key}-views"]`).textContent = ch.views;
+  });
+  renderLinks(document.querySelector('[data-links="contact"]'), CONFIG.contact, true);
+
+  document.getElementById("year").textContent = new Date().toLocaleDateString("fa-IR", { year: "numeric" });
+</script>
+</body>
+</html>
