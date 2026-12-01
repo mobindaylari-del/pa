@@ -5,8 +5,7 @@
 | مورد | مقدار |
 |---|---|
 | **Name** (اسم نمایشی) | `مبین استودیو \| Mobin Studio` |
-| **Username** (آیدی) | `mobin.studio` |
-| آیدی‌های جایگزین (اگه گرفته شده بود) | `mobinstudio.ir` · `mobin.studio.ir` · `studio.mobin` · `mobinstudio_official` |
+| **Username** (آیدی) | `mobiin.studio` ✅ |
 | **Category** | Digital Creator یا Video Creator |
 | نوع حساب | Professional ← Creator |
 
@@ -117,7 +116,7 @@
 ```
 
 ## ۶. چک‌لیست راه‌اندازی
-- [ ] ساخت حساب با آیدی `mobin.studio` و تبدیل به Creator
+- [ ] ساخت حساب با آیدی `mobiin.studio` و تبدیل به Creator
 - [ ] گذاشتن عکس پروفایل، Name و بیو
 - [ ] انتشار پست‌ها از ۶ به ۱
 - [ ] استوری کردن کاورها و ساخت ۵ هایلایت
