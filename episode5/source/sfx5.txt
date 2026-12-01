@@ -1,0 +1,33 @@
+# ===== EP5 SFX =====
+def shatter(g=1.0):
+    n = int(1.4*SR); x = hp(rng.standard_normal(n), 2500)*env_exp(n, 0.25)
+    for k in range(40):
+        s = int(rng.uniform(0.02, 1.0)*SR); m = int(0.03*SR)
+        if s+m < n: x[s:s+m] += hp(rng.standard_normal(m), 4000)*env_exp(m, 0.006)*rng.uniform(.3, 1)
+    x += thump(70, 1.4)[:n]*0.8
+    return reverb(x, 1.2, 0.3, 0.3)*g
+def ring(g=1.0, dur=1.6):
+    t = np.arange(int(dur*SR))/SR; x = (np.sin(2*np.pi*440*t)+np.sin(2*np.pi*480*t))*((t % 0.8) < 0.4)
+    return fade(bp(x, 300, 3400), 0.01, 0.05)*g
+def tape(g=1.0, dur=0.6):
+    t = np.arange(int(dur*SR))/SR; x = tone(lambda t: 800-700*t/dur, dur, 'saw')*0.4 + hp(rng.standard_normal(len(t)), 3000)*0.3
+    return fade(x, 0.01, 0.1)*g
+add(sfx, impact(0.30, 46), 0.02)
+for k in range(10): add(sfx, click(0.10, 4000), 0.35+k*0.11)
+add(sfx, tape(0.12), S["rewind"]["s"]); add(sfx, tape(0.10), S["day1"]["s"])
+add(sfx, whoosh(0.6, 300, 3000, 0.15), S["upstairs"]["s"]-0.25)
+for k in range(5): add(sfx, step(0.10), S["upstairs"]["s"]+0.3+k*0.45)
+add(sfx, tape(0.08), S["now"]["s"])
+add(sfx, fade(lp(rng.standard_normal(int(2.6*SR)), 400), 0.4, 0.4), S["day1"]["s"], 0.05)
+add(sfx, whoosh(0.5, 300, 3000, 0.15), S["bcard"]["s"]-0.2)
+add(sfx, whoosh(1.0, 150, 1200, 0.22), S["night5"]["s"]-0.5)
+for k in range(5): add(sfx, thump(60, 0.4), S["night5"]["s"]+0.6+k*1.0, 0.25)
+add(sfx, ring(0.06, 1.5), C["ring"]); add(sfx, shatter(0.6), C["shatter"])
+add(sfx, whoosh(0.6, 200, 2000, 0.18), S["car"]["s"]-0.3)
+add(sfx, fade(lp(rng.standard_normal(int(4*SR)), 160)*(0.6+0.4*np.sin(2*np.pi*28*np.arange(int(4*SR))/SR)), 0.5, 0.8), S["car"]["s"], 0.06)
+add(sfx, whoosh(0.8, 300, 3000, 0.2), S["leila"]["s"]-0.35)
+add(sfx, ring(0.05, 1.0), S["call5"]["s"])
+add(sfx, impact(0.8, 42), S["choice"]["s"]-0.04)
+add(sfx, whoosh(0.6, 300, 4000, 0.18), S["choice"]["s"]+0.2); add(sfx, whoosh(0.6, 300, 4000, 0.18), S["choice"]["s"]+0.3)
+add(sfx, whoosh(0.9, 200, 3000, 0.2), S["end"]["s"]-0.3)
+add(sfx, click(0.5, 2000), C["tap"]); add(sfx, ding(0.12), C["tap"]+0.05)

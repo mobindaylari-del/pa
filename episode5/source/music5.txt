@@ -1,0 +1,35 @@
+# ===== EP5 MUSIC =====
+a0, a1 = 0.0, S["now"]["s"]
+pad([hz(36), hz(43), hz(48)], a0, a1+0.6, g=0.15, cutoff=460)
+eerie = tone(lambda t: hz(84)*(1+0.004*np.sin(2*np.pi*5*t)), a1)*0.5
+add(mus, lp(fade(eerie, 1.0, 0.5), 3000), 0.0, 0.025)
+n0, n1 = S["now"]["s"], S["night5"]["s"]
+pad([hz(50), hz(57), hz(62)], n0, n1+0.6, g=0.08, cutoff=900)
+seq = [62, 65, 69, 72, 69, 65, 62, 60]; step_ = 60/92/2; i = 0; t = n0+0.2
+while t < n1-0.2:
+    add(mus, pl(round(hz(seq[i % 8]), 2)), t, 0.12 if i % 4 == 0 else 0.07); t += step_; i += 1
+g0, g1 = S["night5"]["s"], S["leila"]["s"]
+pad([hz(37), hz(44), hz(49)], g0-0.3, g1, g=0.18, cutoff=430)
+bt = g0+0.3; per = 0.9
+while bt < g1-0.3:
+    add(mus, thump(48), bt, 0.34); add(mus, thump(48), bt+0.2, 0.2); per = max(0.55, per*0.98); bt += per
+l0, l1 = S["leila"]["s"], S["choice"]["s"]
+pad([hz(41), hz(48), hz(53)], l0, l1, g=0.12, cutoff=600)
+rs = S["call5"]["e"]-2.0; rd = l1-rs
+ns = rng.standard_normal(int(rd*SR)); ramp = np.linspace(0, 1, len(ns))**2
+add(mus, fade(bp(ns, 400, 6000)*ramp + 0.12*tone(lambda t: 200+1600*(t/rd)**2, rd, 'saw')*ramp, 0.5, 0.01), rs, 0.08)
+c0, c1 = S["choice"]["s"], S["end"]["s"]
+pad([hz(38), hz(45), hz(53)], c0+0.2, c1+0.5, g=0.12, cutoff=600)
+tick = bp(rng.standard_normal(int(0.03*SR)), 2000, 7000)*env_exp(int(0.03*SR), 0.006)
+tt = c0 + 0.5; k2 = 0
+while tt < c1 - 0.1:
+    add(mus, tick, tt, 0.18 if k2 % 2 == 0 else 0.11)
+    if k2 % 4 == 0: add(mus, thump(46, 0.5), tt, 0.25)
+    tt += 0.5; k2 += 1
+seq2 = [62, 65, 69, 70, 69, 65]; tt = c0 + 1.0; k2 = 0
+while tt < c1 - 0.5:
+    add(mus, pl(round(hz(seq2[k2 % 6]), 2)), tt, 0.07); tt += 1.0; k2 += 1
+e0 = S["end"]["s"]
+pad([hz(50), hz(57), hz(62), hz(65)], e0, TOTAL+0.2, g=0.13, cutoff=1400)
+for j, n in enumerate([62, 65, 69, 74, 72, 69, 74]):
+    add(mus, pl(round(hz(n), 2)), e0+0.3+j*0.42, 0.16)
