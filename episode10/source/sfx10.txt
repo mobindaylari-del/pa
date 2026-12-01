@@ -1,0 +1,24 @@
+# ===== EP10 SFX =====
+def creak(dur=1.6, g=1.0):
+    t = np.arange(int(dur*SR))/SR; f = 90+40*np.sin(2*np.pi*0.7*t)+rng.uniform(0, 8, len(t))
+    x = np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*(0.5+0.5*np.sin(2*np.pi*13*t))
+    return fade(bp(x, 300, 2500), 0.1, 0.4)*g
+def clink(g=1.0):
+    n = int(0.6*SR); x = (tone(3100, 0.6)+0.6*tone(4700, 0.6))[:n]*env_exp(n, 0.08)
+    return reverb(x, 0.6, 0.3, 0.2)*g
+add(sfx, impact(0.30, 46), 0.02)
+for k in range(10): add(sfx, click(0.10, 4000), 0.35+k*0.11)
+add(sfx, paper(0.5, 0.16), S["vote"]["s"]+1.45)
+add(sfx, whoosh(0.6, 200, 2500, 0.15), S["envelope"]["s"]-0.25); add(sfx, paper(0.4, 0.14), S["envelope"]["s"]+0.2); add(sfx, impact(0.4, 46), S["envelope"]["s"]+1.6)
+add(sfx, whoosh(0.6, 200, 2500, 0.15), S["go"]["s"]-0.25); add(sfx, creak(1.0, 0.05), S["go"]["s"]+0.2)
+for k in range(9): add(sfx, step(0.08), S["stairs10"]["s"]+0.2+k*0.55)
+add(sfx, whoosh(0.5, 200, 2500, 0.14), L["stairs10"][3]["s"]-0.3); add(sfx, creak(0.8, 0.05), L["stairs10"][3]["s"]-0.25)
+add(sfx, whoosh(0.5, 200, 2500, 0.14), S["leilahome"]["s"]-0.2); add(sfx, clink(0.07), S["leilahome"]["s"]+0.5)
+add(sfx, whoosh(0.6, 150, 1500, 0.16), S["pen"]["s"]-0.2); add(sfx, click(0.2, 1800), S["pen"]["s"]+1.3)
+for k in range(5): add(sfx, step(0.09), S["up"]["s"]+0.2+k*0.42)
+add(sfx, impact(0.4, 44), L["overhear"][2]["e"]+0.15)
+add(sfx, impact(0.8, 42), S["choice"]["s"]-0.04)
+add(sfx, whoosh(0.6, 300, 4000, 0.18), S["choice"]["s"]+0.2); add(sfx, whoosh(0.6, 300, 4000, 0.18), S["choice"]["s"]+0.3)
+add(sfx, whoosh(0.9, 200, 3000, 0.2), S["end"]["s"]-0.3)
+add(sfx, click(0.5, 2000), C["tap"]); add(sfx, ding(0.12), C["tap"]+0.05)
+

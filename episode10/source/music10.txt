@@ -1,0 +1,38 @@
+# ===== EP10 MUSIC =====
+a0, a1 = 0.0, S["go"]["s"]
+pad([hz(36), hz(43), hz(48)], a0, a1+0.6, g=0.15, cutoff=460)
+eerie = tone(lambda t: hz(84)*(1+0.004*np.sin(2*np.pi*5*t)), a1)*0.5
+add(mus, lp(fade(eerie, 1.0, 0.5), 3000), 0.0, 0.025)
+g0, g1 = S["go"]["s"], S["leilahome"]["s"]
+pad([hz(41), hz(48), hz(53)], g0-0.2, g1+0.4, g=0.13, cutoff=600)
+bt = g0+0.3
+while bt < g1-0.2:
+    add(mus, thump(49), bt, 0.26); add(mus, thump(49), bt+0.2, 0.15); bt += 0.72
+h0, h1 = S["leilahome"]["s"], S["pen"]["s"]
+pad([hz(50), hz(57), hz(62)], h0, h1+0.4, g=0.09, cutoff=900)
+seq = [62, 65, 69, 65, 64, 65]; t = h0+0.3; i = 0
+while t < h1-0.3:
+    add(mus, pl(round(hz(seq[i % 6]), 2)), t, 0.08 if i % 3 == 0 else 0.05); t += 0.7; i += 1
+p0, p1 = S["pen"]["s"], S["choice"]["s"]
+pad([hz(36), hz(43), hz(48)], p0-0.2, p1, g=0.18, cutoff=420)
+eerie2 = tone(lambda t: hz(86)*(1+0.004*np.sin(2*np.pi*4*t)), p1-p0)*0.5
+add(mus, lp(fade(eerie2, 0.8, 0.5), 3000), p0, 0.028)
+rs = S["overhear"]["s"]+0.5; rd = p1-rs
+ns = rng.standard_normal(int(rd*SR)); ramp = np.linspace(0, 1, len(ns))**2
+add(mus, fade(bp(ns, 400, 6000)*ramp + 0.12*tone(lambda t: 200+1600*(t/rd)**2, rd, 'saw')*ramp, 0.5, 0.01), rs, 0.07)
+c0, c1 = S["choice"]["s"], S["end"]["s"]
+pad([hz(38), hz(45), hz(53)], c0+0.2, c1+0.5, g=0.12, cutoff=600)
+tick = bp(rng.standard_normal(int(0.03*SR)), 2000, 7000)*env_exp(int(0.03*SR), 0.006)
+tt = c0 + 0.5; k2 = 0
+while tt < c1 - 0.1:
+    add(mus, tick, tt, 0.18 if k2 % 2 == 0 else 0.11)
+    if k2 % 4 == 0: add(mus, thump(46, 0.5), tt, 0.25)
+    tt += 0.5; k2 += 1
+seq2 = [62, 65, 69, 70, 69, 65]; tt = c0 + 1.0; k2 = 0
+while tt < c1 - 0.5:
+    add(mus, pl(round(hz(seq2[k2 % 6]), 2)), tt, 0.07); tt += 1.0; k2 += 1
+e0 = S["end"]["s"]
+pad([hz(50), hz(57), hz(62), hz(65)], e0, TOTAL+0.2, g=0.13, cutoff=1400)
+for j, n in enumerate([62, 65, 69, 74, 72, 69, 74]):
+    add(mus, pl(round(hz(n), 2)), e0+0.3+j*0.42, 0.16)
+
