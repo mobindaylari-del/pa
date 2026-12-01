@@ -1,0 +1,35 @@
+# ===== EP9 SFX =====
+def creak(dur=1.6, g=1.0):
+    t = np.arange(int(dur*SR))/SR; f = 90+40*np.sin(2*np.pi*0.7*t)+rng.uniform(0, 8, len(t))
+    x = np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*(0.5+0.5*np.sin(2*np.pi*13*t))
+    return fade(bp(x, 300, 2500), 0.1, 0.4)*g
+def doorbang(g=1.0):
+    n = int(0.5*SR); x = lp(rng.standard_normal(n), 1400)*env_exp(n, 0.03) + thump(70, 0.5)[:n]*1.2
+    return reverb(x, 1.0, 0.35, 0.25)*g
+def shutter(g=1.0):
+    n = int(0.12*SR); x = hp(rng.standard_normal(n), 2500)*env_exp(n, 0.012)
+    return np.concatenate([x, np.zeros(int(0.05*SR)), x*0.7])*g
+def engine(dur=3.0, g=1.0):
+    t = np.arange(int(dur*SR))/SR; x = np.sign(np.sin(2*np.pi*(38+3*np.sin(2*np.pi*0.5*t))*t))*0.5 + lp(rng.standard_normal(len(t)), 300)
+    return fade(lp(x, 600), 0.4, 0.6)*g
+add(sfx, impact(0.30, 46), 0.02)
+for k in range(10): add(sfx, click(0.10, 4000), 0.35+k*0.11)
+add(sfx, whoosh(0.6, 200, 2500, 0.15), S["block"]["s"]-0.25)
+add(sfx, impact(0.35, 48), L["block"][0]["s"]-0.05)
+for k in range(4): add(sfx, step(0.11), S["out"]["s"]+0.0+k*0.3)
+add(sfx, doorbang(0.4), S["out"]["s"]+0.45)
+add(sfx, creak(1.0, 0.06), S["out"]["s"]+0.6)
+add(sfx, whoosh(0.5, 200, 2500, 0.14), S["plan"]["s"]-0.2)
+add(sfx, whoosh(1.0, 150, 1500, 0.2), S["lastnight"]["s"]-0.4); add(sfx, paper(0.4, 0.12), S["lastnight"]["s"]+0.8)
+add(sfx, whoosh(0.5, 200, 2500, 0.12), S["kid"]["s"]-0.2)
+add(sfx, impact(0.35, 46), L["kid"][0]["e"]+0.2)
+add(sfx, whoosh(0.6, 150, 1500, 0.15), S["window"]["s"]-0.2); add(sfx, engine(2.0, 0.08), S["window"]["s"]+0.1)
+add(sfx, engine(3.2, 0.12), S["street9"]["s"])
+add(sfx, shutter(0.35), S["street9"]["s"]+1.7); add(sfx, shutter(0.3), S["street9"]["s"]+2.3)
+add(sfx, whoosh(0.6, 200, 2500, 0.15), S["sms9"]["s"]-0.25)
+for i in range(3): add(sfx, buzz(0.32, 0.06), S["sms9"]["s"]+0.5+i*0.8)
+add(sfx, impact(0.8, 42), S["choice"]["s"]-0.04)
+add(sfx, whoosh(0.6, 300, 4000, 0.18), S["choice"]["s"]+0.2); add(sfx, whoosh(0.6, 300, 4000, 0.18), S["choice"]["s"]+0.3)
+add(sfx, whoosh(0.9, 200, 3000, 0.2), S["end"]["s"]-0.3)
+add(sfx, click(0.5, 2000), C["tap"]); add(sfx, ding(0.12), C["tap"]+0.05)
+

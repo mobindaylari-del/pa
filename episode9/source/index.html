@@ -1,0 +1,79 @@
+<!doctype html>
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Vz;font-weight:400;src:url(fonts/vazirmatn-arabic-400-normal.woff2)}
+@font-face{font-family:Vz;font-weight:500;src:url(fonts/vazirmatn-arabic-500-normal.woff2)}
+@font-face{font-family:Vz;font-weight:700;src:url(fonts/vazirmatn-arabic-700-normal.woff2)}
+@font-face{font-family:Vz;font-weight:800;src:url(fonts/vazirmatn-arabic-800-normal.woff2)}
+@font-face{font-family:Vz;font-weight:900;src:url(fonts/vazirmatn-arabic-900-normal.woff2)}
+@font-face{font-family:Vz;font-weight:400;src:url(fonts/vazirmatn-latin-400-normal.woff2);unicode-range:U+0000-00FF}
+@font-face{font-family:Vz;font-weight:700;src:url(fonts/vazirmatn-latin-700-normal.woff2);unicode-range:U+0000-00FF}
+@font-face{font-family:Vz;font-weight:800;src:url(fonts/vazirmatn-latin-800-normal.woff2);unicode-range:U+0000-00FF}
+@font-face{font-family:Vz;font-weight:900;src:url(fonts/vazirmatn-latin-900-normal.woff2);unicode-range:U+0000-00FF}
+@font-face{font-family:Lz;src:url(fonts/lalezar-arabic-400-normal.woff2)}
+@font-face{font-family:Lz;src:url(fonts/lalezar-latin-400-normal.woff2);unicode-range:U+0000-00FF}
+@font-face{font-family:Hand;font-weight:700;src:url(fonts/marhey-arabic-700-normal.woff2)}
+@font-face{font-family:Hand;font-weight:500;src:url(fonts/marhey-arabic-500-normal.woff2)}
+@font-face{font-family:Mono;font-weight:500;src:url(fonts/jetbrains-mono-latin-500-normal.woff2)}
+@font-face{font-family:Mono;font-weight:700;src:url(fonts/jetbrains-mono-latin-700-normal.woff2)}
+@font-face{font-family:Mono;font-weight:800;src:url(fonts/jetbrains-mono-latin-800-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#07090d}
+body{font-family:Vz,sans-serif;color:#fff}
+#stage{position:absolute;inset:0;overflow:hidden;background:#07090d}
+#world{position:absolute;inset:0;z-index:0}
+#hdr,#cap{z-index:5}#vig{z-index:6}#grain{z-index:7}#black{z-index:8}#flash{z-index:9}
+.scene{position:absolute;inset:0;opacity:0;overflow:hidden;will-change:transform,opacity}
+.scene svg.bg{position:absolute;inset:0;width:1080px;height:1920px}
+.abs{position:absolute}
+#grain{position:absolute;inset:-200px;pointer-events:none;opacity:.10;mix-blend-mode:overlay;background-repeat:repeat}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 80% 70% at 50% 45%,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#black{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+/* header */
+#hdr{position:absolute;top:90px;right:52px;background:rgba(8,10,14,.42);padding:8px 20px 10px;border-radius:14px;display:flex;align-items:center;gap:14px;font-weight:800;font-size:30px;letter-spacing:0;opacity:0;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+#hdr .ep{color:#f5a524;font-weight:800}
+#hdr .dot{opacity:.6}
+/* captions */
+#cap{position:absolute;left:70px;right:70px;top:1420px;text-align:center;direction:rtl}
+#cap .tag{display:inline-block;font-weight:800;font-size:30px;padding:4px 18px 6px;border-radius:10px;margin-bottom:14px;opacity:0}
+#cap .tag.landlady{background:#f0a3ab;color:#3b0d16}
+#cap .tag.you{background:#f5a524;color:#2a1600}
+#cap .tag.behrouz{background:#8fb8ff;color:#0b1a33}
+#cap .tag.bdoor{background:#8fb8ff;color:#0b1a33}
+#cap .tag.bphone{background:#8fb8ff;color:#0b1a33}
+#cap .tag.mansour{background:#d9d6d0;color:#2a2a2a}
+#cap .tag.leila{background:#7fd6cb;color:#0b2a26}
+#cap .tag.phone{position:static;background:#b9a6ff;color:#160b33;border:none;border-radius:10px;box-shadow:none;overflow:visible}
+#cap::before{content:'';position:absolute;left:-120px;right:-120px;top:-60px;bottom:-70px;background:radial-gradient(ellipse 50% 50% at 50% 55%,rgba(0,0,0,.42),rgba(0,0,0,0));z-index:-1}
+#cap .line{font-weight:900;font-size:64px;line-height:1.45;text-shadow:0 0 2px rgba(0,0,0,.9),0 0 6px rgba(0,0,0,.7),0 4px 18px rgba(0,0,0,.85),0 2px 3px rgba(0,0,0,.9)}
+#cap .w{display:inline-block;transition:none;white-space:nowrap}
+/* hook titles */
+.ttl{position:absolute;right:110px;font-family:Lz;line-height:1.05;text-shadow:0 6px 24px rgba(0,0,0,.6);white-space:nowrap}
+.ttl.box{background:#f5a524;color:#120c02;padding:6px 26px 0;border-radius:6px;box-shadow:0 8px 40px rgba(245,165,36,.35)}
+.badge{font-family:Vz;font-weight:800;border:3px solid #f5a524;color:#f5a524;padding:10px 34px;font-size:44px;border-radius:6px;background:rgba(0,0,0,.35)}
+/* phone ui */
+.phone{position:absolute;border-radius:70px;background:#0b0d12;border:6px solid #2a2f3a;box-shadow:0 40px 120px rgba(0,0,0,.7),inset 0 0 0 3px #11141b;overflow:hidden}
+.notch{position:absolute;top:22px;left:50%;width:150px;height:40px;margin-left:-75px;background:#000;border-radius:24px;z-index:5}
+.card{position:absolute;border-radius:28px}
+.mono{font-family:Mono;direction:ltr;unicode-bidi:isolate}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="world"></div>
+  <div id="hdr"><svg width="44" height="36" viewBox="0 0 44 36"><rect x="2" y="2" width="17" height="32" rx="2" fill="none" stroke="#fff" stroke-width="3"/><rect x="25" y="2" width="17" height="32" rx="2" fill="#fff"/><circle cx="15" cy="19" r="1.8" fill="#fff"/><circle cx="29" cy="19" r="1.8" fill="#0b0d12"/></svg><span>درِ زیرزمین</span><span class="dot">·</span><span class="ep">قسمت ۹</span></div>
+  <div id="cap"><div class="tag" id="tag"></div><div class="line" id="capline"></div></div>
+  <div id="vig"></div>
+  <div id="grain"></div>
+  <div id="black"></div>
+  <div id="flash"></div>
+</div>
+<script src="timeline.js"></script>
+<script src="ads.js"></script>
+<script src="chars.js"></script>
+<script src="scenes.js"></script>
+</body>
+</html>
