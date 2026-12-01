@@ -1,0 +1,47 @@
+# ===== EP8 SFX =====
+def chain(g=1.0, n=7, dur=0.7):
+    out = np.zeros(int((dur+0.5)*SR))
+    for k in range(n):
+        s = int(rng.uniform(0, dur)*SR); f = rng.uniform(2400, 4200); x = (tone(f, 0.18)+0.5*tone(f*1.47, 0.18))
+        x = x*env_exp(len(x), 0.03); x[:int(0.004*SR)] += hp(rng.standard_normal(int(0.004*SR)), 3000)*0.6
+        if s+len(x) < len(out): out[s:s+len(x)] += x*rng.uniform(.4, 1)
+    return reverb(out, 0.8, 0.25, 0.25)*g
+def creak(dur=1.6, g=1.0):
+    t = np.arange(int(dur*SR))/SR; f = 90+40*np.sin(2*np.pi*0.7*t)+rng.uniform(0, 8, len(t))
+    x = np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*(0.5+0.5*np.sin(2*np.pi*13*t))
+    return fade(bp(x, 300, 2500), 0.1, 0.4)*g
+def doorbang(g=1.0):
+    n = int(0.5*SR); x = lp(rng.standard_normal(n), 1400)*env_exp(n, 0.03) + thump(70, 0.5)[:n]*1.2
+    return reverb(x, 1.0, 0.35, 0.25)*g
+def meow(g=1.0):
+    d = 0.7; t = np.arange(int(d*SR))/SR; f = 700+300*np.sin(np.pi*t/d)
+    x = np.sin(2*np.pi*np.cumsum(f)/SR)+0.4*np.sin(4*np.pi*np.cumsum(f)/SR)
+    return fade(bp(x, 400, 3000)*np.sin(np.pi*t/d)**0.6, 0.02, 0.15)*g
+def clink(g=1.0):
+    n = int(0.6*SR); x = (tone(3100, 0.6)+0.6*tone(4700, 0.6))[:n]*env_exp(n, 0.08)
+    return reverb(x, 0.6, 0.3, 0.2)*g
+add(sfx, impact(0.30, 46), 0.02)
+for k in range(10): add(sfx, click(0.10, 4000), 0.35+k*0.11)
+add(sfx, whoosh(0.6, 200, 2500, 0.15), S["hide"]["s"]-0.25)
+for kn in C["knocks"]:
+    gg = 0.5 if kn < S["walk"]["s"] else 0.28
+    add(sfx, doorbang(gg), kn)
+for k in range(4): add(sfx, step(0.09), S["walk"]["s"]+0.2+k*0.4)
+add(sfx, creak(1.0, 0.06), L["walk"][2]["e"]-0.3); add(sfx, thump(120, 0.25), L["walk"][2]["e"]+0.2, 0.3)
+add(sfx, chain(0.16, 8, 0.5), S["door8"]["s"]+0.1); add(sfx, impact(0.5, 50), S["door8"]["s"]+0.55)
+for k in range(4): add(sfx, step(0.12), S["door8"]["s"]+0.9+k*0.32)
+add(sfx, whoosh(0.5, 200, 2500, 0.14), S["living8"]["s"]-0.2)
+add(sfx, clink(0.08), L["living8"][3]["s"]-0.2)
+for k in range(6): add(sfx, step(0.1), S["search"]["s"]+0.3+k*0.35)
+add(sfx, meow(0.07), S["search"]["s"]+1.2)
+add(sfx, impact(0.35, 46), S["search"]["s"]+(S["search"]["e"]-S["search"]["s"])*0.55)
+add(sfx, whoosh(1.0, 150, 1500, 0.2), S["flash"]["s"]-0.4); add(sfx, creak(0.9, 0.05), S["flash"]["s"]+0.6)
+add(sfx, whoosh(0.6, 200, 2500, 0.15), S["phone8"]["s"]-0.25); add(sfx, buzz(0.38, 0.07), S["phone8"]["s"]+0.6)
+add(sfx, whoosh(0.5, 200, 2500, 0.14), S["paper"]["s"]-0.2); add(sfx, paper(0.4, 0.14), L["paper"][1]["s"]-0.1)
+add(sfx, whoosh(0.6, 150, 1500, 0.16), S["hand"]["s"]-0.2); add(sfx, click(0.25, 1500), S["hand"]["s"]+0.9)
+add(sfx, creak(0.8, 0.05), S["hand"]["e"]-0.9)
+add(sfx, impact(0.8, 42), S["choice"]["s"]-0.04)
+add(sfx, whoosh(0.6, 300, 4000, 0.18), S["choice"]["s"]+0.2); add(sfx, whoosh(0.6, 300, 4000, 0.18), S["choice"]["s"]+0.3)
+add(sfx, whoosh(0.9, 200, 3000, 0.2), S["end"]["s"]-0.3)
+add(sfx, click(0.5, 2000), C["tap"]); add(sfx, ding(0.12), C["tap"]+0.05)
+
