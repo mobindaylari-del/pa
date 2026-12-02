@@ -1,0 +1,12 @@
+{"el":"../el1/",
+ "units":{"narrA":[["hook",0],["hook",1],["hook",2],["alert",0],["alert",1],["alert",2]],
+  "pa":[["shop",0],["shop",1]],
+  "you":[["locked",0],["glass",0],["glass",1]],
+  "kemal":[["kemal",0],["kemal",1],["risk",0]],
+  "hatice":[["group",0],["group",1]],
+  "bardia":[["live",0],["live",1]],
+  "moradi":[["moradi",0]],
+  "elnaz":[["toy",0]],
+  "narrB":[["choice",0],["choice",1],["choice",2],["choice",3],["end",0]]},
+ "split":{"hatice":[[1.62,2.08]]},
+ "pick":{}}
