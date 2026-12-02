@@ -1,0 +1,41 @@
+# ===== EP13 MUSIC =====
+a0, a1 = 0.0, S["keys13"]["s"]
+pad([hz(36), hz(43), hz(48)], a0, a1+0.6, g=0.15, cutoff=460)
+eerie = tone(lambda t: hz(84)*(1+0.004*np.sin(2*np.pi*5*t)), a1)*0.5
+add(mus, lp(fade(eerie, 1.0, 0.5), 3000), 0.0, 0.025)
+k0, k1 = S["keys13"]["s"], S["notebook"]["s"]
+pad([hz(37), hz(44), hz(49)], k0-0.2, k1+0.4, g=0.16, cutoff=430)
+bt = k0+0.3
+while bt < k1-0.2:
+    add(mus, thump(48), bt, 0.22); add(mus, thump(48), bt+0.2, 0.13); bt += 0.9
+n0, n1 = S["notebook"]["s"], S["morning13"]["s"]
+pad([hz(38), hz(45), hz(50)], n0-0.2, n1+0.3, g=0.12, cutoff=520)
+mb = [76, 79, 83, 81, 79, 76, 74, 76]; t = n0+0.3; i = 0
+while t < S["caught"]["s"]:
+    add(mus, pl(round(hz(mb[i % 8]), 2)), t, 0.045); t += 0.62; i += 1
+eerie2 = tone(lambda t: hz(86)*(1+0.004*np.sin(2*np.pi*4*t)), n1-n0)*0.5
+add(mus, lp(fade(eerie2, 1.0, 0.5), 3000), n0, 0.02)
+m0, m1 = S["morning13"]["s"], S["choice"]["s"]
+pad([hz(41), hz(48), hz(53)], m0-0.2, m1, g=0.14, cutoff=600)
+bt = m0+0.3
+while bt < m1-0.2:
+    add(mus, thump(49), bt, 0.28); add(mus, thump(49), bt+0.2, 0.16); bt += 0.66
+rs = S["morning13"]["e"]-2.2; rd = m1-rs
+ns = rng.standard_normal(int(rd*SR)); ramp = np.linspace(0, 1, len(ns))**2
+add(mus, fade(bp(ns, 400, 6000)*ramp + 0.12*tone(lambda t: 200+1600*(t/rd)**2, rd, 'saw')*ramp, 0.5, 0.01), rs, 0.08)
+c0, c1 = S["choice"]["s"], S["end"]["s"]
+pad([hz(38), hz(45), hz(53)], c0+0.2, c1+0.5, g=0.12, cutoff=600)
+tick = bp(rng.standard_normal(int(0.03*SR)), 2000, 7000)*env_exp(int(0.03*SR), 0.006)
+tt = c0 + 0.5; k2 = 0
+while tt < c1 - 0.1:
+    add(mus, tick, tt, 0.18 if k2 % 2 == 0 else 0.11)
+    if k2 % 4 == 0: add(mus, thump(46, 0.5), tt, 0.25)
+    tt += 0.5; k2 += 1
+seq2 = [62, 65, 69, 70, 69, 65]; tt = c0 + 1.0; k2 = 0
+while tt < c1 - 0.5:
+    add(mus, pl(round(hz(seq2[k2 % 6]), 2)), tt, 0.07); tt += 1.0; k2 += 1
+e0 = S["end"]["s"]
+pad([hz(50), hz(57), hz(62), hz(65)], e0, TOTAL+0.2, g=0.13, cutoff=1400)
+for j, n in enumerate([62, 65, 69, 74, 72, 69, 74]):
+    add(mus, pl(round(hz(n), 2)), e0+0.3+j*0.42, 0.16)
+
