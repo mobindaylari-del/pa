@@ -1,0 +1,27 @@
+# ===== EP14 MUSIC =====
+a0, a1 = 0.0, S["drill"]["s"]
+pad([hz(36), hz(43), hz(48)], a0, a1+0.6, g=0.15, cutoff=460)
+eerie = tone(lambda t: hz(84)*(1+0.004*np.sin(2*np.pi*5*t)), a1)*0.5
+add(mus, lp(fade(eerie, 1.0, 0.5), 3000), 0.0, 0.025)
+d0, d1 = S["drill"]["s"], S["talk"]["s"]
+pad([hz(37), hz(44), hz(49)], d0-0.2, d1+0.4, g=0.15, cutoff=430)
+t0, t1 = S["talk"]["s"], S["quake"]["s"]
+pad([hz(45), hz(52), hz(57), hz(60)], t0, t1+0.5, g=0.1, cutoff=800)
+seq = [69, 72, 76, 74, 72, 69, 67, 69]; t = t0+0.5; i = 0
+while t < t1-0.4:
+    add(mus, pl(round(hz(seq[i % 8]), 2)), t, 0.06 if i % 4 else 0.09); t += 0.85; i += 1
+h0 = S["hands"]["s"]
+pad([hz(48), hz(55), hz(60), hz(64)], h0, t1+0.2, g=0.08, cutoff=1100)
+q0, q1 = S["quake"]["s"], S["rubble"]["s"]
+pad([hz(31), hz(38), hz(43)], q0, q1, g=0.16, cutoff=300)
+r0, r1 = S["rubble"]["s"], S["facts"]["s"]
+pad([hz(40), hz(47), hz(52)], r0+0.5, r1+0.6, g=0.08, cutoff=600)
+f0, f1 = S["facts"]["s"], TOTAL
+pad([hz(38), hz(45), hz(50), hz(57)], f0, S["final"]["s"]+0.6, g=0.11, cutoff=700)
+for j, n in enumerate([62, 65, 69, 67, 65, 62]):
+    add(mus, pl(round(hz(n), 2)), f0+1.0+j*3.8, 0.07)
+e0 = S["final"]["s"]
+pad([hz(50), hz(57), hz(62), hz(66)], e0, TOTAL+0.2, g=0.12, cutoff=1300)
+for j, n in enumerate([62, 66, 69, 74]):
+    add(mus, pl(round(hz(n), 2)), e0+0.6+j*0.7, 0.12)
+
