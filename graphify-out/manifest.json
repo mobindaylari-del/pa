@@ -1,0 +1,2114 @@
+{
+  "episode10/source/ads.js": {
+    "mtime": 1796154021.6850863,
+    "seen": 1796301160.943336,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "episode10/source/chars.js": {
+    "mtime": 1796154021.685108,
+    "seen": 1796301160.9433455,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode10/source/el_build.py": {
+    "mtime": 1796154021.685128,
+    "seen": 1796301160.9433496,
+    "ast_hash": "6bbffcd65eb3ee41de93bc96bc975a9a",
+    "semantic_hash": "6bbffcd65eb3ee41de93bc96bc975a9a"
+  },
+  "episode10/source/ep10_scenes.js": {
+    "mtime": 1796154021.6851404,
+    "seen": 1796301160.9433515,
+    "ast_hash": "55eae85d593c36f64c3b5edda2ec125a",
+    "semantic_hash": "55eae85d593c36f64c3b5edda2ec125a"
+  },
+  "episode10/source/make_srt.py": {
+    "mtime": 1796154021.6851945,
+    "seen": 1796301160.943354,
+    "ast_hash": "69ee674652c0d89a170551d5f4d70b38",
+    "semantic_hash": "69ee674652c0d89a170551d5f4d70b38"
+  },
+  "episode10/source/mix.py": {
+    "mtime": 1796154021.6852176,
+    "seen": 1796301160.9433553,
+    "ast_hash": "d5b48ec666b93204edbdcf076ab98a10",
+    "semantic_hash": "d5b48ec666b93204edbdcf076ab98a10"
+  },
+  "episode10/source/pick.json": {
+    "mtime": 1796154021.6852398,
+    "seen": 1796301160.9433575,
+    "ast_hash": "8fc8f4622c80a0f8d219e750d101efa6",
+    "semantic_hash": "8fc8f4622c80a0f8d219e750d101efa6"
+  },
+  "episode10/source/render.js": {
+    "mtime": 1796154021.68525,
+    "seen": 1796301160.943359,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode10/source/scenes.js": {
+    "mtime": 1796154021.6852624,
+    "seen": 1796301160.9433856,
+    "ast_hash": "f6f3f96a8a82f2440842cef65c6e0d1c",
+    "semantic_hash": "f6f3f96a8a82f2440842cef65c6e0d1c"
+  },
+  "episode10/source/script.json": {
+    "mtime": 1796154021.6853473,
+    "seen": 1796301160.9433882,
+    "ast_hash": "b8801d615698c4d76a3ab98749a00dfa",
+    "semantic_hash": "b8801d615698c4d76a3ab98749a00dfa"
+  },
+  "episode10/source/script_timed.json": {
+    "mtime": 1796154021.6853607,
+    "seen": 1796301160.94339,
+    "ast_hash": "0a92254ad7610169b8ae151d45b937f4",
+    "semantic_hash": "0a92254ad7610169b8ae151d45b937f4"
+  },
+  "episode10/source/snap.js": {
+    "mtime": 1796154021.685375,
+    "seen": 1796301160.9433935,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode10/source/timeline.js": {
+    "mtime": 1796154021.6853878,
+    "seen": 1796301160.9433956,
+    "ast_hash": "d04925a004695dbd999179140f6d99b3",
+    "semantic_hash": "d04925a004695dbd999179140f6d99b3"
+  },
+  "episode10/source/timeline.json": {
+    "mtime": 1796154021.6854064,
+    "seen": 1796301160.943397,
+    "ast_hash": "1ae910b9ed3e14220977debe3226fa7c",
+    "semantic_hash": "1ae910b9ed3e14220977debe3226fa7c"
+  },
+  "episode10/source/timeline.py": {
+    "mtime": 1796154021.6854222,
+    "seen": 1796301160.943399,
+    "ast_hash": "335646c0a361707cb04a0e5774190b9b",
+    "semantic_hash": "335646c0a361707cb04a0e5774190b9b"
+  },
+  "episode11/source/ads.js": {
+    "mtime": 1796159493.1654925,
+    "seen": 1796301160.9434006,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "episode11/source/chars.js": {
+    "mtime": 1796159493.1655145,
+    "seen": 1796301160.9434025,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode11/source/el_build.py": {
+    "mtime": 1796159493.1655395,
+    "seen": 1796301160.9434042,
+    "ast_hash": "9a0108a9a1a089fc34a338c42b5095ad",
+    "semantic_hash": "9a0108a9a1a089fc34a338c42b5095ad"
+  },
+  "episode11/source/ep11_scenes.js": {
+    "mtime": 1796159493.1655533,
+    "seen": 1796301160.943406,
+    "ast_hash": "03bc2502c14bade5e1e8f95a7930b568",
+    "semantic_hash": "03bc2502c14bade5e1e8f95a7930b568"
+  },
+  "episode11/source/make_srt.py": {
+    "mtime": 1796159493.1655893,
+    "seen": 1796301160.9434075,
+    "ast_hash": "69ee674652c0d89a170551d5f4d70b38",
+    "semantic_hash": "69ee674652c0d89a170551d5f4d70b38"
+  },
+  "episode11/source/mix.py": {
+    "mtime": 1796159493.1656046,
+    "seen": 1796301160.9434094,
+    "ast_hash": "351dd87df015c51a9e3e9134fab0469f",
+    "semantic_hash": "351dd87df015c51a9e3e9134fab0469f"
+  },
+  "episode11/source/pick.json": {
+    "mtime": 1796159493.1656265,
+    "seen": 1796301160.9434114,
+    "ast_hash": "744bb1716f3f6d13fb00f1b72e2601cd",
+    "semantic_hash": "744bb1716f3f6d13fb00f1b72e2601cd"
+  },
+  "episode11/source/render.js": {
+    "mtime": 1796159493.1656396,
+    "seen": 1796301160.9434137,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode11/source/scenes.js": {
+    "mtime": 1796159493.1656523,
+    "seen": 1796301160.9434159,
+    "ast_hash": "df72e353b03e1612d41184faadcb8d72",
+    "semantic_hash": "df72e353b03e1612d41184faadcb8d72"
+  },
+  "episode11/source/script.json": {
+    "mtime": 1796159493.1657362,
+    "seen": 1796301160.9434175,
+    "ast_hash": "dd38b13af96d14daded237fe9c482748",
+    "semantic_hash": "dd38b13af96d14daded237fe9c482748"
+  },
+  "episode11/source/script_timed.json": {
+    "mtime": 1796159493.1657505,
+    "seen": 1796301160.9434192,
+    "ast_hash": "9f0683996392d6b5dfdfa59ee3e05a8a",
+    "semantic_hash": "9f0683996392d6b5dfdfa59ee3e05a8a"
+  },
+  "episode11/source/snap.js": {
+    "mtime": 1796159493.1657686,
+    "seen": 1796301160.9434204,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode11/source/timeline.js": {
+    "mtime": 1796159493.1657822,
+    "seen": 1796301160.9434226,
+    "ast_hash": "911b35349d8633b51353e7c77e288dc8",
+    "semantic_hash": "911b35349d8633b51353e7c77e288dc8"
+  },
+  "episode11/source/timeline.json": {
+    "mtime": 1796159493.1657994,
+    "seen": 1796301160.9434242,
+    "ast_hash": "7d02881e7eb6f65871d10f64faf8c3cd",
+    "semantic_hash": "7d02881e7eb6f65871d10f64faf8c3cd"
+  },
+  "episode11/source/timeline.py": {
+    "mtime": 1796159493.165816,
+    "seen": 1796301160.9434254,
+    "ast_hash": "4a5ef2a8d06dc55b1aabff3701f0f765",
+    "semantic_hash": "4a5ef2a8d06dc55b1aabff3701f0f765"
+  },
+  "episode12/source/ads.js": {
+    "mtime": 1796189686.515485,
+    "seen": 1796301160.9434273,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "episode12/source/chars.js": {
+    "mtime": 1796189686.5158772,
+    "seen": 1796301160.9434292,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode12/source/el_build.py": {
+    "mtime": 1796189686.5161567,
+    "seen": 1796301160.9434307,
+    "ast_hash": "ce03524c05b2315a837aab8494a5955b",
+    "semantic_hash": "ce03524c05b2315a837aab8494a5955b"
+  },
+  "episode12/source/ep12_scenes.js": {
+    "mtime": 1796189686.5164254,
+    "seen": 1796301160.943432,
+    "ast_hash": "096a03ef049cc734ded1e0b75622b260",
+    "semantic_hash": "096a03ef049cc734ded1e0b75622b260"
+  },
+  "episode12/source/make_srt.py": {
+    "mtime": 1796189686.516919,
+    "seen": 1796301160.9434338,
+    "ast_hash": "69ee674652c0d89a170551d5f4d70b38",
+    "semantic_hash": "69ee674652c0d89a170551d5f4d70b38"
+  },
+  "episode12/source/mix.py": {
+    "mtime": 1796189686.5171769,
+    "seen": 1796301160.9434354,
+    "ast_hash": "3fbaa5af1f468b56b51f6e1004564a84",
+    "semantic_hash": "3fbaa5af1f468b56b51f6e1004564a84"
+  },
+  "episode12/source/pick.json": {
+    "mtime": 1796189686.5174038,
+    "seen": 1796301160.9434373,
+    "ast_hash": "af960ecf97f5c0f6c8fea19d5848b320",
+    "semantic_hash": "af960ecf97f5c0f6c8fea19d5848b320"
+  },
+  "episode12/source/render.js": {
+    "mtime": 1796189686.5175307,
+    "seen": 1796301160.9434388,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode12/source/scenes.js": {
+    "mtime": 1796189686.5179236,
+    "seen": 1796301160.9434404,
+    "ast_hash": "94d5a268e7db59016191bca304625c42",
+    "semantic_hash": "94d5a268e7db59016191bca304625c42"
+  },
+  "episode12/source/script.json": {
+    "mtime": 1796189686.5183353,
+    "seen": 1796301160.9434419,
+    "ast_hash": "dda165afcef3adafae3767703ae86555",
+    "semantic_hash": "dda165afcef3adafae3767703ae86555"
+  },
+  "episode12/source/script_timed.json": {
+    "mtime": 1796189686.5184984,
+    "seen": 1796301160.9434435,
+    "ast_hash": "f037d458853ccef8ee6ac05e3e999381",
+    "semantic_hash": "f037d458853ccef8ee6ac05e3e999381"
+  },
+  "episode12/source/snap.js": {
+    "mtime": 1796189686.5185797,
+    "seen": 1796301160.9434447,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode12/source/timeline.js": {
+    "mtime": 1796189686.5187368,
+    "seen": 1796301160.943446,
+    "ast_hash": "53da7a94879e770c2ab964db768477d1",
+    "semantic_hash": "53da7a94879e770c2ab964db768477d1"
+  },
+  "episode12/source/timeline.json": {
+    "mtime": 1796189686.5189476,
+    "seen": 1796301160.9434493,
+    "ast_hash": "934ccae86e1459bff8170ba13b13a3aa",
+    "semantic_hash": "934ccae86e1459bff8170ba13b13a3aa"
+  },
+  "episode12/source/timeline.py": {
+    "mtime": 1796189686.5190637,
+    "seen": 1796301160.943451,
+    "ast_hash": "a4d3de96d77e494bdd50776b36ae9c33",
+    "semantic_hash": "a4d3de96d77e494bdd50776b36ae9c33"
+  },
+  "episode13/source/ads.js": {
+    "mtime": 1796190133.1913178,
+    "seen": 1796301160.9434526,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "episode13/source/chars.js": {
+    "mtime": 1796190133.191337,
+    "seen": 1796301160.9434538,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode13/source/el_build.py": {
+    "mtime": 1796190133.1913574,
+    "seen": 1796301160.9434552,
+    "ast_hash": "80b09c7eb591246d5bdf8f623d3564e8",
+    "semantic_hash": "80b09c7eb591246d5bdf8f623d3564e8"
+  },
+  "episode13/source/ep13_scenes.js": {
+    "mtime": 1796190133.191369,
+    "seen": 1796301160.9434566,
+    "ast_hash": "01f01aa5e66d054819dce1d805b1351b",
+    "semantic_hash": "01f01aa5e66d054819dce1d805b1351b"
+  },
+  "episode13/source/make_srt.py": {
+    "mtime": 1796190133.1914003,
+    "seen": 1796301160.9434583,
+    "ast_hash": "69ee674652c0d89a170551d5f4d70b38",
+    "semantic_hash": "69ee674652c0d89a170551d5f4d70b38"
+  },
+  "episode13/source/mix.py": {
+    "mtime": 1796190133.1914108,
+    "seen": 1796301160.9434595,
+    "ast_hash": "9c032da66dd48a4481452e84f8021c2c",
+    "semantic_hash": "9c032da66dd48a4481452e84f8021c2c"
+  },
+  "episode13/source/pick.json": {
+    "mtime": 1796190133.1914248,
+    "seen": 1796301160.9434614,
+    "ast_hash": "abc1038e4eaf25c06f76b21a50fda71b",
+    "semantic_hash": "abc1038e4eaf25c06f76b21a50fda71b"
+  },
+  "episode13/source/render.js": {
+    "mtime": 1796190133.1914349,
+    "seen": 1796301160.9434626,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode13/source/scenes.js": {
+    "mtime": 1796190133.1914456,
+    "seen": 1796301160.9434648,
+    "ast_hash": "bbd0fa817bfbb0ad380af364f1732a0a",
+    "semantic_hash": "bbd0fa817bfbb0ad380af364f1732a0a"
+  },
+  "episode13/source/script.json": {
+    "mtime": 1796190133.19153,
+    "seen": 1796301160.943466,
+    "ast_hash": "37d934aee729ae8430a7622084f8b66f",
+    "semantic_hash": "37d934aee729ae8430a7622084f8b66f"
+  },
+  "episode13/source/script_timed.json": {
+    "mtime": 1796190133.1915421,
+    "seen": 1796301160.9434679,
+    "ast_hash": "f1a6877c3e93b1c16d71f2df30e3f4b2",
+    "semantic_hash": "f1a6877c3e93b1c16d71f2df30e3f4b2"
+  },
+  "episode13/source/snap.js": {
+    "mtime": 1796190133.1915605,
+    "seen": 1796301160.943469,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode13/source/timeline.js": {
+    "mtime": 1796190133.1915705,
+    "seen": 1796301160.9434705,
+    "ast_hash": "52d5e85fa69beb6faecb5717cfde37ff",
+    "semantic_hash": "52d5e85fa69beb6faecb5717cfde37ff"
+  },
+  "episode13/source/timeline.json": {
+    "mtime": 1796190133.1915843,
+    "seen": 1796301160.9434724,
+    "ast_hash": "7b69d9e56c3bb0d2faedcffd7556cd31",
+    "semantic_hash": "7b69d9e56c3bb0d2faedcffd7556cd31"
+  },
+  "episode13/source/timeline.py": {
+    "mtime": 1796190133.1915991,
+    "seen": 1796301160.9434743,
+    "ast_hash": "14f6f240a7aeec3c135f45a278dc0f29",
+    "semantic_hash": "14f6f240a7aeec3c135f45a278dc0f29"
+  },
+  "episode14/source/ads.js": {
+    "mtime": 1796190443.9005182,
+    "seen": 1796301160.9434755,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "episode14/source/chars.js": {
+    "mtime": 1796190443.9005358,
+    "seen": 1796301160.943477,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode14/source/el_build.py": {
+    "mtime": 1796190443.9005532,
+    "seen": 1796301160.9434788,
+    "ast_hash": "3b13824941d1ec54c213a7d3732ac69a",
+    "semantic_hash": "3b13824941d1ec54c213a7d3732ac69a"
+  },
+  "episode14/source/ep14_scenes.js": {
+    "mtime": 1796190443.9005628,
+    "seen": 1796301160.9434805,
+    "ast_hash": "02a06df25e118df1163c793eae3378bc",
+    "semantic_hash": "02a06df25e118df1163c793eae3378bc"
+  },
+  "episode14/source/make_srt.py": {
+    "mtime": 1796190443.9005876,
+    "seen": 1796301160.9434822,
+    "ast_hash": "69ee674652c0d89a170551d5f4d70b38",
+    "semantic_hash": "69ee674652c0d89a170551d5f4d70b38"
+  },
+  "episode14/source/mix.py": {
+    "mtime": 1796190443.9006028,
+    "seen": 1796301160.9434838,
+    "ast_hash": "c652ad00af83b5357723124db626fb1e",
+    "semantic_hash": "c652ad00af83b5357723124db626fb1e"
+  },
+  "episode14/source/pick.json": {
+    "mtime": 1796190443.9006217,
+    "seen": 1796301160.9434855,
+    "ast_hash": "0b9ca36c4bb095bc610a648754c8a8e7",
+    "semantic_hash": "0b9ca36c4bb095bc610a648754c8a8e7"
+  },
+  "episode14/source/render.js": {
+    "mtime": 1796190443.9006329,
+    "seen": 1796301160.943487,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode14/source/scenes.js": {
+    "mtime": 1796190443.9006414,
+    "seen": 1796301160.9434886,
+    "ast_hash": "7c3003d17bd5c5655cf783829fa7c03f",
+    "semantic_hash": "7c3003d17bd5c5655cf783829fa7c03f"
+  },
+  "episode14/source/script.json": {
+    "mtime": 1796190443.9007218,
+    "seen": 1796301160.9434903,
+    "ast_hash": "d0a97ae0bfa204ef243bc4570cda5f3e",
+    "semantic_hash": "d0a97ae0bfa204ef243bc4570cda5f3e"
+  },
+  "episode14/source/script_timed.json": {
+    "mtime": 1796190443.900732,
+    "seen": 1796301160.943492,
+    "ast_hash": "a11a5793200207d71f3f930c83d8e16c",
+    "semantic_hash": "a11a5793200207d71f3f930c83d8e16c"
+  },
+  "episode14/source/snap.js": {
+    "mtime": 1796190443.9007444,
+    "seen": 1796301160.9434934,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode14/source/tail.js": {
+    "mtime": 1796190443.900805,
+    "seen": 1796301160.9434955,
+    "ast_hash": "050b76de209bb9390361efdedfbb49c0",
+    "semantic_hash": "050b76de209bb9390361efdedfbb49c0"
+  },
+  "episode14/source/timeline.js": {
+    "mtime": 1796190443.9007528,
+    "seen": 1796301160.943497,
+    "ast_hash": "3930b421dd9ab04d6d04a983d370aef3",
+    "semantic_hash": "3930b421dd9ab04d6d04a983d370aef3"
+  },
+  "episode14/source/timeline.json": {
+    "mtime": 1796190443.9007652,
+    "seen": 1796301160.9434986,
+    "ast_hash": "1c19c5e0a80edcc68fc5d76591962c1c",
+    "semantic_hash": "1c19c5e0a80edcc68fc5d76591962c1c"
+  },
+  "episode14/source/timeline.py": {
+    "mtime": 1796190443.9007788,
+    "seen": 1796301160.9435003,
+    "ast_hash": "f458b615180b1f6d413bb656becccc4b",
+    "semantic_hash": "f458b615180b1f6d413bb656becccc4b"
+  },
+  "episode2/source/chars.js": {
+    "mtime": 1795932898.774209,
+    "seen": 1796301160.9435022,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode2/source/el_build.py": {
+    "mtime": 1795932898.7743552,
+    "seen": 1796301160.9435036,
+    "ast_hash": "ebd67e327cffbc2e5d8bdf6b22e4c070",
+    "semantic_hash": "ebd67e327cffbc2e5d8bdf6b22e4c070"
+  },
+  "episode2/source/ep2_scenes.js": {
+    "mtime": 1795932898.7742777,
+    "seen": 1796301160.943505,
+    "ast_hash": "334426036e40faef838294630f2d6fea",
+    "semantic_hash": "334426036e40faef838294630f2d6fea"
+  },
+  "episode2/source/make_srt.py": {
+    "mtime": 1795932898.7743785,
+    "seen": 1796301160.9435072,
+    "ast_hash": "33d14af7c819e0f16cd05c093df2b5d4",
+    "semantic_hash": "33d14af7c819e0f16cd05c093df2b5d4"
+  },
+  "episode2/source/mix.py": {
+    "mtime": 1795932898.7743263,
+    "seen": 1796301160.9435086,
+    "ast_hash": "c6360d22987e3acea53f90663c052431",
+    "semantic_hash": "c6360d22987e3acea53f90663c052431"
+  },
+  "episode2/source/pick.json": {
+    "mtime": 1795932898.774603,
+    "seen": 1796301160.9435103,
+    "ast_hash": "b8ff32f6b87d728fefb6229ae803ad16",
+    "semantic_hash": "b8ff32f6b87d728fefb6229ae803ad16"
+  },
+  "episode2/source/render.js": {
+    "mtime": 1795932898.7743926,
+    "seen": 1796301160.9435117,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode2/source/scenes.js": {
+    "mtime": 1795932898.774236,
+    "seen": 1796301160.9435134,
+    "ast_hash": "93186553f47a762f67761c11e6a0b59a",
+    "semantic_hash": "93186553f47a762f67761c11e6a0b59a"
+  },
+  "episode2/source/script.json": {
+    "mtime": 1795932898.7744186,
+    "seen": 1796301160.9435148,
+    "ast_hash": "ec706dcc066228eb8e2e93738cb39d8a",
+    "semantic_hash": "ec706dcc066228eb8e2e93738cb39d8a"
+  },
+  "episode2/source/script_timed.json": {
+    "mtime": 1795932898.7744992,
+    "seen": 1796301160.943517,
+    "ast_hash": "c408e40b184082ce3f4878ecc0e2901d",
+    "semantic_hash": "c408e40b184082ce3f4878ecc0e2901d"
+  },
+  "episode2/source/snap.js": {
+    "mtime": 1795932898.7744048,
+    "seen": 1796301160.9435198,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode2/source/timeline.js": {
+    "mtime": 1795932898.774556,
+    "seen": 1796301160.9435213,
+    "ast_hash": "bf99a3549b2152850d81aeb2ae565e65",
+    "semantic_hash": "bf99a3549b2152850d81aeb2ae565e65"
+  },
+  "episode2/source/timeline.json": {
+    "mtime": 1795932898.7745798,
+    "seen": 1796301160.9435225,
+    "ast_hash": "588276d75e201f88edefcbdbaeecc57a",
+    "semantic_hash": "588276d75e201f88edefcbdbaeecc57a"
+  },
+  "episode2/source/timeline.py": {
+    "mtime": 1795932898.7742996,
+    "seen": 1796301160.9435241,
+    "ast_hash": "dac2f2e0c2a4c9e52e157705a40e9b25",
+    "semantic_hash": "dac2f2e0c2a4c9e52e157705a40e9b25"
+  },
+  "episode3/source/ads.js": {
+    "mtime": 1795938061.2898734,
+    "seen": 1796301160.9435253,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "episode3/source/chars.js": {
+    "mtime": 1795938061.2897668,
+    "seen": 1796301160.9435272,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode3/source/el_build.py": {
+    "mtime": 1795938061.289913,
+    "seen": 1796301160.943529,
+    "ast_hash": "8ae5339456becaa083d54f035f11312b",
+    "semantic_hash": "8ae5339456becaa083d54f035f11312b"
+  },
+  "episode3/source/ep3_scenes.js": {
+    "mtime": 1795938061.2898262,
+    "seen": 1796301160.9435303,
+    "ast_hash": "8132bc4cf1c3fc6868c00cfcabe38893",
+    "semantic_hash": "8132bc4cf1c3fc6868c00cfcabe38893"
+  },
+  "episode3/source/make_srt.py": {
+    "mtime": 1795938061.2899222,
+    "seen": 1796301160.9435318,
+    "ast_hash": "33d14af7c819e0f16cd05c093df2b5d4",
+    "semantic_hash": "33d14af7c819e0f16cd05c093df2b5d4"
+  },
+  "episode3/source/mix.py": {
+    "mtime": 1795938061.2898962,
+    "seen": 1796301160.9435334,
+    "ast_hash": "02bbd6e74dcc4dab89a2f1913f2b3beb",
+    "semantic_hash": "02bbd6e74dcc4dab89a2f1913f2b3beb"
+  },
+  "episode3/source/pick.json": {
+    "mtime": 1795938061.2900205,
+    "seen": 1796301160.943535,
+    "ast_hash": "8d7b7f36acbd531f4414482879a248c8",
+    "semantic_hash": "8d7b7f36acbd531f4414482879a248c8"
+  },
+  "episode3/source/render.js": {
+    "mtime": 1795938061.2899325,
+    "seen": 1796301160.9435368,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode3/source/scenes.js": {
+    "mtime": 1795941675.3132005,
+    "seen": 1796301160.9435382,
+    "ast_hash": "9982e26367e07902aedb08194524bbf1",
+    "semantic_hash": "9982e26367e07902aedb08194524bbf1"
+  },
+  "episode3/source/script.json": {
+    "mtime": 1795938061.2899537,
+    "seen": 1796301160.9435399,
+    "ast_hash": "dbf16762a18c8dad37527744a9804ab4",
+    "semantic_hash": "dbf16762a18c8dad37527744a9804ab4"
+  },
+  "episode3/source/script_timed.json": {
+    "mtime": 1795938061.2899704,
+    "seen": 1796301160.9435413,
+    "ast_hash": "f33123f20835c7b673122a2909f5e6a2",
+    "semantic_hash": "f33123f20835c7b673122a2909f5e6a2"
+  },
+  "episode3/source/snap.js": {
+    "mtime": 1795938061.2899432,
+    "seen": 1796301160.9435425,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode3/source/timeline.js": {
+    "mtime": 1795938061.289988,
+    "seen": 1796301160.943544,
+    "ast_hash": "ff3b48d21baedb08a8b67ed2cd5817ae",
+    "semantic_hash": "ff3b48d21baedb08a8b67ed2cd5817ae"
+  },
+  "episode3/source/timeline.json": {
+    "mtime": 1795938061.2900038,
+    "seen": 1796301160.943545,
+    "ast_hash": "d6152f0e696d2b4618dde9a09aa2d552",
+    "semantic_hash": "d6152f0e696d2b4618dde9a09aa2d552"
+  },
+  "episode3/source/timeline.py": {
+    "mtime": 1795938061.2898846,
+    "seen": 1796301160.9435472,
+    "ast_hash": "b645172703fbafee6e37b306e5b8b166",
+    "semantic_hash": "b645172703fbafee6e37b306e5b8b166"
+  },
+  "episode4/source/ads.js": {
+    "mtime": 1796131870.4655213,
+    "seen": 1796301160.9435487,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "episode4/source/chars.js": {
+    "mtime": 1796131870.4653893,
+    "seen": 1796301160.9435499,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode4/source/el_build.py": {
+    "mtime": 1796131870.465577,
+    "seen": 1796301160.9435515,
+    "ast_hash": "f7dd2030fd980459c56a9ceac1363e89",
+    "semantic_hash": "f7dd2030fd980459c56a9ceac1363e89"
+  },
+  "episode4/source/ep4_scenes.js": {
+    "mtime": 1796131870.465494,
+    "seen": 1796301160.943553,
+    "ast_hash": "185c5d3754b4e33fa37f948f9a668149",
+    "semantic_hash": "185c5d3754b4e33fa37f948f9a668149"
+  },
+  "episode4/source/make_srt.py": {
+    "mtime": 1796131870.4655914,
+    "seen": 1796301160.9435546,
+    "ast_hash": "33d14af7c819e0f16cd05c093df2b5d4",
+    "semantic_hash": "33d14af7c819e0f16cd05c093df2b5d4"
+  },
+  "episode4/source/mix.py": {
+    "mtime": 1796131870.4655569,
+    "seen": 1796301160.943556,
+    "ast_hash": "c76bbad68fe84534d5e9c60ff5773cb8",
+    "semantic_hash": "c76bbad68fe84534d5e9c60ff5773cb8"
+  },
+  "episode4/source/pick.json": {
+    "mtime": 1796131870.4657345,
+    "seen": 1796301160.9435573,
+    "ast_hash": "8a80554c91d9fca8acb82f023de02f11",
+    "semantic_hash": "8a80554c91d9fca8acb82f023de02f11"
+  },
+  "episode4/source/render.js": {
+    "mtime": 1796131870.4656065,
+    "seen": 1796301160.943559,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode4/source/scenes.js": {
+    "mtime": 1796131870.46543,
+    "seen": 1796301160.9435604,
+    "ast_hash": "173e9f767de5f4ce303656b76e1a0acc",
+    "semantic_hash": "173e9f767de5f4ce303656b76e1a0acc"
+  },
+  "episode4/source/script.json": {
+    "mtime": 1796131870.4656405,
+    "seen": 1796301160.9435616,
+    "ast_hash": "c417aa047ab6761af7cd246fcb5d6815",
+    "semantic_hash": "c417aa047ab6761af7cd246fcb5d6815"
+  },
+  "episode4/source/script_timed.json": {
+    "mtime": 1796131870.465665,
+    "seen": 1796301160.943563,
+    "ast_hash": "5426faf492225b84f8e3ab1f44f623ce",
+    "semantic_hash": "5426faf492225b84f8e3ab1f44f623ce"
+  },
+  "episode4/source/snap.js": {
+    "mtime": 1796131870.465622,
+    "seen": 1796301160.9435642,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode4/source/timeline.js": {
+    "mtime": 1796131870.4656894,
+    "seen": 1796301160.9435656,
+    "ast_hash": "1f172312ded77cd0c0090d1d46e1423f",
+    "semantic_hash": "1f172312ded77cd0c0090d1d46e1423f"
+  },
+  "episode4/source/timeline.json": {
+    "mtime": 1796131870.4657106,
+    "seen": 1796301160.943567,
+    "ast_hash": "d950388ef7fd6dfafbd7045a823eb5f9",
+    "semantic_hash": "d950388ef7fd6dfafbd7045a823eb5f9"
+  },
+  "episode4/source/timeline.py": {
+    "mtime": 1796131870.4655383,
+    "seen": 1796301160.9435682,
+    "ast_hash": "ffd9354030b74f594b4967a6771bd7e8",
+    "semantic_hash": "ffd9354030b74f594b4967a6771bd7e8"
+  },
+  "episode5/source/ads.js": {
+    "mtime": 1796146671.0451658,
+    "seen": 1796301160.94357,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "episode5/source/chars.js": {
+    "mtime": 1796146671.0455365,
+    "seen": 1796301160.943571,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode5/source/el_build.py": {
+    "mtime": 1796146671.0458598,
+    "seen": 1796301160.9435728,
+    "ast_hash": "f553982ca09326fcc7198ab7c36353e6",
+    "semantic_hash": "f553982ca09326fcc7198ab7c36353e6"
+  },
+  "episode5/source/ep5_scenes.js": {
+    "mtime": 1796146671.045899,
+    "seen": 1796301160.9435742,
+    "ast_hash": "be216f5b04ceefd18c28a559069569ab",
+    "semantic_hash": "be216f5b04ceefd18c28a559069569ab"
+  },
+  "episode5/source/make_srt.py": {
+    "mtime": 1796146671.0462022,
+    "seen": 1796301160.9435756,
+    "ast_hash": "33d14af7c819e0f16cd05c093df2b5d4",
+    "semantic_hash": "33d14af7c819e0f16cd05c093df2b5d4"
+  },
+  "episode5/source/mix.py": {
+    "mtime": 1796146671.0465038,
+    "seen": 1796301160.943577,
+    "ast_hash": "0e41c4c93372064843287ec6f1d8fd72",
+    "semantic_hash": "0e41c4c93372064843287ec6f1d8fd72"
+  },
+  "episode5/source/pick.json": {
+    "mtime": 1796146671.0465457,
+    "seen": 1796301160.9435787,
+    "ast_hash": "42e167fe05a4aa7d64b69b6ba7cdcdc1",
+    "semantic_hash": "42e167fe05a4aa7d64b69b6ba7cdcdc1"
+  },
+  "episode5/source/render.js": {
+    "mtime": 1796146671.0467234,
+    "seen": 1796301160.9435802,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode5/source/scenes.js": {
+    "mtime": 1796146671.0467565,
+    "seen": 1796301160.9435813,
+    "ast_hash": "d34fa82b249e92b9977c0f0066ee3a87",
+    "semantic_hash": "d34fa82b249e92b9977c0f0066ee3a87"
+  },
+  "episode5/source/script.json": {
+    "mtime": 1796146671.0468342,
+    "seen": 1796301160.943583,
+    "ast_hash": "b3d86cf94adf1c538b05d0fa3fb065b8",
+    "semantic_hash": "b3d86cf94adf1c538b05d0fa3fb065b8"
+  },
+  "episode5/source/script_timed.json": {
+    "mtime": 1796146671.0471935,
+    "seen": 1796301160.9435842,
+    "ast_hash": "4186f275792ca05660dc296dd2612d4a",
+    "semantic_hash": "4186f275792ca05660dc296dd2612d4a"
+  },
+  "episode5/source/snap.js": {
+    "mtime": 1796146671.0473764,
+    "seen": 1796301160.9435863,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode5/source/timeline.js": {
+    "mtime": 1796146671.0475714,
+    "seen": 1796301160.9435875,
+    "ast_hash": "241786712f67af4018fe9d1249e3a83c",
+    "semantic_hash": "241786712f67af4018fe9d1249e3a83c"
+  },
+  "episode5/source/timeline.json": {
+    "mtime": 1796146671.047604,
+    "seen": 1796301160.9435894,
+    "ast_hash": "28956411b9c672709fdeb7c896011984",
+    "semantic_hash": "28956411b9c672709fdeb7c896011984"
+  },
+  "episode5/source/timeline.py": {
+    "mtime": 1796146671.0478678,
+    "seen": 1796301160.9435906,
+    "ast_hash": "5b209c18b0b7ad636e1462969916bcda",
+    "semantic_hash": "5b209c18b0b7ad636e1462969916bcda"
+  },
+  "episode6/source/ads.js": {
+    "mtime": 1796152637.4411597,
+    "seen": 1796301160.9435923,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "episode6/source/chars.js": {
+    "mtime": 1796152637.4411874,
+    "seen": 1796301160.9435937,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode6/source/el_build.py": {
+    "mtime": 1796152637.4412158,
+    "seen": 1796301160.9435947,
+    "ast_hash": "e225787a04651b44a107cc30669c9997",
+    "semantic_hash": "e225787a04651b44a107cc30669c9997"
+  },
+  "episode6/source/ep6_scenes.js": {
+    "mtime": 1796152637.4412334,
+    "seen": 1796301160.9435961,
+    "ast_hash": "b445ded26235df5b6c786d806068996f",
+    "semantic_hash": "b445ded26235df5b6c786d806068996f"
+  },
+  "episode6/source/make_srt.py": {
+    "mtime": 1796152637.4412632,
+    "seen": 1796301160.9435976,
+    "ast_hash": "33d14af7c819e0f16cd05c093df2b5d4",
+    "semantic_hash": "33d14af7c819e0f16cd05c093df2b5d4"
+  },
+  "episode6/source/mix.py": {
+    "mtime": 1796152637.4412773,
+    "seen": 1796301160.9435987,
+    "ast_hash": "c420435f9364ab7ee1f0b5c1e1aee4ce",
+    "semantic_hash": "c420435f9364ab7ee1f0b5c1e1aee4ce"
+  },
+  "episode6/source/pick.json": {
+    "mtime": 1796152637.4412918,
+    "seen": 1796301160.9436002,
+    "ast_hash": "8887273d812a01af364bb37626e8439e",
+    "semantic_hash": "8887273d812a01af364bb37626e8439e"
+  },
+  "episode6/source/render.js": {
+    "mtime": 1796152637.4413028,
+    "seen": 1796301160.9436016,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode6/source/scenes.js": {
+    "mtime": 1796152637.4413173,
+    "seen": 1796301160.943603,
+    "ast_hash": "f850798fc03d3a891decdeeb76c72ed6",
+    "semantic_hash": "f850798fc03d3a891decdeeb76c72ed6"
+  },
+  "episode6/source/script.json": {
+    "mtime": 1796152637.4413736,
+    "seen": 1796301160.9436047,
+    "ast_hash": "4b28c40317fe1abed6a0edd13b666701",
+    "semantic_hash": "4b28c40317fe1abed6a0edd13b666701"
+  },
+  "episode6/source/script_timed.json": {
+    "mtime": 1796152637.4413857,
+    "seen": 1796301160.943606,
+    "ast_hash": "2f7be444a9e1466b9eb4dbcdacb79636",
+    "semantic_hash": "2f7be444a9e1466b9eb4dbcdacb79636"
+  },
+  "episode6/source/snap.js": {
+    "mtime": 1796152637.4414053,
+    "seen": 1796301160.9436073,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode6/source/timeline.js": {
+    "mtime": 1796152637.4414163,
+    "seen": 1796301160.9436085,
+    "ast_hash": "0b2a0bbb5ecdd4540981822ff1d26c27",
+    "semantic_hash": "0b2a0bbb5ecdd4540981822ff1d26c27"
+  },
+  "episode6/source/timeline.json": {
+    "mtime": 1796152637.441429,
+    "seen": 1796301160.9436102,
+    "ast_hash": "61b537865c3dabc737d1edae67785644",
+    "semantic_hash": "61b537865c3dabc737d1edae67785644"
+  },
+  "episode6/source/timeline.py": {
+    "mtime": 1796152637.441442,
+    "seen": 1796301160.9436114,
+    "ast_hash": "3fba9293272f1b8ba78b817724fc2db0",
+    "semantic_hash": "3fba9293272f1b8ba78b817724fc2db0"
+  },
+  "episode7/source/ads.js": {
+    "mtime": 1796153267.9997103,
+    "seen": 1796301160.9436133,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "episode7/source/chars.js": {
+    "mtime": 1796153267.9997387,
+    "seen": 1796301160.9436145,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode7/source/el_build.py": {
+    "mtime": 1796153267.9997668,
+    "seen": 1796301160.943616,
+    "ast_hash": "15f4727aa01acfa9cd54d6b46fe129c6",
+    "semantic_hash": "15f4727aa01acfa9cd54d6b46fe129c6"
+  },
+  "episode7/source/ep7_scenes.js": {
+    "mtime": 1796153267.9997845,
+    "seen": 1796301160.9436173,
+    "ast_hash": "30626b40320cc698655c6000a16b5ba5",
+    "semantic_hash": "30626b40320cc698655c6000a16b5ba5"
+  },
+  "episode7/source/make_srt.py": {
+    "mtime": 1796153268.003974,
+    "seen": 1796301160.9436185,
+    "ast_hash": "60384b2712aacbb02d2ba1b92276298d",
+    "semantic_hash": "60384b2712aacbb02d2ba1b92276298d"
+  },
+  "episode7/source/mix.py": {
+    "mtime": 1796153268.004006,
+    "seen": 1796301160.9436197,
+    "ast_hash": "198493d28badf60786796dd2c806430f",
+    "semantic_hash": "198493d28badf60786796dd2c806430f"
+  },
+  "episode7/source/pick.json": {
+    "mtime": 1796153268.0040348,
+    "seen": 1796301160.9436212,
+    "ast_hash": "945e6eaab95b1fbbc65758eda9d38cb2",
+    "semantic_hash": "945e6eaab95b1fbbc65758eda9d38cb2"
+  },
+  "episode7/source/render.js": {
+    "mtime": 1796153268.004058,
+    "seen": 1796301160.9436224,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode7/source/scenes.js": {
+    "mtime": 1796153268.0040743,
+    "seen": 1796301160.9436238,
+    "ast_hash": "3c20cfbaf2361d4f9861a9f5f5930674",
+    "semantic_hash": "3c20cfbaf2361d4f9861a9f5f5930674"
+  },
+  "episode7/source/script.json": {
+    "mtime": 1796153268.0042126,
+    "seen": 1796301160.943625,
+    "ast_hash": "989d980495072df9e6a2aaea8ba390d4",
+    "semantic_hash": "989d980495072df9e6a2aaea8ba390d4"
+  },
+  "episode7/source/script_timed.json": {
+    "mtime": 1796153268.004231,
+    "seen": 1796301160.9436266,
+    "ast_hash": "ac4befb41b4abf66dc3b27445c1502cf",
+    "semantic_hash": "ac4befb41b4abf66dc3b27445c1502cf"
+  },
+  "episode7/source/snap.js": {
+    "mtime": 1796153268.004268,
+    "seen": 1796301160.9436283,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode7/source/timeline.js": {
+    "mtime": 1796153268.0042868,
+    "seen": 1796301160.9436295,
+    "ast_hash": "7f74f8c5abca9bb590ec387365cf1cfe",
+    "semantic_hash": "7f74f8c5abca9bb590ec387365cf1cfe"
+  },
+  "episode7/source/timeline.json": {
+    "mtime": 1796153268.00431,
+    "seen": 1796301160.9436312,
+    "ast_hash": "84d1ee9aeb25f162f3c3125b6084749e",
+    "semantic_hash": "84d1ee9aeb25f162f3c3125b6084749e"
+  },
+  "episode7/source/timeline.py": {
+    "mtime": 1796153268.0043325,
+    "seen": 1796301160.9436326,
+    "ast_hash": "ae8d07df5f627570e4cdc23218974fb1",
+    "semantic_hash": "ae8d07df5f627570e4cdc23218974fb1"
+  },
+  "episode8/source/ads.js": {
+    "mtime": 1796153840.097065,
+    "seen": 1796301160.943634,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "episode8/source/chars.js": {
+    "mtime": 1796153840.097085,
+    "seen": 1796301160.9436355,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode8/source/el_build.py": {
+    "mtime": 1796153840.097123,
+    "seen": 1796301160.9436367,
+    "ast_hash": "fc32b16ac029591db37fb5e3ce8c30a9",
+    "semantic_hash": "fc32b16ac029591db37fb5e3ce8c30a9"
+  },
+  "episode8/source/ep8_scenes.js": {
+    "mtime": 1796153840.097136,
+    "seen": 1796301160.943638,
+    "ast_hash": "550516f2ad7d143faba37b92156d60dc",
+    "semantic_hash": "550516f2ad7d143faba37b92156d60dc"
+  },
+  "episode8/source/make_srt.py": {
+    "mtime": 1796153840.0971704,
+    "seen": 1796301160.9436395,
+    "ast_hash": "60384b2712aacbb02d2ba1b92276298d",
+    "semantic_hash": "60384b2712aacbb02d2ba1b92276298d"
+  },
+  "episode8/source/mix.py": {
+    "mtime": 1796153840.0971851,
+    "seen": 1796301160.9436412,
+    "ast_hash": "df9a5e03d0cfb76abc607deeb57fbee4",
+    "semantic_hash": "df9a5e03d0cfb76abc607deeb57fbee4"
+  },
+  "episode8/source/pick.json": {
+    "mtime": 1796153840.0972219,
+    "seen": 1796301160.9436445,
+    "ast_hash": "0d5275d0abe35d3f3b9a19173af70fc2",
+    "semantic_hash": "0d5275d0abe35d3f3b9a19173af70fc2"
+  },
+  "episode8/source/render.js": {
+    "mtime": 1796153840.0972338,
+    "seen": 1796301160.943646,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode8/source/scenes.js": {
+    "mtime": 1796153840.0972488,
+    "seen": 1796301160.9436474,
+    "ast_hash": "bbef6eda1cd41942844173f5915e8cd2",
+    "semantic_hash": "bbef6eda1cd41942844173f5915e8cd2"
+  },
+  "episode8/source/script.json": {
+    "mtime": 1796153840.0973186,
+    "seen": 1796301160.943649,
+    "ast_hash": "3df30c788376525bf10d011ec6b48d4a",
+    "semantic_hash": "3df30c788376525bf10d011ec6b48d4a"
+  },
+  "episode8/source/script_timed.json": {
+    "mtime": 1796153840.0973318,
+    "seen": 1796301160.9436502,
+    "ast_hash": "131d788c6e53466cc58c64059fa29c2a",
+    "semantic_hash": "131d788c6e53466cc58c64059fa29c2a"
+  },
+  "episode8/source/snap.js": {
+    "mtime": 1796153840.0973566,
+    "seen": 1796301160.9436522,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode8/source/timeline.js": {
+    "mtime": 1796153840.0973687,
+    "seen": 1796301160.9436533,
+    "ast_hash": "822dfcfad735e93abd17dc05eb7a0f51",
+    "semantic_hash": "822dfcfad735e93abd17dc05eb7a0f51"
+  },
+  "episode8/source/timeline.json": {
+    "mtime": 1796153840.0973876,
+    "seen": 1796301160.9436545,
+    "ast_hash": "c0f2d4b4656fa96af17d35450bd25df1",
+    "semantic_hash": "c0f2d4b4656fa96af17d35450bd25df1"
+  },
+  "episode8/source/timeline.py": {
+    "mtime": 1796153840.0974092,
+    "seen": 1796301160.943656,
+    "ast_hash": "9fa01cbb49b788be17d209c294c53007",
+    "semantic_hash": "9fa01cbb49b788be17d209c294c53007"
+  },
+  "episode9/source/ads.js": {
+    "mtime": 1796153932.9377587,
+    "seen": 1796301160.9436572,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "episode9/source/chars.js": {
+    "mtime": 1796153932.93778,
+    "seen": 1796301160.9436584,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "episode9/source/el_build.py": {
+    "mtime": 1796153932.937803,
+    "seen": 1796301160.94366,
+    "ast_hash": "f139d32823b70cbea746a917eb30619c",
+    "semantic_hash": "f139d32823b70cbea746a917eb30619c"
+  },
+  "episode9/source/ep9_scenes.js": {
+    "mtime": 1796153932.937815,
+    "seen": 1796301160.9436615,
+    "ast_hash": "8ebdffb25b23dec891f34636e79552db",
+    "semantic_hash": "8ebdffb25b23dec891f34636e79552db"
+  },
+  "episode9/source/make_srt.py": {
+    "mtime": 1796153932.9378455,
+    "seen": 1796301160.943663,
+    "ast_hash": "60384b2712aacbb02d2ba1b92276298d",
+    "semantic_hash": "60384b2712aacbb02d2ba1b92276298d"
+  },
+  "episode9/source/mix.py": {
+    "mtime": 1796153932.9378598,
+    "seen": 1796301160.9436643,
+    "ast_hash": "67dd0fe06565f472a54a1e2498858f9a",
+    "semantic_hash": "67dd0fe06565f472a54a1e2498858f9a"
+  },
+  "episode9/source/pick.json": {
+    "mtime": 1796153932.9378784,
+    "seen": 1796301160.943666,
+    "ast_hash": "063b2ee23425959445c1bf412cbe3e17",
+    "semantic_hash": "063b2ee23425959445c1bf412cbe3e17"
+  },
+  "episode9/source/render.js": {
+    "mtime": 1796153932.9378898,
+    "seen": 1796301160.9436672,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "episode9/source/scenes.js": {
+    "mtime": 1796153932.9379082,
+    "seen": 1796301160.9436684,
+    "ast_hash": "d3573882fc4b1b6e24cc6913385f4b1d",
+    "semantic_hash": "d3573882fc4b1b6e24cc6913385f4b1d"
+  },
+  "episode9/source/script.json": {
+    "mtime": 1796153932.937983,
+    "seen": 1796301160.9436698,
+    "ast_hash": "a21d4b497c4089a9ed26c4b5a08a4491",
+    "semantic_hash": "a21d4b497c4089a9ed26c4b5a08a4491"
+  },
+  "episode9/source/script_timed.json": {
+    "mtime": 1796153932.937995,
+    "seen": 1796301160.9436707,
+    "ast_hash": "3363b0e8449905f996da722f56d8bcfa",
+    "semantic_hash": "3363b0e8449905f996da722f56d8bcfa"
+  },
+  "episode9/source/snap.js": {
+    "mtime": 1796153932.9380102,
+    "seen": 1796301160.9436724,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "episode9/source/timeline.js": {
+    "mtime": 1796153932.9380221,
+    "seen": 1796301160.9436738,
+    "ast_hash": "dce90b3108e8ea17c505bf13805d9c54",
+    "semantic_hash": "dce90b3108e8ea17c505bf13805d9c54"
+  },
+  "episode9/source/timeline.json": {
+    "mtime": 1796153932.938036,
+    "seen": 1796301160.943675,
+    "ast_hash": "294239bbb0883dbfd6df34062896ca4e",
+    "semantic_hash": "294239bbb0883dbfd6df34062896ca4e"
+  },
+  "episode9/source/timeline.py": {
+    "mtime": 1796153932.9380536,
+    "seen": 1796301160.9436765,
+    "ast_hash": "5d2c48ad06b44a41c428ff578338512b",
+    "semantic_hash": "5d2c48ad06b44a41c428ff578338512b"
+  },
+  "series2_72saat/episode1/source/ads.js": {
+    "mtime": 1796201638.0848885,
+    "seen": 1796301160.9436774,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "series2_72saat/episode1/source/build.sh": {
+    "mtime": 1796201638.0880241,
+    "seen": 1796301160.9436786,
+    "ast_hash": "e8c5a9a4001cf715bc67ba4d8c2e8a4a",
+    "semantic_hash": "e8c5a9a4001cf715bc67ba4d8c2e8a4a"
+  },
+  "series2_72saat/episode1/source/cast.js": {
+    "mtime": 1796201638.0848296,
+    "seen": 1796301160.9436803,
+    "ast_hash": "712f7edb2d09ee1a0c5acd1fe4630628",
+    "semantic_hash": "712f7edb2d09ee1a0c5acd1fe4630628"
+  },
+  "series2_72saat/episode1/source/core.js": {
+    "mtime": 1796201638.0848157,
+    "seen": 1796301160.9436815,
+    "ast_hash": "dd2302522896faeb877d371a531ccf9c",
+    "semantic_hash": "dd2302522896faeb877d371a531ccf9c"
+  },
+  "series2_72saat/episode1/source/el_build.py": {
+    "mtime": 1796201638.0879805,
+    "seen": 1796301160.943683,
+    "ast_hash": "402afe0558c7ed973def88ccd543d87e",
+    "semantic_hash": "402afe0558c7ed973def88ccd543d87e"
+  },
+  "series2_72saat/episode1/source/ep1.js": {
+    "mtime": 1796201638.0849013,
+    "seen": 1796301160.9436846,
+    "ast_hash": "cd00a65098fa145a555407ae80af349b",
+    "semantic_hash": "cd00a65098fa145a555407ae80af349b"
+  },
+  "series2_72saat/episode1/source/make_srt.py": {
+    "mtime": 1796201638.087992,
+    "seen": 1796301160.9436858,
+    "ast_hash": "24c6578afee525093ebc7f804ea84654",
+    "semantic_hash": "24c6578afee525093ebc7f804ea84654"
+  },
+  "series2_72saat/episode1/source/mall.js": {
+    "mtime": 1796201638.0848467,
+    "seen": 1796301160.9436874,
+    "ast_hash": "f16b81c2e5f04874cab7101e9d059a67",
+    "semantic_hash": "f16b81c2e5f04874cab7101e9d059a67"
+  },
+  "series2_72saat/episode1/source/mix.py": {
+    "mtime": 1796201638.0879452,
+    "seen": 1796301160.9436886,
+    "ast_hash": "bfad721b266424ec2182db22dc08ae8c",
+    "semantic_hash": "bfad721b266424ec2182db22dc08ae8c"
+  },
+  "series2_72saat/episode1/source/mix_ep.py": {
+    "mtime": 1796201638.087963,
+    "seen": 1796301160.9436903,
+    "ast_hash": "a14cfa9ac694fcd23a628548c22f60ae",
+    "semantic_hash": "a14cfa9ac694fcd23a628548c22f60ae"
+  },
+  "series2_72saat/episode1/source/mkmix.sh": {
+    "mtime": 1796201638.0880356,
+    "seen": 1796301160.9436915,
+    "ast_hash": "0464c7773f02c09a776addfaf5daa7f8",
+    "semantic_hash": "0464c7773f02c09a776addfaf5daa7f8"
+  },
+  "series2_72saat/episode1/source/render.js": {
+    "mtime": 1796201638.0880046,
+    "seen": 1796301160.9436932,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "series2_72saat/episode1/source/scenes.js": {
+    "mtime": 1796201638.084868,
+    "seen": 1796301160.9436948,
+    "ast_hash": "a2e2a5303f2d16cd8e5e6742e0180464",
+    "semantic_hash": "a2e2a5303f2d16cd8e5e6742e0180464"
+  },
+  "series2_72saat/episode1/source/script.json": {
+    "mtime": 1796201638.0877655,
+    "seen": 1796301160.943696,
+    "ast_hash": "d8c543780b0974727a99725a25835090",
+    "semantic_hash": "d8c543780b0974727a99725a25835090"
+  },
+  "series2_72saat/episode1/source/script_timed.json": {
+    "mtime": 1796201638.087836,
+    "seen": 1796301160.9436977,
+    "ast_hash": "dd38f40055d5bf5c10b11c8acf4dc176",
+    "semantic_hash": "dd38f40055d5bf5c10b11c8acf4dc176"
+  },
+  "series2_72saat/episode1/source/timeline.js": {
+    "mtime": 1796201638.0849178,
+    "seen": 1796301160.9436991,
+    "ast_hash": "84de43f3c1751b853941e0d83ebecb1a",
+    "semantic_hash": "84de43f3c1751b853941e0d83ebecb1a"
+  },
+  "series2_72saat/episode1/source/timeline.json": {
+    "mtime": 1796201638.0849335,
+    "seen": 1796301160.9437006,
+    "ast_hash": "235ede72d61e03abea40a28a103fceeb",
+    "semantic_hash": "235ede72d61e03abea40a28a103fceeb"
+  },
+  "series2_72saat/episode1/source/tl.json": {
+    "mtime": 1796201638.0879276,
+    "seen": 1796301160.943702,
+    "ast_hash": "e87c4004aaa38d4a236b0d2576a92860",
+    "semantic_hash": "e87c4004aaa38d4a236b0d2576a92860"
+  },
+  "series2_72saat/episode1/source/units.json": {
+    "mtime": 1796201638.0879126,
+    "seen": 1796301160.9437034,
+    "ast_hash": "f654535563500fe6d0e8e9617f8059bb",
+    "semantic_hash": "f654535563500fe6d0e8e9617f8059bb"
+  },
+  "series2_72saat/episode2/source/ads.js": {
+    "mtime": 1796201638.1251929,
+    "seen": 1796301160.9437048,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "series2_72saat/episode2/source/build.sh": {
+    "mtime": 1796201638.1254141,
+    "seen": 1796301160.9437058,
+    "ast_hash": "e8c5a9a4001cf715bc67ba4d8c2e8a4a",
+    "semantic_hash": "e8c5a9a4001cf715bc67ba4d8c2e8a4a"
+  },
+  "series2_72saat/episode2/source/cast.js": {
+    "mtime": 1796201638.1251197,
+    "seen": 1796301160.9437075,
+    "ast_hash": "712f7edb2d09ee1a0c5acd1fe4630628",
+    "semantic_hash": "712f7edb2d09ee1a0c5acd1fe4630628"
+  },
+  "series2_72saat/episode2/source/core.js": {
+    "mtime": 1796201638.125102,
+    "seen": 1796301160.9437087,
+    "ast_hash": "dd2302522896faeb877d371a531ccf9c",
+    "semantic_hash": "dd2302522896faeb877d371a531ccf9c"
+  },
+  "series2_72saat/episode2/source/el_build.py": {
+    "mtime": 1796201638.1253805,
+    "seen": 1796301160.9437106,
+    "ast_hash": "402afe0558c7ed973def88ccd543d87e",
+    "semantic_hash": "402afe0558c7ed973def88ccd543d87e"
+  },
+  "series2_72saat/episode2/source/ep2.js": {
+    "mtime": 1796201638.1252053,
+    "seen": 1796301160.9437118,
+    "ast_hash": "dc54cd2a82c7b0ee679755422cf55fcf",
+    "semantic_hash": "dc54cd2a82c7b0ee679755422cf55fcf"
+  },
+  "series2_72saat/episode2/source/make_srt.py": {
+    "mtime": 1796201638.1253922,
+    "seen": 1796301160.943713,
+    "ast_hash": "24c6578afee525093ebc7f804ea84654",
+    "semantic_hash": "24c6578afee525093ebc7f804ea84654"
+  },
+  "series2_72saat/episode2/source/mall.js": {
+    "mtime": 1796201638.1251383,
+    "seen": 1796301160.9437141,
+    "ast_hash": "d0d14a66e3955998ccfc7326df0891dd",
+    "semantic_hash": "d0d14a66e3955998ccfc7326df0891dd"
+  },
+  "series2_72saat/episode2/source/mix.py": {
+    "mtime": 1796201638.1253462,
+    "seen": 1796301160.9437153,
+    "ast_hash": "a2a5f7c13be0138d192bce57ab27d05c",
+    "semantic_hash": "a2a5f7c13be0138d192bce57ab27d05c"
+  },
+  "series2_72saat/episode2/source/mix_ep.py": {
+    "mtime": 1796201638.1253686,
+    "seen": 1796301160.9437165,
+    "ast_hash": "312f30a84f091c1c0db43803e661fb0e",
+    "semantic_hash": "312f30a84f091c1c0db43803e661fb0e"
+  },
+  "series2_72saat/episode2/source/mkmix.sh": {
+    "mtime": 1796201638.125425,
+    "seen": 1796301160.943718,
+    "ast_hash": "0464c7773f02c09a776addfaf5daa7f8",
+    "semantic_hash": "0464c7773f02c09a776addfaf5daa7f8"
+  },
+  "series2_72saat/episode2/source/render.js": {
+    "mtime": 1796201638.1254032,
+    "seen": 1796301160.9437194,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "series2_72saat/episode2/source/scenes.js": {
+    "mtime": 1796201638.1251695,
+    "seen": 1796301160.9437203,
+    "ast_hash": "3555ebf8f867997782e9d5f9b9fd5a26",
+    "semantic_hash": "3555ebf8f867997782e9d5f9b9fd5a26"
+  },
+  "series2_72saat/episode2/source/script.json": {
+    "mtime": 1796201638.1252625,
+    "seen": 1796301160.9437222,
+    "ast_hash": "607d3d394bf2ffa6d6255eada799e9ad",
+    "semantic_hash": "607d3d394bf2ffa6d6255eada799e9ad"
+  },
+  "series2_72saat/episode2/source/script_timed.json": {
+    "mtime": 1796201638.1253023,
+    "seen": 1796301160.943724,
+    "ast_hash": "2df0b22622685b736dd0d1735e285f90",
+    "semantic_hash": "2df0b22622685b736dd0d1735e285f90"
+  },
+  "series2_72saat/episode2/source/timeline.js": {
+    "mtime": 1796201638.125227,
+    "seen": 1796301160.9437256,
+    "ast_hash": "67432a3ff59f16d35aa370954082e724",
+    "semantic_hash": "67432a3ff59f16d35aa370954082e724"
+  },
+  "series2_72saat/episode2/source/timeline.json": {
+    "mtime": 1796201638.1252458,
+    "seen": 1796301160.9437268,
+    "ast_hash": "d1ec6b1605d4e14905a138e1ed4c1365",
+    "semantic_hash": "d1ec6b1605d4e14905a138e1ed4c1365"
+  },
+  "series2_72saat/episode2/source/tl.json": {
+    "mtime": 1796201638.125333,
+    "seen": 1796301160.9437282,
+    "ast_hash": "d7a7c3810208c41a3c17f9b6d9de798e",
+    "semantic_hash": "d7a7c3810208c41a3c17f9b6d9de798e"
+  },
+  "series2_72saat/episode2/source/units.json": {
+    "mtime": 1796201638.125321,
+    "seen": 1796301160.9437296,
+    "ast_hash": "952f64f87e79d22abf999f42dc0f8b32",
+    "semantic_hash": "952f64f87e79d22abf999f42dc0f8b32"
+  },
+  "series2_72saat/episode3/source/ads.js": {
+    "mtime": 1796201638.158679,
+    "seen": 1796301160.9437308,
+    "ast_hash": "076cc2acfc42ca9639630eb6b5fb771c",
+    "semantic_hash": "076cc2acfc42ca9639630eb6b5fb771c"
+  },
+  "series2_72saat/episode3/source/build.sh": {
+    "mtime": 1796201638.1588516,
+    "seen": 1796301160.9437323,
+    "ast_hash": "e8c5a9a4001cf715bc67ba4d8c2e8a4a",
+    "semantic_hash": "e8c5a9a4001cf715bc67ba4d8c2e8a4a"
+  },
+  "series2_72saat/episode3/source/cards.js": {
+    "mtime": 1796201638.168855,
+    "seen": 1796301160.9437332,
+    "ast_hash": "8f67f0dac92f4a091cd5d5120b1a0e73",
+    "semantic_hash": "8f67f0dac92f4a091cd5d5120b1a0e73"
+  },
+  "series2_72saat/episode3/source/cast.js": {
+    "mtime": 1796201638.1586204,
+    "seen": 1796301160.9437346,
+    "ast_hash": "712f7edb2d09ee1a0c5acd1fe4630628",
+    "semantic_hash": "712f7edb2d09ee1a0c5acd1fe4630628"
+  },
+  "series2_72saat/episode3/source/core.js": {
+    "mtime": 1796201638.158607,
+    "seen": 1796301160.9437358,
+    "ast_hash": "dd2302522896faeb877d371a531ccf9c",
+    "semantic_hash": "dd2302522896faeb877d371a531ccf9c"
+  },
+  "series2_72saat/episode3/source/el_build.py": {
+    "mtime": 1796201638.1588194,
+    "seen": 1796301160.943737,
+    "ast_hash": "158b2871a0dfdf6f09399df42c3d575e",
+    "semantic_hash": "158b2871a0dfdf6f09399df42c3d575e"
+  },
+  "series2_72saat/episode3/source/ep3.js": {
+    "mtime": 1796201638.1586902,
+    "seen": 1796301160.9437385,
+    "ast_hash": "9d25d3284ae83c08d676ae2c45f288db",
+    "semantic_hash": "9d25d3284ae83c08d676ae2c45f288db"
+  },
+  "series2_72saat/episode3/source/make_srt.py": {
+    "mtime": 1796201638.1588297,
+    "seen": 1796301160.9437397,
+    "ast_hash": "3aaa32ff3a958c4e800c53add10afefd",
+    "semantic_hash": "3aaa32ff3a958c4e800c53add10afefd"
+  },
+  "series2_72saat/episode3/source/mall.js": {
+    "mtime": 1796201638.1586375,
+    "seen": 1796301160.9437406,
+    "ast_hash": "d0d14a66e3955998ccfc7326df0891dd",
+    "semantic_hash": "d0d14a66e3955998ccfc7326df0891dd"
+  },
+  "series2_72saat/episode3/source/mix.py": {
+    "mtime": 1796201638.1587934,
+    "seen": 1796301160.9437418,
+    "ast_hash": "08c37bad8caef41ee517e06f12c9cb08",
+    "semantic_hash": "08c37bad8caef41ee517e06f12c9cb08"
+  },
+  "series2_72saat/episode3/source/mix_ep.py": {
+    "mtime": 1796201638.1588078,
+    "seen": 1796301160.943743,
+    "ast_hash": "adf4fe221cc71543d680298ddc0eb19e",
+    "semantic_hash": "adf4fe221cc71543d680298ddc0eb19e"
+  },
+  "series2_72saat/episode3/source/mix_head.py": {
+    "mtime": 1796201638.1688802,
+    "seen": 1796301160.943744,
+    "ast_hash": "9a3b8b14778b3752114429a5b9f3a48a",
+    "semantic_hash": "9a3b8b14778b3752114429a5b9f3a48a"
+  },
+  "series2_72saat/episode3/source/mix_tail.py": {
+    "mtime": 1796201638.168912,
+    "seen": 1796301160.9437454,
+    "ast_hash": "5249b568a809ba4a11390ef272030fe5",
+    "semantic_hash": "5249b568a809ba4a11390ef272030fe5"
+  },
+  "series2_72saat/episode3/source/mkmix.sh": {
+    "mtime": 1796201638.1588624,
+    "seen": 1796301160.9437466,
+    "ast_hash": "0464c7773f02c09a776addfaf5daa7f8",
+    "semantic_hash": "0464c7773f02c09a776addfaf5daa7f8"
+  },
+  "series2_72saat/episode3/source/render.js": {
+    "mtime": 1796201638.158841,
+    "seen": 1796301160.9437478,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "series2_72saat/episode3/source/scenes.js": {
+    "mtime": 1796201638.1586607,
+    "seen": 1796301160.9437492,
+    "ast_hash": "4d1a675927110b443e32871c88e33cff",
+    "semantic_hash": "4d1a675927110b443e32871c88e33cff"
+  },
+  "series2_72saat/episode3/source/script.json": {
+    "mtime": 1796201638.1587403,
+    "seen": 1796301160.9437506,
+    "ast_hash": "8db57d74e9fe802e13d2cea2da0965b9",
+    "semantic_hash": "8db57d74e9fe802e13d2cea2da0965b9"
+  },
+  "series2_72saat/episode3/source/script_timed.json": {
+    "mtime": 1796201638.158756,
+    "seen": 1796301160.9437523,
+    "ast_hash": "d9e9e68ad82f489007456e283b07f444",
+    "semantic_hash": "d9e9e68ad82f489007456e283b07f444"
+  },
+  "series2_72saat/episode3/source/sfx2.py": {
+    "mtime": 1796201638.1688974,
+    "seen": 1796301160.9437537,
+    "ast_hash": "3c20693d34a195ab4bb8dc6c5d6c026c",
+    "semantic_hash": "3c20693d34a195ab4bb8dc6c5d6c026c"
+  },
+  "series2_72saat/episode3/source/tail.js": {
+    "mtime": 1796201638.1689346,
+    "seen": 1796301160.9437556,
+    "ast_hash": "53508a458a65111f40c002b659463048",
+    "semantic_hash": "53508a458a65111f40c002b659463048"
+  },
+  "series2_72saat/episode3/source/timeline.js": {
+    "mtime": 1796201638.1587086,
+    "seen": 1796301160.9437568,
+    "ast_hash": "8d72bad858e8480855c769e5baa19a4d",
+    "semantic_hash": "8d72bad858e8480855c769e5baa19a4d"
+  },
+  "series2_72saat/episode3/source/timeline.json": {
+    "mtime": 1796201638.158724,
+    "seen": 1796301160.9437582,
+    "ast_hash": "582489691bbe952b63f2cc467b3a923d",
+    "semantic_hash": "582489691bbe952b63f2cc467b3a923d"
+  },
+  "series2_72saat/episode3/source/timeline.py": {
+    "mtime": 1796201638.1689231,
+    "seen": 1796301160.94376,
+    "ast_hash": "ed92d2e51c722bce77937f10e48a6fcd",
+    "semantic_hash": "ed92d2e51c722bce77937f10e48a6fcd"
+  },
+  "series2_72saat/episode3/source/tl.json": {
+    "mtime": 1796201638.1587825,
+    "seen": 1796301160.9437613,
+    "ast_hash": "c0f23d194780afbbf922f97384d596e9",
+    "semantic_hash": "c0f23d194780afbbf922f97384d596e9"
+  },
+  "series2_72saat/episode3/source/units.json": {
+    "mtime": 1796201638.1587722,
+    "seen": 1796301160.943763,
+    "ast_hash": "2ee2906375b95b2e841335be266d126f",
+    "semantic_hash": "2ee2906375b95b2e841335be266d126f"
+  },
+  "source/best.py": {
+    "mtime": 1795914630.6503482,
+    "seen": 1796301160.9437642,
+    "ast_hash": "294cc1a4fb1006a61afed6be89fc2db7",
+    "semantic_hash": "294cc1a4fb1006a61afed6be89fc2db7"
+  },
+  "source/best_patch.py": {
+    "mtime": 1795914630.6503587,
+    "seen": 1796301160.9437659,
+    "ast_hash": "10ee15897daf896db578e26492a6f183",
+    "semantic_hash": "10ee15897daf896db578e26492a6f183"
+  },
+  "source/build.sh": {
+    "mtime": 1795927168.3730912,
+    "seen": 1796301160.9437673,
+    "ast_hash": "1d5d2ec373c059657d7abffb04a99ac8",
+    "semantic_hash": "1d5d2ec373c059657d7abffb04a99ac8"
+  },
+  "source/chars.js": {
+    "mtime": 1795914630.6502092,
+    "seen": 1796301160.9437687,
+    "ast_hash": "3a11bb571869ade4ab950a3664374f59",
+    "semantic_hash": "3a11bb571869ade4ab950a3664374f59"
+  },
+  "source/el_build.py": {
+    "mtime": 1795927168.3679786,
+    "seen": 1796301160.9437706,
+    "ast_hash": "b37d51880cbb50034c215daaea317a94",
+    "semantic_hash": "b37d51880cbb50034c215daaea317a94"
+  },
+  "source/make_srt.py": {
+    "mtime": 1795914630.6502848,
+    "seen": 1796301160.9437718,
+    "ast_hash": "33d14af7c819e0f16cd05c093df2b5d4",
+    "semantic_hash": "33d14af7c819e0f16cd05c093df2b5d4"
+  },
+  "source/mix.py": {
+    "mtime": 1795927587.4782267,
+    "seen": 1796301160.9437735,
+    "ast_hash": "5641a7b192d5fd1aee5a44809e6200df",
+    "semantic_hash": "5641a7b192d5fd1aee5a44809e6200df"
+  },
+  "source/render.js": {
+    "mtime": 1795914630.650297,
+    "seen": 1796301160.9437752,
+    "ast_hash": "1aea3de1da655644bf172c1f444a38bb",
+    "semantic_hash": "1aea3de1da655644bf172c1f444a38bb"
+  },
+  "source/scenes.js": {
+    "mtime": 1795927154.8832161,
+    "seen": 1796301160.9437766,
+    "ast_hash": "9db273ad3a21ef32c196ef7c53a7adc1",
+    "semantic_hash": "9db273ad3a21ef32c196ef7c53a7adc1"
+  },
+  "source/script.json": {
+    "mtime": 1795927154.8803606,
+    "seen": 1796301160.943778,
+    "ast_hash": "66461d5ab70c107b836f3ed61a5812b5",
+    "semantic_hash": "66461d5ab70c107b836f3ed61a5812b5"
+  },
+  "source/script_timed.json": {
+    "mtime": 1795927154.8805294,
+    "seen": 1796301160.9437795,
+    "ast_hash": "9d3690d88fff2b64c96a05c93c250ae9",
+    "semantic_hash": "9d3690d88fff2b64c96a05c93c250ae9"
+  },
+  "source/snap.js": {
+    "mtime": 1795914630.6503081,
+    "seen": 1796301160.9437811,
+    "ast_hash": "4f31b1e0fef963f4af7c7f1b55d52430",
+    "semantic_hash": "4f31b1e0fef963f4af7c7f1b55d52430"
+  },
+  "source/timeline.js": {
+    "mtime": 1795927154.8806436,
+    "seen": 1796301160.9437826,
+    "ast_hash": "5e65b7fe67bec8913a2c91b8d400d668",
+    "semantic_hash": "5e65b7fe67bec8913a2c91b8d400d668"
+  },
+  "source/timeline.json": {
+    "mtime": 1795927154.8807468,
+    "seen": 1796301160.943784,
+    "ast_hash": "5d1325ba4cb5457141a2ff1d7fd823a3",
+    "semantic_hash": "5d1325ba4cb5457141a2ff1d7fd823a3"
+  },
+  "source/timeline.py": {
+    "mtime": 1795927587.4786737,
+    "seen": 1796301160.9437854,
+    "ast_hash": "c2ac0487d81a4ef093ae43e6e74f5c98",
+    "semantic_hash": "c2ac0487d81a4ef093ae43e6e74f5c98"
+  },
+  "README.md": {
+    "mtime": 1795927162.8620331,
+    "seen": 1796301160.9437873,
+    "ast_hash": "7d6485a60b9056056c379166fd6e9043",
+    "semantic_hash": "7d6485a60b9056056c379166fd6e9043"
+  },
+  "SCRIPT_FA.md": {
+    "mtime": 1795914650.4698784,
+    "seen": 1796301160.943789,
+    "ast_hash": "1aeb80a5232da2aa967ef957879fab4a",
+    "semantic_hash": "1aeb80a5232da2aa967ef957879fab4a"
+  },
+  "episode10/SCRIPT_EP10_FA.md": {
+    "mtime": 1796153646.1434205,
+    "seen": 1796301160.9437907,
+    "ast_hash": "a48eff7df95f9539bf56f4a869545c37",
+    "semantic_hash": "a48eff7df95f9539bf56f4a869545c37"
+  },
+  "episode10/source/index.html": {
+    "mtime": 1796154021.685158,
+    "seen": 1796301160.943792,
+    "ast_hash": "712c0996b98dceee5b58627c98b92d66",
+    "semantic_hash": "712c0996b98dceee5b58627c98b92d66"
+  },
+  "episode10/source/music10.txt": {
+    "mtime": 1796154021.6854336,
+    "seen": 1796301160.9437938,
+    "ast_hash": "49e62aca0970814e5c5a70e06fbd164a",
+    "semantic_hash": "49e62aca0970814e5c5a70e06fbd164a"
+  },
+  "episode10/source/sfx10.txt": {
+    "mtime": 1796154021.685444,
+    "seen": 1796301160.9437952,
+    "ast_hash": "2a8be614699920d4ead0828d1fe64474",
+    "semantic_hash": "2a8be614699920d4ead0828d1fe64474"
+  },
+  "episode11-14_PLAN_FA.md": {
+    "mtime": 1796153747.8143394,
+    "seen": 1796301160.9437964,
+    "ast_hash": "9d558f5ada15fe689bab60e2e6dbd976",
+    "semantic_hash": "9d558f5ada15fe689bab60e2e6dbd976"
+  },
+  "episode11/SCRIPT_EP11_FA.md": {
+    "mtime": 1796159520.6671329,
+    "seen": 1796301160.9437983,
+    "ast_hash": "bf9a262599467079e26c76b518206986",
+    "semantic_hash": "bf9a262599467079e26c76b518206986"
+  },
+  "episode11/source/index.html": {
+    "mtime": 1796159493.165574,
+    "seen": 1796301160.9437997,
+    "ast_hash": "44e43c10a34dd292ac60bb3b4b660f1e",
+    "semantic_hash": "44e43c10a34dd292ac60bb3b4b660f1e"
+  },
+  "episode11/source/music11.txt": {
+    "mtime": 1796159493.1658297,
+    "seen": 1796301160.9438014,
+    "ast_hash": "e0f6c239dd7e30072d2bd851d28b0135",
+    "semantic_hash": "e0f6c239dd7e30072d2bd851d28b0135"
+  },
+  "episode11/source/sfx11.txt": {
+    "mtime": 1796159493.1658428,
+    "seen": 1796301160.943803,
+    "ast_hash": "c1459a7d504d831d835362498dc58682",
+    "semantic_hash": "c1459a7d504d831d835362498dc58682"
+  },
+  "episode12/SCRIPT_EP12_FA.md": {
+    "mtime": 1796189688.5602663,
+    "seen": 1796301160.9438047,
+    "ast_hash": "4ad69cf59c4889ca7e7f9f00648328ae",
+    "semantic_hash": "4ad69cf59c4889ca7e7f9f00648328ae"
+  },
+  "episode12/source/index.html": {
+    "mtime": 1796189686.5166526,
+    "seen": 1796301160.943806,
+    "ast_hash": "b9ba6c1373d0e73d40fc3b56fc76ab07",
+    "semantic_hash": "b9ba6c1373d0e73d40fc3b56fc76ab07"
+  },
+  "episode12/source/music12.txt": {
+    "mtime": 1796189686.5191529,
+    "seen": 1796301160.9438071,
+    "ast_hash": "6c9a6934b54e4130d940b1736dd520f1",
+    "semantic_hash": "6c9a6934b54e4130d940b1736dd520f1"
+  },
+  "episode12/source/sfx12.txt": {
+    "mtime": 1796189686.519243,
+    "seen": 1796301160.9438088,
+    "ast_hash": "e23adfc06159677a7c4848e8c9c3bae2",
+    "semantic_hash": "e23adfc06159677a7c4848e8c9c3bae2"
+  },
+  "episode13/SCRIPT_EP13_FA.md": {
+    "mtime": 1796190134.000711,
+    "seen": 1796301160.9438102,
+    "ast_hash": "e1596e9843717727184735231616982d",
+    "semantic_hash": "e1596e9843717727184735231616982d"
+  },
+  "episode13/source/index.html": {
+    "mtime": 1796190133.191383,
+    "seen": 1796301160.943812,
+    "ast_hash": "8f31d03dcad6b1d89b3e06e6926d78f9",
+    "semantic_hash": "8f31d03dcad6b1d89b3e06e6926d78f9"
+  },
+  "episode13/source/music13.txt": {
+    "mtime": 1796190133.1916094,
+    "seen": 1796301160.9438133,
+    "ast_hash": "429bbc78542b67d271166590cc89819a",
+    "semantic_hash": "429bbc78542b67d271166590cc89819a"
+  },
+  "episode13/source/sfx13.txt": {
+    "mtime": 1796190133.1916223,
+    "seen": 1796301160.943815,
+    "ast_hash": "caa06e68470b88f33c7c849a24f8b1da",
+    "semantic_hash": "caa06e68470b88f33c7c849a24f8b1da"
+  },
+  "episode14/SCRIPT_EP14_FA.md": {
+    "mtime": 1796190443.9176948,
+    "seen": 1796301160.9438162,
+    "ast_hash": "684cad39e649213e6e21a71328a086bd",
+    "semantic_hash": "684cad39e649213e6e21a71328a086bd"
+  },
+  "episode14/source/index.html": {
+    "mtime": 1796190443.9005766,
+    "seen": 1796301160.9438176,
+    "ast_hash": "cd5ff2f3d8b2d9285b6f11311d787d56",
+    "semantic_hash": "cd5ff2f3d8b2d9285b6f11311d787d56"
+  },
+  "episode14/source/music14.txt": {
+    "mtime": 1796190443.9007888,
+    "seen": 1796301160.943819,
+    "ast_hash": "30312c7fde1d1b2525cfcb1b21782dc5",
+    "semantic_hash": "30312c7fde1d1b2525cfcb1b21782dc5"
+  },
+  "episode14/source/sfx14.txt": {
+    "mtime": 1796190443.9007971,
+    "seen": 1796301160.9438205,
+    "ast_hash": "2d812c2531906ca6cf47ecf3b4c1662d",
+    "semantic_hash": "2d812c2531906ca6cf47ecf3b4c1662d"
+  },
+  "episode2/SCRIPT_EP2_FA.md": {
+    "mtime": 1795932638.4633904,
+    "seen": 1796301160.9438221,
+    "ast_hash": "ef7db98980711fe4af434a1275c36328",
+    "semantic_hash": "ef7db98980711fe4af434a1275c36328"
+  },
+  "episode2/source/index.html": {
+    "mtime": 1795932898.7741494,
+    "seen": 1796301160.943823,
+    "ast_hash": "e9f76aea9f5f1a179566e3ad512eb9a6",
+    "semantic_hash": "e9f76aea9f5f1a179566e3ad512eb9a6"
+  },
+  "episode3/ADS_FA.md": {
+    "mtime": 1795941309.9317114,
+    "seen": 1796301160.9438243,
+    "ast_hash": "191daa892eab518cae9c70abada77c2e",
+    "semantic_hash": "191daa892eab518cae9c70abada77c2e"
+  },
+  "episode3/SCRIPT_EP3_FA.md": {
+    "mtime": 1795937701.571451,
+    "seen": 1796301160.943826,
+    "ast_hash": "a3bb15ac37166879d537f455fa50f8bf",
+    "semantic_hash": "a3bb15ac37166879d537f455fa50f8bf"
+  },
+  "episode3/source/index.html": {
+    "mtime": 1795938061.2897422,
+    "seen": 1796301160.9438274,
+    "ast_hash": "c56e0c220fa8524f7ade2dc0b47bd27c",
+    "semantic_hash": "c56e0c220fa8524f7ade2dc0b47bd27c"
+  },
+  "episode4/SCRIPT_EP4_FA.md": {
+    "mtime": 1796131399.66813,
+    "seen": 1796301160.943829,
+    "ast_hash": "2d5f03cfb42fb6ae2e263acc9f05c6bc",
+    "semantic_hash": "2d5f03cfb42fb6ae2e263acc9f05c6bc"
+  },
+  "episode4/source/index.html": {
+    "mtime": 1796131870.4653544,
+    "seen": 1796301160.9438303,
+    "ast_hash": "7969bb131ec56abdd5354e23f2e764e4",
+    "semantic_hash": "7969bb131ec56abdd5354e23f2e764e4"
+  },
+  "episode5-6_PLAN_FA.md": {
+    "mtime": 1796131431.4041317,
+    "seen": 1796301160.9438314,
+    "ast_hash": "d1cbfde65c7fa49882c453d55e624207",
+    "semantic_hash": "d1cbfde65c7fa49882c453d55e624207"
+  },
+  "episode5/SCRIPT_EP5_FA.md": {
+    "mtime": 1796146688.303819,
+    "seen": 1796301160.943833,
+    "ast_hash": "da42a3510a59430046d984e7e1c2148a",
+    "semantic_hash": "da42a3510a59430046d984e7e1c2148a"
+  },
+  "episode5/source/index.html": {
+    "mtime": 1796146671.0460727,
+    "seen": 1796301160.9438343,
+    "ast_hash": "cec779e6897708dc7478075577cc2734",
+    "semantic_hash": "cec779e6897708dc7478075577cc2734"
+  },
+  "episode5/source/music5.txt": {
+    "mtime": 1796146671.0480645,
+    "seen": 1796301160.9438357,
+    "ast_hash": "1bb7ebae7476130277cdb095cc74cf2e",
+    "semantic_hash": "1bb7ebae7476130277cdb095cc74cf2e"
+  },
+  "episode5/source/sfx5.txt": {
+    "mtime": 1796146671.0482624,
+    "seen": 1796301160.943837,
+    "ast_hash": "7d0339a5669bd472820d5921596bc0c7",
+    "semantic_hash": "7d0339a5669bd472820d5921596bc0c7"
+  },
+  "episode6/SCRIPT_EP6_FA.md": {
+    "mtime": 1796152637.6590652,
+    "seen": 1796301160.9438384,
+    "ast_hash": "2b5f448c932406cc4d194ff787a00cd5",
+    "semantic_hash": "2b5f448c932406cc4d194ff787a00cd5"
+  },
+  "episode6/source/index.html": {
+    "mtime": 1796152637.44125,
+    "seen": 1796301160.9438398,
+    "ast_hash": "f292dda159a90205a15818de09bc488d",
+    "semantic_hash": "f292dda159a90205a15818de09bc488d"
+  },
+  "episode6/source/music6.txt": {
+    "mtime": 1796152637.4414525,
+    "seen": 1796301160.943841,
+    "ast_hash": "70623b64868938436be1cb11739d9781",
+    "semantic_hash": "70623b64868938436be1cb11739d9781"
+  },
+  "episode6/source/sfx6.txt": {
+    "mtime": 1796152637.4414642,
+    "seen": 1796301160.9438424,
+    "ast_hash": "ed9cef62874b2e7ae25cb28b7391d5ec",
+    "semantic_hash": "ed9cef62874b2e7ae25cb28b7391d5ec"
+  },
+  "episode7/SCRIPT_EP7_FA.md": {
+    "mtime": 1796153282.5931656,
+    "seen": 1796301160.9438434,
+    "ast_hash": "adef65eeac2371c1e70ae0561f3a85f2",
+    "semantic_hash": "adef65eeac2371c1e70ae0561f3a85f2"
+  },
+  "episode7/source/index.html": {
+    "mtime": 1796153267.9998384,
+    "seen": 1796301160.9438448,
+    "ast_hash": "9781d55165a14746b4788bc63aa7e1ff",
+    "semantic_hash": "9781d55165a14746b4788bc63aa7e1ff"
+  },
+  "episode7/source/music7.txt": {
+    "mtime": 1796153268.00436,
+    "seen": 1796301160.9438462,
+    "ast_hash": "1235fcc591c72e61b58862312c1bddeb",
+    "semantic_hash": "1235fcc591c72e61b58862312c1bddeb"
+  },
+  "episode7/source/sfx7.txt": {
+    "mtime": 1796153268.0043774,
+    "seen": 1796301160.9438474,
+    "ast_hash": "cb81facf281f47f0e47da0c8b68df03d",
+    "semantic_hash": "cb81facf281f47f0e47da0c8b68df03d"
+  },
+  "episode8/SCRIPT_EP8_FA.md": {
+    "mtime": 1796153646.117807,
+    "seen": 1796301160.9438484,
+    "ast_hash": "a37750d2d7f0156f0206f9fcc06d7f29",
+    "semantic_hash": "a37750d2d7f0156f0206f9fcc06d7f29"
+  },
+  "episode8/source/index.html": {
+    "mtime": 1796153840.0971563,
+    "seen": 1796301160.9438498,
+    "ast_hash": "d391026035d70b3d93a4314dabfb3b08",
+    "semantic_hash": "d391026035d70b3d93a4314dabfb3b08"
+  },
+  "episode8/source/music8.txt": {
+    "mtime": 1796153840.0974255,
+    "seen": 1796301160.943851,
+    "ast_hash": "d375ee08902ca78697d7a00a02da1415",
+    "semantic_hash": "d375ee08902ca78697d7a00a02da1415"
+  },
+  "episode8/source/sfx8.txt": {
+    "mtime": 1796153840.097441,
+    "seen": 1796301160.9438522,
+    "ast_hash": "adaeb0b60263b96d09783da75c1700bc",
+    "semantic_hash": "adaeb0b60263b96d09783da75c1700bc"
+  },
+  "episode9/SCRIPT_EP9_FA.md": {
+    "mtime": 1796153646.1263332,
+    "seen": 1796301160.9438536,
+    "ast_hash": "606ae37b0440cf276cb423916e6284ab",
+    "semantic_hash": "606ae37b0440cf276cb423916e6284ab"
+  },
+  "episode9/source/index.html": {
+    "mtime": 1796153932.9378319,
+    "seen": 1796301160.9438548,
+    "ast_hash": "5c5533c68c16e7fd0566e7e95434c825",
+    "semantic_hash": "5c5533c68c16e7fd0566e7e95434c825"
+  },
+  "episode9/source/music9.txt": {
+    "mtime": 1796153932.9380646,
+    "seen": 1796301160.9438562,
+    "ast_hash": "4c31eb6516e6366cce6f5275382ff4ad",
+    "semantic_hash": "4c31eb6516e6366cce6f5275382ff4ad"
+  },
+  "episode9/source/sfx9.txt": {
+    "mtime": 1796153932.9380748,
+    "seen": 1796301160.9438574,
+    "ast_hash": "88682dc9474e4be08f22d85ee0048cc7",
+    "semantic_hash": "88682dc9474e4be08f22d85ee0048cc7"
+  },
+  "page/PAGE_FA.md": {
+    "mtime": 1795928806.4697933,
+    "seen": 1796301160.9438648,
+    "ast_hash": "563bdbb4536bc40fd62d8b01b588a1b9",
+    "semantic_hash": "563bdbb4536bc40fd62d8b01b588a1b9"
+  },
+  "page/profile-picture.html": {
+    "mtime": 1795928812.1195633,
+    "seen": 1796301160.9438663,
+    "ast_hash": "5c0e9f113f9ec67c317d2d609bbf8455",
+    "semantic_hash": "5c0e9f113f9ec67c317d2d609bbf8455"
+  },
+  "series2_72saat/README_FA.md": {
+    "mtime": 1796201615.096832,
+    "seen": 1796301160.943868,
+    "ast_hash": "21dc73ac45058b8e8021a65461129777",
+    "semantic_hash": "21dc73ac45058b8e8021a65461129777"
+  },
+  "series2_72saat/episode1/SCRIPT_EP1_FA.md": {
+    "mtime": 1796201615.1012576,
+    "seen": 1796301160.943869,
+    "ast_hash": "d75d21caff80168b6ec56253c29ee656",
+    "semantic_hash": "d75d21caff80168b6ec56253c29ee656"
+  },
+  "series2_72saat/episode1/source/index.html": {
+    "mtime": 1796201638.0847905,
+    "seen": 1796301160.9438705,
+    "ast_hash": "e246a9157a4199be1c823c6b2faf072f",
+    "semantic_hash": "e246a9157a4199be1c823c6b2faf072f"
+  },
+  "series2_72saat/episode2/SCRIPT_EP2_FA.md": {
+    "mtime": 1796201615.102547,
+    "seen": 1796301160.9438717,
+    "ast_hash": "0ee4eee698a3924ab88aa672a0fb870d",
+    "semantic_hash": "0ee4eee698a3924ab88aa672a0fb870d"
+  },
+  "series2_72saat/episode2/source/index.html": {
+    "mtime": 1796201638.1250768,
+    "seen": 1796301160.943873,
+    "ast_hash": "094fc0618d2cab502f5286344208e260",
+    "semantic_hash": "094fc0618d2cab502f5286344208e260"
+  },
+  "series2_72saat/episode3/SCRIPT_EP3_FA.md": {
+    "mtime": 1796201615.104027,
+    "seen": 1796301160.9438744,
+    "ast_hash": "179fa8c186afb81708ad1f91a7f09f9c",
+    "semantic_hash": "179fa8c186afb81708ad1f91a7f09f9c"
+  },
+  "series2_72saat/episode3/source/index.html": {
+    "mtime": 1796201638.1585793,
+    "seen": 1796301160.9438756,
+    "ast_hash": "27d093abc47bd6bd78d20265269d1280",
+    "semantic_hash": "27d093abc47bd6bd78d20265269d1280"
+  },
+  "source/index.html": {
+    "mtime": 1795915061.1556797,
+    "seen": 1796301160.943877,
+    "ast_hash": "d8675fa4d315523bed040e225025207c",
+    "semantic_hash": "d8675fa4d315523bed040e225025207c"
+  },
+  "episode10/cover.jpg": {
+    "mtime": 1796154021.6731308,
+    "seen": 1796301160.9438782,
+    "ast_hash": "cb0d912801b4cbeb986732d5eff565d1",
+    "semantic_hash": "cb0d912801b4cbeb986732d5eff565d1"
+  },
+  "episode11/cover.jpg": {
+    "mtime": 1796159493.1622117,
+    "seen": 1796301160.9438794,
+    "ast_hash": "93dd64b52a2b76b681bdce21d64e1921",
+    "semantic_hash": "93dd64b52a2b76b681bdce21d64e1921"
+  },
+  "episode12/cover.jpg": {
+    "mtime": 1796189686.3732824,
+    "seen": 1796301160.9438808,
+    "ast_hash": "546d184af735f00c007f24f6776d6c91",
+    "semantic_hash": "546d184af735f00c007f24f6776d6c91"
+  },
+  "episode13/cover.jpg": {
+    "mtime": 1796190133.188653,
+    "seen": 1796301160.943882,
+    "ast_hash": "3ecf2201428edbea304b4ec2a1c3f504",
+    "semantic_hash": "3ecf2201428edbea304b4ec2a1c3f504"
+  },
+  "episode14/cover.jpg": {
+    "mtime": 1796190443.8974826,
+    "seen": 1796301160.9438832,
+    "ast_hash": "4ad9d17dd120552040c8fe90d01ebfbd",
+    "semantic_hash": "4ad9d17dd120552040c8fe90d01ebfbd"
+  },
+  "episode2/cover.jpg": {
+    "mtime": 1795932898.7693238,
+    "seen": 1796301160.9438846,
+    "ast_hash": "888e3dde980eb90de5d998b7d39a5704",
+    "semantic_hash": "888e3dde980eb90de5d998b7d39a5704"
+  },
+  "episode3/cover.jpg": {
+    "mtime": 1795938061.2856548,
+    "seen": 1796301160.943886,
+    "ast_hash": "d1d426e13acc2d5dc08b17d29baef090",
+    "semantic_hash": "d1d426e13acc2d5dc08b17d29baef090"
+  },
+  "episode4/cover.jpg": {
+    "mtime": 1796131870.4572358,
+    "seen": 1796301160.943887,
+    "ast_hash": "bf206286ef5505ab822c613ac5b1f241",
+    "semantic_hash": "bf206286ef5505ab822c613ac5b1f241"
+  },
+  "episode5/cover.jpg": {
+    "mtime": 1796146671.0402427,
+    "seen": 1796301160.9438963,
+    "ast_hash": "67a3cee6333145e4ae2aad35e40b911c",
+    "semantic_hash": "67a3cee6333145e4ae2aad35e40b911c"
+  },
+  "episode6/cover.jpg": {
+    "mtime": 1796152637.4300478,
+    "seen": 1796301160.943898,
+    "ast_hash": "2721df6b923cd41caab754526b47a832",
+    "semantic_hash": "2721df6b923cd41caab754526b47a832"
+  },
+  "episode7/cover.jpg": {
+    "mtime": 1796153267.9937918,
+    "seen": 1796301160.9438994,
+    "ast_hash": "3d9e6a681987d280b245cd7d1028b946",
+    "semantic_hash": "3d9e6a681987d280b245cd7d1028b946"
+  },
+  "episode8/cover.jpg": {
+    "mtime": 1796153840.0852206,
+    "seen": 1796301160.9439008,
+    "ast_hash": "ea673b7e829ca7e0eacef541d91c5133",
+    "semantic_hash": "ea673b7e829ca7e0eacef541d91c5133"
+  },
+  "episode9/cover.jpg": {
+    "mtime": 1796153932.9239328,
+    "seen": 1796301160.9439023,
+    "ast_hash": "51f8080cf2a3514518926be70d2cbc4e",
+    "semantic_hash": "51f8080cf2a3514518926be70d2cbc4e"
+  },
+  "page/profile-picture.png": {
+    "mtime": 1795928792.2497926,
+    "seen": 1796301160.9439034,
+    "ast_hash": "8024e1745aa798df0960eaafe37001b7",
+    "semantic_hash": "8024e1745aa798df0960eaafe37001b7"
+  },
+  "series2_72saat/episode1/cover.jpg": {
+    "mtime": 1796200919.1217384,
+    "seen": 1796301160.9439049,
+    "ast_hash": "d932762e76e63699a3804dec8b31aafe",
+    "semantic_hash": "d932762e76e63699a3804dec8b31aafe"
+  },
+  "series2_72saat/episode2/cover.jpg": {
+    "mtime": 1796201271.3358955,
+    "seen": 1796301160.9439063,
+    "ast_hash": "d21fa787e896efe11fe6b49ff0ec53c9",
+    "semantic_hash": "d21fa787e896efe11fe6b49ff0ec53c9"
+  },
+  "series2_72saat/episode3/cover.jpg": {
+    "mtime": 1796201831.0952792,
+    "seen": 1796301160.9439077,
+    "ast_hash": "242fe308375fa979daa964ea6ae50502",
+    "semantic_hash": "242fe308375fa979daa964ea6ae50502"
+  },
+  "video/cover.jpg": {
+    "mtime": 1795927587.4744637,
+    "seen": 1796301160.9439092,
+    "ast_hash": "46095bfe1d94437593857d2504e79d8b",
+    "semantic_hash": "46095bfe1d94437593857d2504e79d8b"
+  }
+}
