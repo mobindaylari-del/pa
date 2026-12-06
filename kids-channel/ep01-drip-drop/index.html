@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<title>Nimbo & Friends · Drip, Drop, Count With Me!</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:600;src:url(../fonts/fredoka-latin-600-normal.woff2)}
+@font-face{font-family:Fredoka;font-weight:700;src:url(../fonts/fredoka-latin-700-normal.woff2)}
+html,body{margin:0;padding:0;overflow:hidden;background:#000}
+#stage{position:relative;overflow:hidden;font-family:Fredoka,sans-serif}
+#stage svg{position:absolute;left:0;top:0}
+#lyrics{position:absolute;left:50%;transform:translate(-50%,-50%);background:#fff;border-radius:999px;
+  padding:.22em .9em .28em;font-weight:700;color:#2B2D42;white-space:nowrap;
+  box-shadow:0 .12em 0 rgba(43,45,66,.12),0 .3em .8em rgba(43,45,66,.12);transition:none}
+#lyrics.wrap{white-space:normal;border-radius:1.1em;text-align:center}
+#lyrics span{display:inline-block;margin:0 .12em;transform-origin:50% 70%}
+#lyrics span.on{color:var(--c,#2F7BEF)}
+svg text{font-family:Fredoka,sans-serif;font-weight:700;paint-order:stroke;stroke-linejoin:round}
+</style></head>
+<body>
+<div id="stage"><svg id="svg"></svg><div id="lyrics"></div></div>
+<script src="timeline.js"></script>
+<script src="scene.js"></script>
+</body></html>
