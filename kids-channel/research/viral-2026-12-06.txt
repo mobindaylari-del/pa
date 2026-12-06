@@ -1,0 +1,63 @@
+
+  1019 videos across 14 channels, outliers at 2.0x or better
+
+    44.85x  37,000,000  vs   825,000 median   Super Simple Play with I'm A Baby Fish | Fun Cumulative Song for Kids | Sup
+            Unclassified
+    41.82x  46,000,000  vs 1,100,000 median   Baby Shark - Pinkfong  🚗 Baby Car Goes Vroom Vroom Vroom | Easy Nursery Rhy
+            Unclassified
+    28.27x  16,000,000  vs   566,000 median   ChuChu TV Nursery Rhym Rain, Rain, Go Away Nursery Rhyme in 4K - ChuChu TV 
+            Unclassified
+    15.71x  9,400,000  vs   598,500 median   Blippi - Educational V Blippi's Super Silly Vehicle Race! 🏎️
+            Unclassified
+    15.37x  8,700,000  vs   566,000 median   ChuChu TV Nursery Rhym Numbers Song 1 to 20 + Counting Songs for Kids | Lea
+            The Stack
+    15.06x  3,600,000  vs   239,000 median   The Kiboomers - Kids M Five Little Mice | Counting Animal Song for Toddlers
+            Unclassified
+    13.70x  74,000,000  vs 5,400,000 median   Super Simple Songs - K Doctor Doctor Song | Feel Better Soon with Rhymingto
+            Unclassified
+    13.58x  72,000,000  vs 5,300,000 median   Bebefinn - Nursery Rhy The Alphabet Bus🚌 | EP218 | 🔤 ABC Song for Kids | Wh
+            Unclassified
+    13.27x  1,500,000  vs   113,000 median   Jack Hartmann Kids Mus 6-7 CHANT! | Jack Hartmann
+            Unclassified
+    12.06x    579,000  vs    48,000 median   Patty Shukla Kids TV - Alphabet Adventure Video Game Song for Kids | ABCs f
+            Unclassified
+    11.11x  60,000,000  vs 5,400,000 median   Super Simple Songs - K The Animals On The Farm (Remake) | Make Animal Sound
+            Unclassified
+    10.67x  8,800,000  vs   825,000 median   Super Simple Play with Yo Ho | Pretend To Be A Pirate Song for Kids! 🏴‍☠️ |
+            Unclassified
+    10.62x  1,200,000  vs   113,000 median   Jack Hartmann Kids Mus Letter A (UFLI) | Get Ready, Get Set, Let's Learn Ab
+            Unclassified
+    10.04x  2,400,000  vs   239,000 median   The Kiboomers - Kids M We’re Going on a Spider Hunt… But It’s HUGE! 🕷️😱 | T
+            Unclassified
+     8.51x  37,000,000  vs 4,350,000 median   Cocomelon - Nursery Rh Finger Family - Classic Nursery Rhymes | CoComelon N
+            Unclassified
+     8.45x  9,300,000  vs 1,100,000 median   Baby Shark - Pinkfong  [🎃NEW] Where Is My Mama? | Kids' Halloween Songs | P
+            Unclassified
+     7.82x  8,600,000  vs 1,100,000 median   Baby Shark - Pinkfong  Boo Boo Song More and More | Hoi's Playground | Pink
+            Unclassified
+     7.11x  1,700,000  vs   239,000 median   The Kiboomers - Kids M Would You Rather Jump Like a Kangaroo 🦘 or Fly Like 
+            Unclassified
+     7.07x  4,000,000  vs   566,000 median   ChuChu TV Nursery Rhym ABC Song + Phonics Songs for Kids | Alphabet Water P
+            The Stack
+     6.59x  1,500,000  vs   227,500 median   Little Baby Bum - Nurs Peek A Boo! Play Hide and Seek with Animal Friends 🙈
+            Unclassified
+     6.28x  1,500,000  vs   239,000 median   The Kiboomers - Kids M 30+ Minutes of Going on a Hunt Songs for Kids | Drag
+            Unclassified
+     6.28x  1,500,000  vs   239,000 median   The Kiboomers - Kids M Freeze Dance Remix | Best Kids Party Songs | The Kib
+            Unclassified
+     5.68x  3,400,000  vs   598,500 median   Blippi - Educational V Will It Sink or Float? 🌊 Blippi & Meekah's Waterpark
+            Unclassified
+     5.56x  30,000,000  vs 5,400,000 median   Super Simple Songs - K If I Were a Duck | Animal Sounds | Quack! Moo! Ribbi
+            Unclassified
+     5.44x  1,300,000  vs   239,000 median   The Kiboomers - Kids M ⭐ 20 Minutes of Toddler Dance Party Songs | The Kibo
+            Unclassified
+
+  formulas among the outliers
+    132x  Unclassified
+    15x  The Stack
+     3x  The List
+     3x  The Question
+     2x  The Direct Address
+     1x  The Receipt
+     1x  The Warning
+
