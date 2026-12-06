@@ -1,4 +1,4 @@
-// Nimbo & Friends, ep01 "Drip, Drop, Count With Me!"
+// Friends and Nimbo, ep01 "Drip, Drop, Count With Me!"
 // The whole picture is a pure function of time: seek(t) draws frame t.
 // index.html?layout=land (1920x1080, default) or ?layout=vert (1080x1920, Shorts).
 
@@ -148,8 +148,8 @@ function build() {
   <g id="title" opacity="0"><g id="titleIn">
     <text x="0" y="${-L.title.size * .55}" text-anchor="middle" font-size="${L.title.size}" fill="#3FA9F5" stroke="#fff" stroke-width="${L.title.size * .16}">Drip, Drop,</text>
     <text x="0" y="${L.title.size * .5}" text-anchor="middle" font-size="${L.title.size * .82}" fill="#FF5D8F" stroke="#fff" stroke-width="${L.title.size * .14}">Count With Me!</text>
-    <g transform="translate(0,${L.title.size * 1.15})"><rect x="-170" y="-34" width="340" height="62" rx="31" fill="#6C8EF5"/>
-    <text y="10" text-anchor="middle" font-size="34" fill="#fff">Nimbo &amp; Friends</text></g></g></g>`;
+    <g transform="translate(0,${L.title.size * 1.15})"><rect x="-190" y="-34" width="380" height="62" rx="31" fill="#6C8EF5"/>
+    <text y="10" text-anchor="middle" font-size="34" fill="#fff">Friends and Nimbo</text></g></g></g>`;
   const ly = $('lyrics'); ly.style.top = L.lyrics.y + 'px'; ly.style.fontSize = L.lyrics.size + 'px';
   if (L.lyrics.wrap) { ly.classList.add('wrap'); ly.style.width = '860px'; }
 }

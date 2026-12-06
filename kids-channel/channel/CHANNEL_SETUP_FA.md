@@ -1,4 +1,4 @@
-# راهنمای ساخت کانال «Nimbo & Friends»
+# راهنمای ساخت کانال «Friends and Nimbo»
 
 فایل‌ها: `profile-picture.png` (۸۰۰×۸۰۰) و `banner.jpg` (۲۵۶۰×۱۴۴۰)
 
@@ -8,16 +8,14 @@
 3. اگر گزینهٔ **«Use a custom name»** را دیدید، آن را بزنید و اسم را بنویسید. با این روش کانال «Brand Account» می‌شود: از جیمیل شخصی‌تان جدا می‌ماند و بعداً می‌توانید به کس دیگری هم دسترسی بدهید. اگر یوتیوب مستقیم فرم اسم و آیدی را نشان داد، همان را پر کنید.
 4. اسم کانال:
 ```
-Nimbo & Friends
+Friends and Nimbo
 ```
 
 ## ۲. آیدی (Handle)
-به ترتیب امتحان کنید و اولین موردی که آزاد بود را بگیرید:
-1. `@NimboAndFriends`
-2. `@NimboFriends`
-3. `@NimboSongs`
-4. `@NimboKidsSongs`
-5. `@NimboTheCloud`
+به ترتیب امتحان کنید (هر سه موقع بررسی آزاد بودند):
+1. `@FriendsAndNimbo`
+2. `@Friends.And.Nimbo`
+3. `@FriendsOfNimbo`
 
 ## ۳. ظاهر کانال
 مسیر: **YouTube Studio ← Customization ← Branding**
@@ -30,7 +28,7 @@ Nimbo & Friends
 ```
 Hi, I'm Nimbo, a little cloud who loves to sing! ☁️🎵
 
-Nimbo & Friends makes original songs for toddlers and preschoolers (ages 2–5). Count raindrops, learn colours and shapes, and sing along with rainbows, raindrops and friends.
+Friends and Nimbo makes original songs for toddlers and preschoolers (ages 2–5). Count raindrops, learn colours and shapes, and sing along with rainbows, raindrops and friends.
 
 Every song is short, gentle and made for little ones to sing, clap and learn. 🌈
 ```
@@ -40,7 +38,7 @@ Every song is short, gentle and made for little ones to sing, clap and learn. �
 - **Basic info ← Country of residence:** کشوری که واقعاً در آن زندگی می‌کنید.
 - **Basic info ← Keywords:**
 ```
-kids songs, nursery rhymes, toddler songs, preschool songs, counting songs, learning songs for kids, songs for toddlers, Nimbo, Nimbo and Friends
+kids songs, nursery rhymes, toddler songs, preschool songs, counting songs, learning songs for kids, songs for toddlers, Nimbo, Friends and Nimbo
 ```
 - **Advanced settings ← Audience:** گزینهٔ **«Yes, set this channel as made for kids»** را بزنید. این کار برای کانال کودک قانوناً لازم است (قانون COPPA آمریکا). بعدش همهٔ ویدیوها خودکار «برای کودکان» علامت می‌خورند.
 - **Upload defaults:** زبان را **English** و دسته‌بندی را **Education** بگذارید تا لازم نباشد برای هر ویدیو دوباره انتخاب کنید.

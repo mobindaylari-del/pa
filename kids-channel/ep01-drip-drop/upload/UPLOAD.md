@@ -74,7 +74,7 @@ The rain is done, here comes the sun,
 A rainbow for everyone!
 Bye-bye, friends, see you soon!
 
-Nimbo & Friends: original songs for toddlers and preschoolers (ages 2–5).
+Friends and Nimbo: original songs for toddlers and preschoolers (ages 2–5).
 
 #CountingSong #NurseryRhymes #KidsSongs
 ```
@@ -82,7 +82,7 @@ Nimbo & Friends: original songs for toddlers and preschoolers (ages 2–5).
 **Tags**
 
 ```
-counting song, count to 5, counting for toddlers, numbers 1 to 5, learn to count, nursery rhymes, kids songs, toddler songs, preschool songs, rain song for kids, raindrops song, rainbow song, Nimbo, Nimbo and Friends
+counting song, count to 5, counting for toddlers, numbers 1 to 5, learn to count, nursery rhymes, kids songs, toddler songs, preschool songs, rain song for kids, raindrops song, rainbow song, Nimbo, Friends and Nimbo
 ```
 
 ## Short

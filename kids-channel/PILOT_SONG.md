@@ -1,6 +1,6 @@
 # Pilot song: "Drip, Drop, Count With Me!"
 
-Channel: **Nimbo & Friends** · Star: **Nimbo the little cloud** · Ages 2–5 · ~2:00 · Teaches: counting 1–5
+Channel: **Friends and Nimbo** (@FriendsAndNimbo) · Star: **Nimbo the little cloud** · Ages 2–5 · ~2:00 · Teaches: counting 1–5
 
 Every verse uses the same pattern: one more raindrop falls and lands on something new. Then the
 kids count along from one. In the call-and-response lines (in brackets), Nimbo pauses so the
