@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Fredoka;font-weight:700;src:url(../../fonts/fredoka-latin-700-normal.woff2)}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden}
+text{font-family:Fredoka,sans-serif;font-weight:700;paint-order:stroke;stroke-linejoin:round}
+</style></head><body>
+<svg width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4FB6F7"/><stop offset="1" stop-color="#D9F1FF"/></linearGradient>
+    <path id="drop" d="M0,-30 C10,-13 19,0 19,11 A19,19 0 1,1 -19,11 C-19,0 -10,-13 0,-30 Z"/>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1B3A66" flood-opacity=".28"/></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <!-- rainbow -->
+  <g fill="none" stroke-width="34">
+    <circle cx="640" cy="900" r="700" stroke="#FF5D5D"/><circle cx="640" cy="900" r="666" stroke="#FF9F1C"/>
+    <circle cx="640" cy="900" r="632" stroke="#FFD23F"/><circle cx="640" cy="900" r="598" stroke="#4CD07D"/>
+    <circle cx="640" cy="900" r="564" stroke="#3FA9F5"/><circle cx="640" cy="900" r="530" stroke="#8E6CF5"/>
+  </g>
+  <path d="M0,610 Q320,540 640,600 T1280,580 V720 H0 Z" fill="#9BDB73"/>
+  <path d="M0,670 Q400,620 760,665 T1280,650 V720 H0 Z" fill="#7BCB55"/>
+
+  <!-- Nimbo -->
+  <g transform="translate(330,300) scale(1.45)" filter="url(#sh)">
+    <g fill="#A9BCF5"><circle cx="-110" cy="0" r="98"/><circle cx="0" cy="-60" r="123"/><circle cx="110" cy="0" r="98"/><circle cx="-55" cy="55" r="88"/><circle cx="55" cy="55" r="88"/></g>
+    <g fill="#F6F8FF"><circle cx="-110" cy="0" r="90"/><circle cx="0" cy="-60" r="115"/><circle cx="110" cy="0" r="90"/><circle cx="-55" cy="55" r="80"/><circle cx="55" cy="55" r="80"/></g>
+    <ellipse cx="-35" cy="-12" rx="19" ry="26" fill="#2B2D42"/><ellipse cx="35" cy="-12" rx="19" ry="26" fill="#2B2D42"/>
+    <circle cx="-28" cy="-22" r="7" fill="#fff"/><circle cx="42" cy="-22" r="7" fill="#fff"/>
+    <ellipse cx="-74" cy="32" rx="22" ry="13" fill="#FF8FB3"/><ellipse cx="74" cy="32" rx="22" ry="13" fill="#FF8FB3"/>
+    <path d="M-26,22 Q0,70 26,22 Z" fill="#E85D75" stroke="#2B2D42" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- five numbered drops -->
+  <g filter="url(#sh)">
+    <g transform="translate(720,470) scale(2.3)"><use href="#drop" fill="#FF5D5D" stroke="#fff" stroke-width="3"/></g>
+    <g transform="translate(840,400) scale(2.3)"><use href="#drop" fill="#FF9F1C" stroke="#fff" stroke-width="3"/></g>
+    <g transform="translate(960,470) scale(2.3)"><use href="#drop" fill="#F6C000" stroke="#fff" stroke-width="3"/></g>
+    <g transform="translate(1080,400) scale(2.3)"><use href="#drop" fill="#2EC4B6" stroke="#fff" stroke-width="3"/></g>
+    <g transform="translate(1200,470) scale(2.3)"><use href="#drop" fill="#8E6CF5" stroke="#fff" stroke-width="3"/></g>
+  </g>
+  <g text-anchor="middle" font-size="64" fill="#fff" stroke="#2B2D42" stroke-width="0">
+    <text x="720" y="522">1</text><text x="840" y="452">2</text><text x="960" y="522">3</text><text x="1080" y="452">4</text><text x="1200" y="522">5</text>
+  </g>
+
+  <!-- thumbnail words (the title says "Count to 5", so this says the song) -->
+  <text x="935" y="190" text-anchor="middle" font-size="128" fill="#2F7BEF" stroke="#fff" stroke-width="26" filter="url(#sh)" transform="rotate(-4 935 190)">Drip, Drop!</text>
+</svg>
+</body></html>
