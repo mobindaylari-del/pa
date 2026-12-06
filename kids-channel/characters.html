@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Fredoka;font-weight:600;src:url(fonts/fredoka-latin-600-normal.woff2)}
+@font-face{font-family:Fredoka;font-weight:700;src:url(fonts/fredoka-latin-700-normal.woff2)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden}
+body{background:linear-gradient(180deg,#BFE6FF 0%,#E9F6FF 55%,#FFF6DA 100%);font-family:Fredoka,sans-serif;color:#2B2D42}
+h1{margin:0;padding-top:46px;text-align:center;font-size:76px;font-weight:700;letter-spacing:1px}
+.row{display:flex;justify-content:center;gap:60px;margin-top:40px}
+.card{position:relative;width:540px;height:800px;background:#fff;border-radius:48px;box-shadow:0 18px 0 rgba(43,45,66,.08),0 30px 60px rgba(43,45,66,.10);text-align:center}
+.card svg{display:block;margin:10px auto 0}
+.name{font-size:64px;font-weight:700;margin-top:-18px}
+.kind{font-size:32px;font-weight:600;color:#7A7F9A;margin-top:2px}
+.chan{display:inline-block;margin-top:22px;padding:10px 26px;border-radius:30px;font-size:30px;font-weight:600;color:#fff}
+.blurb{font-size:28px;font-weight:600;color:#5A5F7A;margin:16px 40px 0;line-height:1.3}
+.badge{position:absolute;top:-22px;right:-18px;background:#FF5D8F;color:#fff;font-weight:700;font-size:28px;padding:12px 24px;border-radius:30px;transform:rotate(6deg);box-shadow:0 6px 0 rgba(0,0,0,.12)}
+</style></head><body>
+<h1>Meet the stars!</h1>
+<div class="row">
+
+<!-- NIMBO the cloud -->
+<div class="card">
+  <div class="badge">★ Top pick</div>
+  <svg width="540" height="470" viewBox="0 120 560 505">
+    <defs><path id="drop" d="M0,-30 C10,-13 19,0 19,11 A19,19 0 1,1 -19,11 C-19,0 -10,-13 0,-30 Z"/></defs>
+    <g fill="#A9BCF5">
+      <circle cx="170" cy="350" r="98"/><circle cx="280" cy="290" r="123"/><circle cx="390" cy="350" r="98"/>
+      <circle cx="225" cy="405" r="88"/><circle cx="335" cy="405" r="88"/>
+    </g>
+    <g fill="#F6F8FF">
+      <circle cx="170" cy="350" r="90"/><circle cx="280" cy="290" r="115"/><circle cx="390" cy="350" r="90"/>
+      <circle cx="225" cy="405" r="80"/><circle cx="335" cy="405" r="80"/>
+    </g>
+    <ellipse cx="245" cy="340" rx="17" ry="23" fill="#2B2D42"/><ellipse cx="315" cy="340" rx="17" ry="23" fill="#2B2D42"/>
+    <circle cx="251" cy="331" r="6" fill="#fff"/><circle cx="321" cy="331" r="6" fill="#fff"/>
+    <ellipse cx="208" cy="383" rx="20" ry="12" fill="#FFA6C1"/><ellipse cx="352" cy="383" rx="20" ry="12" fill="#FFA6C1"/>
+    <path d="M258 378 Q280 412 302 378 Z" fill="#E85D75" stroke="#2B2D42" stroke-width="5" stroke-linejoin="round"/>
+    <g fill="#5BC0F8"><use href="#drop" x="205" y="540"/><use href="#drop" x="280" y="568"/><use href="#drop" x="355" y="540"/></g>
+  </svg>
+  <div class="name">Nimbo</div>
+  <div class="kind">the little cloud</div>
+  <div class="chan" style="background:#6C8EF5">Nimbo &amp; Friends</div>
+  <div class="blurb">Changes colour and shape, makes rain, rainbows and snow. Every song is a new sky.</div>
+</div>
+
+<!-- MOCHI the bear cub -->
+<div class="card">
+  <svg width="540" height="470" viewBox="0 120 560 505">
+    <ellipse cx="280" cy="510" rx="112" ry="92" fill="#B9835A"/>
+    <path d="M190 470 H370 V560 Q280 610 190 560 Z" fill="#4F9DDE"/>
+    <rect x="205" y="430" width="22" height="60" rx="8" fill="#4F9DDE"/><rect x="333" y="430" width="22" height="60" rx="8" fill="#4F9DDE"/>
+    <circle cx="230" cy="490" r="8" fill="#FFD93D"/><circle cx="330" cy="490" r="8" fill="#FFD93D"/>
+    <circle cx="180" cy="225" r="48" fill="#B9835A"/><circle cx="380" cy="225" r="48" fill="#B9835A"/>
+    <circle cx="180" cy="225" r="26" fill="#E8B98F"/><circle cx="380" cy="225" r="26" fill="#E8B98F"/>
+    <circle cx="280" cy="325" r="125" fill="#B9835A"/>
+    <ellipse cx="280" cy="378" rx="60" ry="45" fill="#F1D3B3"/>
+    <ellipse cx="280" cy="356" rx="17" ry="12" fill="#3B2A20"/>
+    <path d="M262 380 Q280 398 298 380" fill="none" stroke="#3B2A20" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="232" cy="310" r="14" fill="#2B2D42"/><circle cx="328" cy="310" r="14" fill="#2B2D42"/>
+    <circle cx="237" cy="304" r="5" fill="#fff"/><circle cx="333" cy="304" r="5" fill="#fff"/>
+    <ellipse cx="200" cy="360" rx="20" ry="12" fill="#F28FA6" opacity=".75"/><ellipse cx="360" cy="360" rx="20" ry="12" fill="#F28FA6" opacity=".75"/>
+  </svg>
+  <div class="name">Mochi</div>
+  <div class="kind">the bear cub</div>
+  <div class="chan" style="background:#C98A55">Mochi Bear Songs</div>
+  <div class="blurb">Cuddly and warm. Great for daily-routine songs: bath, brushing teeth, bedtime.</div>
+</div>
+
+<!-- TIKO the chick -->
+<div class="card">
+  <svg width="540" height="470" viewBox="0 120 560 505">
+    <path d="M268 248 Q250 195 282 212 Q292 180 304 246 Z" fill="#FFD93D" stroke="#F2B807" stroke-width="6" stroke-linejoin="round"/>
+    <ellipse cx="150" cy="410" rx="32" ry="58" transform="rotate(-25 150 410)" fill="#FFC21F"/>
+    <ellipse cx="410" cy="410" rx="32" ry="58" transform="rotate(25 410 410)" fill="#FFC21F"/>
+    <circle cx="280" cy="385" r="147" fill="#F2B807"/><circle cx="280" cy="385" r="140" fill="#FFD93D"/>
+    <g fill="#FF8C42"><ellipse cx="240" cy="532" rx="30" ry="12"/><ellipse cx="320" cy="532" rx="30" ry="12"/></g>
+    <ellipse cx="235" cy="355" rx="16" ry="21" fill="#2B2D42"/><ellipse cx="325" cy="355" rx="16" ry="21" fill="#2B2D42"/>
+    <circle cx="241" cy="346" r="6" fill="#fff"/><circle cx="331" cy="346" r="6" fill="#fff"/>
+    <path d="M260 388 L300 388 L280 414 Z" fill="#FF8C42" stroke="#FF8C42" stroke-width="8" stroke-linejoin="round"/>
+    <ellipse cx="198" cy="400" rx="20" ry="12" fill="#FF9EB5" opacity=".8"/><ellipse cx="362" cy="400" rx="20" ry="12" fill="#FF9EB5" opacity=".8"/>
+  </svg>
+  <div class="name">Tiko</div>
+  <div class="kind">the tiny chick</div>
+  <div class="chan" style="background:#F2A900">Tiny Tiko</div>
+  <div class="blurb">Explores the farm and meets the animals. Perfect for animal sounds and first words.</div>
+</div>
+
+</div>
+</body></html>
