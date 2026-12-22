@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>پیش‌بینی فوتبال</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">⚽ <span>پیش‌بینی فوتبال</span></div>
+    <div class="account" id="account"></div>
+  </header>
+
+  <div class="notice">سرگرمی رایگان با سکه‌ی مجازی — هیچ پول واقعی‌ای در کار نیست.</div>
+  <div class="notice demo" id="demo-notice" hidden>حالت نمایشی: بازی‌ها و ضریب‌ها نمونه هستند.</div>
+
+  <nav class="tabs">
+    <button data-tab="matches" class="active">بازی‌ها</button>
+    <button data-tab="mine">پیش‌بینی‌های من</button>
+    <button data-tab="leaders">برترین‌ها</button>
+  </nav>
+
+  <main>
+    <section id="tab-matches"></section>
+    <section id="tab-mine" hidden></section>
+    <section id="tab-leaders" hidden></section>
+  </main>
+
+  <dialog id="auth">
+    <form method="dialog" id="auth-form">
+      <h2 id="auth-title">ورود</h2>
+      <label>نام کاربری <input name="username" required minlength="3" maxlength="20" autocomplete="username"></label>
+      <label>رمز عبور <input name="password" type="password" required minlength="6" autocomplete="current-password"></label>
+      <p class="error" id="auth-error"></p>
+      <button type="submit" class="primary" id="auth-submit">ورود</button>
+      <button type="button" class="link" id="auth-switch">حساب نداری؟ ثبت‌نام کن</button>
+      <button type="button" class="link" id="auth-close">بستن</button>
+    </form>
+  </dialog>
+
+  <dialog id="slip">
+    <form method="dialog" id="slip-form">
+      <h2 id="slip-title"></h2>
+      <p id="slip-pick"></p>
+      <label>چند سکه؟ <input name="stake" type="number" inputmode="numeric" required></label>
+      <div class="quick" id="slip-quick"></div>
+      <p id="slip-win" class="win"></p>
+      <p class="error" id="slip-error"></p>
+      <button type="submit" class="primary">ثبت پیش‌بینی</button>
+      <button type="button" class="link" id="slip-close">انصراف</button>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="/app.js"></script>
+</body>
+</html>

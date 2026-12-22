@@ -1,0 +1,106 @@
+:root {
+  --bg: #0d1a14;
+  --card: #15271e;
+  --line: #24402f;
+  --text: #eaf4ee;
+  --muted: #9bb5a6;
+  --accent: #2fd27a;
+  --accent-ink: #062414;
+  --gold: #f5c542;
+  --red: #ff6b6b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Vazirmatn, Tahoma, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+button, input { font: inherit; }
+button { cursor: pointer; }
+
+.top {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 16px; border-bottom: 1px solid var(--line);
+  position: sticky; top: 0; background: var(--bg); z-index: 5;
+}
+.brand { font-weight: 800; font-size: 1.15rem; }
+.account { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.coins { color: var(--gold); font-weight: 700; white-space: nowrap; }
+.user { color: var(--muted); }
+
+.notice { text-align: center; font-size: .85rem; color: var(--muted); padding: 6px 12px; background: #11221a; }
+.notice.demo { color: var(--gold); }
+
+.tabs { display: flex; gap: 4px; padding: 10px 16px 0; max-width: 820px; margin: 0 auto; }
+.tabs button {
+  flex: 1; background: none; border: 0; color: var(--muted);
+  padding: 10px 4px; border-bottom: 2px solid transparent; white-space: nowrap; font-size: .95rem;
+}
+.tabs button.active { color: var(--text); border-color: var(--accent); font-weight: 700; }
+
+main { max-width: 820px; margin: 0 auto; padding: 12px 16px 60px; }
+
+.day { color: var(--muted); font-size: .9rem; margin: 18px 4px 6px; }
+.league { font-weight: 700; margin: 14px 4px 6px; color: var(--accent); }
+
+.match {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 12px; margin-bottom: 8px;
+}
+.match-head { display: flex; justify-content: space-between; font-size: .8rem; color: var(--muted); margin-bottom: 6px; }
+.live-badge { color: var(--red); font-weight: 700; }
+.teams { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; }
+.team { display: flex; align-items: center; gap: 6px; font-weight: 600; }
+.team.away { justify-content: flex-end; text-align: left; }
+.team img { width: 22px; height: 22px; object-fit: contain; }
+.score { font-weight: 800; font-size: 1.1rem; min-width: 56px; text-align: center; direction: ltr; }
+.odds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 10px; }
+.odd {
+  background: #0f1f17; border: 1px solid var(--line); color: var(--text);
+  border-radius: 8px; padding: 6px; display: flex; flex-direction: column; align-items: center;
+}
+.odd small { color: var(--muted); font-size: .75rem; }
+.odd b { font-size: 1rem; }
+.odd:hover:not(:disabled) { border-color: var(--accent); }
+.odd:disabled { opacity: .45; cursor: default; }
+.odd.mine { border-color: var(--gold); }
+
+.primary {
+  background: var(--accent); color: var(--accent-ink); border: 0;
+  border-radius: 8px; padding: 8px 16px; font-weight: 700;
+}
+.ghost { background: none; border: 1px solid var(--line); color: var(--text); border-radius: 8px; padding: 6px 12px; }
+.link { background: none; border: 0; color: var(--muted); padding: 6px; }
+.empty { text-align: center; color: var(--muted); padding: 40px 0; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px 6px; border-bottom: 1px solid var(--line); text-align: right; }
+th { color: var(--muted); font-weight: 500; font-size: .85rem; }
+.won { color: var(--accent); }
+.lost { color: var(--red); }
+.pending { color: var(--gold); }
+
+dialog {
+  background: var(--card); color: var(--text); border: 1px solid var(--line);
+  border-radius: 14px; width: min(92vw, 380px); padding: 20px;
+}
+dialog::backdrop { background: rgba(0, 0, 0, .6); }
+dialog h2 { margin: 0 0 12px; font-size: 1.1rem; }
+dialog form { display: flex; flex-direction: column; gap: 10px; }
+dialog label { display: flex; flex-direction: column; gap: 4px; color: var(--muted); font-size: .9rem; }
+dialog input {
+  background: var(--bg); border: 1px solid var(--line); color: var(--text);
+  border-radius: 8px; padding: 8px 10px;
+}
+.quick { display: flex; gap: 6px; flex-wrap: wrap; }
+.quick button { flex: 1; }
+.error { color: var(--red); min-height: 1em; margin: 0; font-size: .9rem; }
+.win { color: var(--gold); margin: 0; }
+
+.toast {
+  position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+  background: var(--accent); color: var(--accent-ink); padding: 10px 18px;
+  border-radius: 10px; font-weight: 700; z-index: 20;
+}

@@ -1,0 +1,13 @@
+{
+  "name": "pishbini",
+  "version": "1.0.0",
+  "description": "سایت پیش‌بینی فوتبال با سکه‌ی مجازی (فارسی)",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
