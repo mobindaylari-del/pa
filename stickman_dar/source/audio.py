@@ -30,7 +30,9 @@ v=np.abs(np.interp(t,np.arange(len(ev['door']))/50,ev['door']));ph=np.cumsum(26+
 cr=np.exp(-p*9)*np.sin(2*np.pi*np.cumsum(410+190*v+40*np.sin(2*np.pi*1.7*t))/SR);cr=bp(cr,250,2600)*np.clip(v*2.2,0,1);cr/=np.abs(cr).max()
 rum=bp(R.standard_normal(n),45,240);rum=rum/np.std(rum)*np.clip(v*1.6,0,1)
 for c,q in((0,.85),(1,1.15)):dry[c]+=cr*.05*q+rum*.035*q;wet[c]+=cr*.07*q+rum*.02
+MUSIC='--sfx' not in sys.argv   # --sfx: effects only, for adding a licensed track when publishing
 def pad(fs,e,g):
+    if not MUSIC:return
     for i,f in enumerate(fs):
         for c in(0,1):
             x=sum(np.sin(2*np.pi*f*h*(1+(.0012 if c else -.0012)*(i%2*2-1))*t+i*1.7+h+c)*(.55**(h-1))*(1+.15*np.sin(2*np.pi*(.13+.03*i)*t+h)) for h in(1,2,3,4))
@@ -40,8 +42,9 @@ pad([49,73.42,98,116.54],env([[0,0],[1,.75],[5.2,1],[hit-.05,1.3],[hit+.05,.25],
 pad([103.83],env([[0,0],[3,0],[hit-.05,1],[hit+.05,0],[8.6,0],[T['pull'],.8],[L0+.2,0],[D,0]]),.05)
 pad([98,146.83,196,246.94,293.66],env([[0,0],[L0,0],[T['let'],1],[14.5,1.05],[D-.5,1.15],[D,0]]),.16)
 pad([392,493.88,587.33],env([[0,0],[L0+1,0],[T['let']+.6,.7],[15.4,1.1],[D,0]]),.055)
-air=bp(R.standard_normal(n),900,5200);air=air/np.std(air)*env([[0,0],[L0,0],[T['let'],1],[D-.4,.8],[D,0]]);wet+=air*.012
+air=bp(R.standard_normal(n),900,5200);air=air/np.std(air)*env([[0,0],[L0,0],[T['let'],1],[D-.4,.8],[D,0]]);wet+=air*.012*MUSIC
 def bell(f,at,g):
+    if not MUSIC:return
     m=int(2.6*SR);u=np.arange(m)/SR;put(sum(a*np.sin(2*np.pi*f*h*u)*np.exp(-u*k) for h,a,k in((1,1,1.8),(2.01,.35,3),(3.98,.12,6)))*np.minimum(1,u/.006),at,g,0,1)
 for f,a in((392,11.0),(493.88,11.6),(587.33,12.2),(783.99,12.75),(587.33,13.6),(659.26,14.1),(783.99,14.6),(987.77,15.2)):bell(f,a,.045)
 # reverb
@@ -49,5 +52,8 @@ m=int(2.4*SR);out=np.zeros((2,n))
 for c in(0,1):
     ir=bp(R.standard_normal(m),180,5200)*np.exp(-np.arange(m)/SR/.55);ir/=np.sqrt((ir**2).sum());L=n+m
     out[c]=dry[c]+.55*np.fft.irfft(np.fft.rfft(wet[c],L)*np.fft.rfft(ir,L),L)[:n]
+for c in(0,1):   # phone speakers drop sub-bass: tame it and move its punch into audible harmonics
+    low=bp(out[c],1,130);k=np.abs(low).max()+1e-9;h=bp(np.tanh(low/k*5),150,900)
+    out[c]=out[c]-.72*low+.38*k*h
 out*=env([[0,0],[.15,1],[D-.5,1],[D,0]]);out=np.tanh(out/np.abs(out).max()*1.5)*.8
 w=wave.open(sys.argv[1],'wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((out.T*32767).astype('<i2').tobytes())
