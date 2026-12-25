@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تقویم دیواری</title>
+<meta name="claude:search" content="تقویم دیواری شمسی فارسی با تاریخ میلادی و قمری، تعطیلات رسمی و مناسبت‌ها. هر ماه یک برگ با تصویر فصل دارد و می‌شود ماه به ماه ورق زد یا کل سال را دید. A Persian Solar Hijri (Jalali) wall calendar with seasonal illustrations, holidays and Gregorian and Hijri dates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;
+  --wall:light-dark(#e9e2d6,#1b1d22);--paper:light-dark(#fffdf8,#26282e);--ink:light-dark(#1f2328,#ecebe6);
+  --muted:light-dark(#77706a,#9c9a94);--line:light-dark(#ebe5da,#34373e);--red:light-dark(#d23a2a,#ff7a66);
+  --accent:#2f6fb3;--soft:light-dark(#f4efe6,#2e3138)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.6 Vazirmatn,Tahoma,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.bar{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;padding:14px 16px 0}
+.bar button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font-weight:500}
+.bar button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.bar .nav{width:44px;padding:0;font-size:22px;line-height:1}
+
+.stage{max-width:880px;margin:0 auto;padding:34px 16px 48px}
+.sheet{position:relative;background:var(--paper);border-radius:6px;box-shadow:0 1px 0 var(--line),0 24px 50px -24px rgb(0 0 0/.35)}
+.rings{position:absolute;top:-16px;inset-inline:0;display:flex;justify-content:space-evenly;pointer-events:none}
+.rings i{width:12px;height:30px;border-radius:8px;background:linear-gradient(90deg,#9a9a9a,#eee,#8a8a8a);box-shadow:0 2px 3px rgb(0 0 0/.3)}
+.art{display:block;width:100%;aspect-ratio:16/7;border-radius:6px 6px 0 0;background:var(--season)}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:18px 22px 6px}
+.head h1{margin:0;font-size:clamp(34px,7vw,52px);line-height:1.05;font-weight:800;color:var(--season)}
+.head h1 span{color:var(--ink);font-weight:300}
+.sub{color:var(--muted);font-size:14px;text-align:end;line-height:1.7}
+
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));padding:8px 14px 10px;gap:4px}
+.wd{text-align:center;font-size:13px;color:var(--muted);padding:6px 0;font-weight:500}
+.wd:last-child{color:var(--red)}
+.day{position:relative;border:0;background:none;border-radius:10px;min-height:68px;padding:6px 4px 4px;
+  display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.day:hover{background:var(--soft)}
+.day b{font-size:clamp(20px,4.2vw,28px);font-weight:500;line-height:1.1}
+.day small{display:flex;justify-content:center;gap:6px;font-size:11px;color:var(--muted)}
+.day small i{font-style:normal;color:var(--season);opacity:.85}
+.wd .s{display:none}
+.day.off b{color:var(--red)}
+.day.ev::after{content:"";position:absolute;top:8px;inset-inline-start:8px;width:6px;height:6px;border-radius:50%;background:var(--season)}
+.day.today{background:var(--season);color:#fff}
+.day.today b,.day.today small,.day.today small i{color:#fff}
+.day.today::after{background:#fff}
+.day.sel{outline:2px solid var(--season);outline-offset:-2px}
+.day.blank{visibility:hidden}
+
+.info{margin:0 22px;padding:14px 0 4px;border-top:1px solid var(--line)}
+.info h2{margin:0 0 2px;font-size:17px}
+.info p{margin:0;color:var(--muted);font-size:14px}
+.events{list-style:none;margin:0;padding:10px 22px 22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:4px 20px;font-size:14px}
+.events li{display:flex;gap:10px;align-items:baseline;padding:3px 0}
+.events .n{flex:none;width:2.2em;font-weight:700;color:var(--season)}
+.events .off{color:var(--red)}
+.note{color:var(--muted);font-size:13px;text-align:center;margin:18px 0 0}
+
+.year{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.mini{background:var(--paper);border:0;border-radius:8px;padding:12px 12px 10px;text-align:start;box-shadow:0 10px 24px -18px rgb(0 0 0/.4)}
+.mini:hover{outline:2px solid var(--c)}
+.mini h3{margin:0 0 6px;font-size:18px;color:var(--c)}
+.mini .g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;font-size:12px;text-align:center}
+.mini .g span:nth-child(7n){color:var(--red)}
+.mini .g .off{color:var(--red);font-weight:700}
+.mini .g .t{background:var(--c);color:#fff;border-radius:4px}
+.ytitle{font-size:clamp(34px,7vw,52px);line-height:1.05;font-weight:800;margin:0 0 18px;text-align:center}
+@media(max-width:560px){.wd .f{display:none}.wd .s{display:inline}.day{min-height:56px}.day small{font-size:10px;gap:3px}.head{padding:14px 14px 4px}.grid{padding:6px 6px 8px;gap:2px}.info{margin:0 14px}.events{padding:10px 14px 18px}}
+@media(prefers-reduced-motion:no-preference){.sheet{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <button class="nav" id="prev" aria-label="ماه قبل">›</button>
+  <button id="today">امروز</button>
+  <button class="nav" id="next" aria-label="ماه بعد">‹</button>
+  <button id="mode-month" class="on">نمای ماه</button>
+  <button id="mode-year">نمای سال</button>
+</div>
+<main class="stage" id="stage"></main>
+<script>
+{
+const MONTHS=['فروردین','اردیبهشت','خرداد','تیر','مرداد','شهریور','مهر','آبان','آذر','دی','بهمن','اسفند'];
+const HMONTHS=['محرم','صفر','ربیع‌الاول','ربیع‌الثانی','جمادی‌الاول','جمادی‌الثانی','رجب','شعبان','رمضان','شوال','ذی‌القعده','ذی‌الحجه'];
+const GMONTHS=['ژانویه','فوریه','مارس','آوریل','مه','ژوئن','ژوئیه','اوت','سپتامبر','اکتبر','نوامبر','دسامبر'];
+const WEEK=['شنبه','یکشنبه','دوشنبه','سه‌شنبه','چهارشنبه','پنجشنبه','جمعه'];
+const SEASON=['#3f9b5a','#e0892b','#c4572b','#2f5f9e']; // بهار، تابستان، پاییز، زمستان
+
+// مناسبت‌های شمسی: [ماه, روز, عنوان, تعطیل]
+const SOLAR=[[1,1,'عید نوروز',1],[1,2,'عید نوروز',1],[1,3,'عید نوروز',1],[1,4,'عید نوروز',1],
+  [1,12,'روز جمهوری اسلامی',1],[1,13,'روز طبیعت',1],[2,1,'روز بزرگداشت سعدی'],[2,25,'روز بزرگداشت فردوسی'],
+  [3,14,'رحلت امام خمینی',1],[3,15,'قیام ۱۵ خرداد',1],[7,1,'آغاز سال تحصیلی'],[7,20,'روز بزرگداشت حافظ'],
+  [9,30,'شب یلدا'],[11,22,'پیروزی انقلاب اسلامی',1],[12,29,'ملی شدن صنعت نفت',1]];
+// مناسبت‌های قمری: [ماه, روز, عنوان]  (همه تعطیل)
+const LUNAR=[[1,9,'تاسوعای حسینی'],[1,10,'عاشورای حسینی'],[2,20,'اربعین حسینی'],
+  [2,28,'رحلت پیامبر و شهادت امام حسن'],[3,8,'شهادت امام حسن عسکری'],[3,17,'میلاد پیامبر و امام صادق'],
+  [6,3,'شهادت حضرت فاطمه'],[7,13,'ولادت امام علی'],[7,27,'مبعث پیامبر'],[8,15,'ولادت حضرت مهدی'],
+  [9,21,'شهادت امام علی'],[10,1,'عید فطر'],[10,2,'تعطیل به مناسبت عید فطر'],[10,25,'شهادت امام صادق'],
+  [12,10,'عید قربان'],[12,18,'عید غدیر']];
+
+const fa=n=>n.toLocaleString('fa-IR',{useGrouping:false});
+const opt={year:'numeric',month:'numeric',day:'numeric',timeZone:'UTC'};
+const fP=new Intl.DateTimeFormat('en-US-u-ca-persian',opt);
+const fH=new Intl.DateTimeFormat('en-US-u-ca-islamic-umalqura',opt);
+const parts=(f,d)=>{const o={};for(const p of f.formatToParts(d))o[p.type]=p.value;return{y:parseInt(o.year),m:+o.month,d:+o.day}};
+const tehran=()=>{const o={};for(const p of new Intl.DateTimeFormat('en-US-u-ca-persian',{year:'numeric',month:'numeric',day:'numeric',timeZone:'Asia/Tehran'}).formatToParts(new Date()))o[p.type]=p.value;return{y:parseInt(o.year),m:+o.month,d:+o.day}};
+
+const cache={};
+function year(Y){
+  if(cache[Y])return cache[Y];
+  let t=Date.UTC(Y+621,2,15);
+  while(true){const p=parts(fP,new Date(t));if(p.y===Y&&p.m===1&&p.d===1)break;t+=864e5}
+  const days=[];
+  for(;;t+=864e5){
+    const g=new Date(t),p=parts(fP,g);if(p.y!==Y)break;
+    days.push({g,m:p.m,d:p.d,h:parts(fH,g),wd:(g.getUTCDay()+1)%7,ev:[]});
+  }
+  days.forEach((x,i)=>{
+    for(const[m,d,t,off]of SOLAR)if(x.m===m&&x.d===d)x.ev.push({t,off:!!off});
+    for(const[m,d,t]of LUNAR)if(x.h.m===m&&x.h.d===d)x.ev.push({t,off:true,l:1});
+    const nx=days[i+1]||{h:parts(fH,new Date(t+864e5))};
+    if(x.h.m===2&&nx.h.m===3)x.ev.push({t:'شهادت امام رضا',off:true,l:1});
+    if(x.wd===6)x.fri=1;
+  });
+  // چهارشنبه‌سوری: سه‌شنبه‌ی آخر اسفند
+  const lastTue=days.filter(x=>x.m===12&&x.wd===3).pop();if(lastTue)lastTue.ev.push({t:'چهارشنبه‌سوری (شب)'});
+  return cache[Y]=days;
+}
+const isOff=x=>x.fri||x.ev.some(e=>e.off);
+
+// ---------- تصویر فصل ----------
+function art(season,c){
+  const s=[
+    // بهار
+    `<rect width="800" height="350" fill="#cdeee0"/><circle cx="640" cy="90" r="46" fill="#ffe27a"/>
+     <path d="M0 260 Q200 170 420 240 T800 220 V350 H0Z" fill="#8fd18a"/><path d="M0 300 Q260 230 520 290 T800 280 V350 H0Z" fill="#4fae5f"/>
+     <path d="M210 300 C214 240 206 200 214 160" stroke="#6b4a33" stroke-width="12" fill="none" stroke-linecap="round"/>
+     <path d="M212 200 C240 180 260 170 280 150 M212 220 C190 200 170 190 150 180" stroke="#6b4a33" stroke-width="7" fill="none" stroke-linecap="round"/>
+     ${[[214,140,58],[280,140,42],[150,165,40],[250,105,40],[180,110,38]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#f6b6c8"/>`).join('')}
+     ${[[200,120],[240,150],[170,150],[270,120],[225,95],[290,160]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="#fff"/>`).join('')}
+     ${[[560,300],[600,312],[640,296],[700,308],[480,316]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="6" fill="#ffd34d"/><circle cx="${x}" cy="${y}" r="2.5" fill="#e0892b"/>`).join('')}`,
+    // تابستان
+    `<rect width="800" height="350" fill="#ffd98a"/><circle cx="400" cy="210" r="110" fill="#ffb347"/><circle cx="400" cy="210" r="76" fill="#ffe7a3"/>
+     <rect y="230" width="800" height="120" fill="#2b8bc6"/>
+     ${[250,270,292,316].map((y,i)=>`<path d="M${60+i*30} ${y} H${740-i*30}" stroke="#ffe7a3" stroke-width="${6-i}" stroke-linecap="round" opacity=".8"/>`).join('')}
+     <path d="M0 310 Q180 280 360 318 T800 300 V350 H0Z" fill="#f2c779"/>
+     <path d="M120 320 C126 260 140 220 150 190" stroke="#7a5532" stroke-width="10" fill="none"/>
+     ${[[-60,-10],[-30,-40],[20,-38],[50,-6],[-10,-50]].map(([dx,dy])=>`<path d="M150 190 q${dx/2} ${dy-10} ${dx} ${dy+20}" stroke="#3f9b5a" stroke-width="10" fill="none" stroke-linecap="round"/>`).join('')}`,
+    // پاییز
+    `<rect width="800" height="350" fill="#f7d9b5"/><circle cx="160" cy="80" r="36" fill="#fff1d6"/>
+     <path d="M0 270 Q300 220 800 260 V350 H0Z" fill="#d9894a"/><path d="M0 310 Q400 270 800 305 V350 H0Z" fill="#a9532a"/>
+     <path d="M560 300 C556 240 566 190 560 140" stroke="#5a3a26" stroke-width="14" fill="none" stroke-linecap="round"/>
+     <path d="M560 190 C590 170 610 160 640 150 M560 215 C530 195 505 185 480 180" stroke="#5a3a26" stroke-width="8" fill="none" stroke-linecap="round"/>
+     ${[[560,120,66,'#e0682b'],[630,140,46,'#f0a032'],[490,160,44,'#c4472b'],[600,95,40,'#f0a032'],[520,100,40,'#d9572a']].map(([x,y,r,f])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`).join('')}
+     ${[[380,120,20],[420,190,-30],[330,230,50],[700,220,10],[440,260,-60],[260,170,35]].map(([x,y,a])=>`<path d="M0 -10 Q8 0 0 10 Q-8 0 0 -10Z" transform="translate(${x} ${y}) rotate(${a}) scale(1.4)" fill="#e0682b"/>`).join('')}`,
+    // زمستان
+    `<rect width="800" height="350" fill="#1d3a66"/>
+     ${Array.from({length:40},(_,i)=>`<circle cx="${(i*197)%800}" cy="${(i*83)%200}" r="${1+(i%3)*.6}" fill="#fff" opacity=".8"/>`).join('')}
+     <circle cx="620" cy="80" r="34" fill="#f4f1e0"/><circle cx="606" cy="72" r="30" fill="#1d3a66"/>
+     <path d="M90 300 L330 120 L560 300Z" fill="#7d97bf"/><path d="M270 165 L330 120 L392 166 L366 178 L336 160 L304 182Z" fill="#fff"/>
+     <path d="M380 300 L560 170 L760 300Z" fill="#5c78a6"/><path d="M520 199 L560 170 L604 201 L580 208 L558 196 L536 210Z" fill="#fff"/>
+     <path d="M0 290 Q200 260 400 292 T800 284 V350 H0Z" fill="#eef3fa"/>
+     ${[[120,280],[170,292],[690,276]].map(([x,y])=>`<path d="M${x} ${y} l18 -54 l18 54Z" fill="#2c6b55"/><path d="M${x+5} ${y-22} l13 -40 l13 40Z" fill="#2c6b55"/>`).join('')}
+     ${Array.from({length:22},(_,i)=>`<circle cx="${(i*131+40)%800}" cy="${(i*61+30)%260}" r="3" fill="#fff" opacity=".9"/>`).join('')}`];
+  return `<svg class="art" viewBox="0 0 800 350" preserveAspectRatio="xMidYMid slice" role="img" aria-label="تصویر فصل" style="--season:${c}">${s[season]}</svg>`;
+}
+
+// ---------- وضعیت ----------
+const T=tehran();
+let Y=T.y,M=T.m,sel=null,mode='month';
+const stage=document.getElementById('stage');
+
+function rangeText(list,names,key){
+  const a=list[0][key],b=list[list.length-1][key];
+  const f=x=>`${names[(key==='g'?x.getUTCMonth():x.m-1)]} ${fa(key==='g'?x.getUTCFullYear():x.y)}`;
+  const A=f(a),B=f(b);return A===B?A:`${A} – ${B}`;
+}
+
+function month(){
+  const days=year(Y).filter(x=>x.m===M),c=SEASON[Math.floor((M-1)/3)];
+  document.documentElement.style.setProperty('--season',c);
+  if(!sel||sel.y!==Y||sel.m!==M)sel={y:Y,m:M,d:Y===T.y&&M===T.m?T.d:1};
+  const pick=days[sel.d-1];
+  const cells=Array(days[0].wd).fill('<span class="day blank"></span>').concat(days.map(x=>{
+    const cls=['day',isOff(x)&&'off',x.ev.length&&'ev',Y===T.y&&M===T.m&&x.d===T.d&&'today',x.d===sel.d&&'sel'].filter(Boolean).join(' ');
+    return `<button class="${cls}" data-d="${x.d}" aria-label="${fa(x.d)} ${MONTHS[M-1]}"><b>${fa(x.d)}</b><small><span>${fa(x.g.getUTCDate())}</span><i>${fa(x.h.d)}</i></small></button>`;
+  })).join('');
+  const evs=days.flatMap(x=>x.ev.map(e=>({...e,d:x.d})));
+  const info=pick.ev.length?pick.ev.map(e=>e.t).join('، '):(pick.fri?'تعطیل (جمعه)':'بدون مناسبت');
+  stage.innerHTML=`<article class="sheet" style="--season:${c}">
+    <div class="rings">${'<i></i>'.repeat(8)}</div>
+    ${art(Math.floor((M-1)/3),c)}
+    <header class="head"><h1>${MONTHS[M-1]} <span>${fa(Y)}</span></h1>
+      <div class="sub">${rangeText(days,GMONTHS,'g')}<br>${rangeText(days,HMONTHS,'h')}</div></header>
+    <div class="grid">${WEEK.map(w=>`<div class="wd"><span class="f">${w}</span><span class="s">${w[0]}</span></div>`).join('')}${cells}</div>
+    <section class="info" aria-live="polite"><h2>${WEEK[pick.wd]} ${fa(pick.d)} ${MONTHS[M-1]} ${fa(Y)}</h2>
+      <p>${pick.g.getUTCDate().toLocaleString('fa-IR')} ${GMONTHS[pick.g.getUTCMonth()]} ${fa(pick.g.getUTCFullYear())} · ${fa(pick.h.d)} ${HMONTHS[pick.h.m-1]} ${fa(pick.h.y)} · ${info}</p></section>
+    ${evs.length?`<ul class="events">${evs.map(e=>`<li><span class="n">${fa(e.d)}</span><span class="${e.off?'off':''}">${e.t}${e.off?' (تعطیل)':''}</span></li>`).join('')}</ul>`:'<div style="height:18px"></div>'}
+  </article>
+  <p class="note">عدد کوچک خاکستری: روز میلادی · عدد کوچک رنگی: روز قمری · روزهای قرمز تعطیل‌اند. تاریخ مناسبت‌های قمری ممکن است با رؤیت هلال یک روز جابه‌جا شود.</p>`;
+  stage.querySelectorAll('.day[data-d]').forEach(b=>b.onclick=()=>{sel.d=+b.dataset.d;month()});
+}
+
+function yearView(){
+  const days=year(Y);
+  document.documentElement.style.setProperty('--season','var(--accent)');
+  stage.innerHTML=`<h1 class="ytitle">سال ${fa(Y)}</h1><div class="year">${MONTHS.map((n,i)=>{
+    const md=days.filter(x=>x.m===i+1),c=SEASON[Math.floor(i/3)];
+    const g=Array(md[0].wd).fill('<span></span>').concat(md.map(x=>`<span class="${isOff(x)?'off':''} ${Y===T.y&&i+1===T.m&&x.d===T.d?'t':''}">${fa(x.d)}</span>`)).join('');
+    return `<button class="mini" data-m="${i+1}" style="--c:${c}"><h3>${n}</h3><div class="g">${WEEK.map(w=>`<span>${w[0]}</span>`).join('')}${g}</div></button>`;
+  }).join('')}</div>`;
+  stage.querySelectorAll('.mini').forEach(b=>b.onclick=()=>{M=+b.dataset.m;setMode('month')});
+}
+
+function render(){mode==='month'?month():yearView()}
+function setMode(m){mode=m;document.getElementById('mode-month').classList.toggle('on',m==='month');document.getElementById('mode-year').classList.toggle('on',m==='year');render()}
+function step(n){
+  if(mode==='year'){Y+=n}else{M+=n;if(M>12){M=1;Y++}if(M<1){M=12;Y--}}
+  render();
+}
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+document.getElementById('today').onclick=()=>{Y=T.y;M=T.m;sel=null;setMode('month')};
+document.getElementById('mode-month').onclick=()=>setMode('month');
+document.getElementById('mode-year').onclick=()=>setMode('year');
+addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(1);if(e.key==='ArrowRight')step(-1)});
+render();
+}
+</script>
+</body>
+</html>
