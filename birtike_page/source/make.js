@@ -9,7 +9,7 @@ const logo=`<defs><mask id="m"><rect width="1080" height="1080" fill="#fff"/>
  <g mask="url(#m)"><path d="M300 668V250Q300 226 324 226H756Q780 226 780 250V668Q780 690 758 690H322Q300 690 300 668Z" fill="${C}" stroke="${R}" stroke-width="22"/>
  <path d="M448 690V452Q448 372 540 326Q632 372 632 452V690Z" fill="${D}"/><path d="M448 690V452Q448 372 540 326Q632 372 632 452V690" fill="none" stroke="${O}" stroke-width="16"/>
  <g stroke="${R}" stroke-width="11" stroke-linecap="round" opacity=".55"><path d="M338 300H412M352 366H398M338 432H408M352 498H408M338 564H408M352 630H398M676 432H742M676 498H728M676 564H742M682 630H728M470 278H560"/></g></g>
- <g fill="${O}"><circle cx="806" cy="196" r="17"/><circle cx="846" cy="262" r="11"/><circle cx="764" cy="150" r="10"/></g>`;
+ <g fill="${O}"><circle cx="752" cy="262" r="17"/><circle cx="792" cy="316" r="11"/><circle cx="712" cy="222" r="10"/></g>`;
 const petals=Array.from({length:8},(_,i)=>`<circle cx="${540+128*Math.cos(i*Math.PI/4)}" cy="${960+128*Math.sin(i*Math.PI/4)}" r="66"/>`).join('');
 const almonds=Array.from({length:8},(_,i)=>`<ellipse cx="540" cy="838" rx="15" ry="32" transform="rotate(${i*45} 540 960)"/>`).join('');
 const icons={
